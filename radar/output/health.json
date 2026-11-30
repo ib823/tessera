@@ -1,15 +1,15 @@
 {
-  "last_scan": "2026-11-30T18:15:00.248236+00:00",
-  "events_fetched": 472,
+  "last_scan": "2026-11-30T20:12:35.893105+00:00",
+  "events_fetched": 475,
   "issues_tracked": 424,
   "sources": {
     "news_rss": {
-      "last_fetch": "2026-11-30T18:12:08.688628+00:00",
+      "last_fetch": "2026-11-30T20:09:49.662103+00:00",
       "error_rate": 0.3333333333333333,
       "success_count": 10,
       "error_count": 5,
       "status": "degraded",
-      "events_fetched": 436,
+      "events_fetched": 439,
       "batches": {
         "attempted": 15,
         "succeeded": 10,
@@ -36,7 +36,7 @@
         {
           "label": "BBC World",
           "status": "healthy",
-          "events_fetched": 25
+          "events_fetched": 28
         },
         {
           "label": "Al Jazeera English",
@@ -100,7 +100,7 @@
       ]
     },
     "reddit": {
-      "last_fetch": "2026-11-30T18:12:26.664198+00:00",
+      "last_fetch": "2026-11-30T20:09:50.247558+00:00",
       "error_rate": 0.0,
       "success_count": 1,
       "error_count": 0,
@@ -121,7 +121,7 @@
       ]
     },
     "gdelt": {
-      "last_fetch": "2026-11-30T18:14:41.267468+00:00",
+      "last_fetch": "2026-11-30T20:12:18.009094+00:00",
       "error_rate": 1.0,
       "success_count": 0,
       "error_count": 11,
@@ -131,11 +131,47 @@
         "attempted": 11,
         "succeeded": 0,
         "failed": 11,
-        "rate_limited": 9
+        "rate_limited": 5
       },
       "batch_results": [
         {
           "label": "domestic",
+          "status": "failed",
+          "events_fetched": 0,
+          "reason": "invalid_articles_response"
+        },
+        {
+          "label": "malaysia_interest",
+          "status": "rate_limited",
+          "events_fetched": 0,
+          "reason": "http_429"
+        },
+        {
+          "label": "malaysia_interest",
+          "status": "failed",
+          "events_fetched": 0,
+          "reason": "non_json_response"
+        },
+        {
+          "label": "malaysia_interest",
+          "status": "rate_limited",
+          "events_fetched": 0,
+          "reason": "http_429"
+        },
+        {
+          "label": "malaysia_interest",
+          "status": "failed",
+          "events_fetched": 0,
+          "reason": "ReadTimeout"
+        },
+        {
+          "label": "malaysia_interest",
+          "status": "failed",
+          "events_fetched": 0,
+          "reason": "ReadTimeout"
+        },
+        {
+          "label": "malaysia_interest",
           "status": "rate_limited",
           "events_fetched": 0,
           "reason": "http_429"
@@ -163,47 +199,11 @@
           "status": "failed",
           "events_fetched": 0,
           "reason": "non_json_response"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
         }
       ]
     },
     "parliament": {
-      "last_fetch": "2026-11-30T18:14:52.621742+00:00",
+      "last_fetch": "2026-11-30T20:12:29.165406+00:00",
       "error_rate": 0.0,
       "success_count": 1,
       "error_count": 0,
@@ -224,7 +224,7 @@
       ]
     },
     "court": {
-      "last_fetch": "2026-11-30T18:14:59.011149+00:00",
+      "last_fetch": "2026-11-30T20:12:34.845242+00:00",
       "error_rate": 0.0,
       "success_count": 1,
       "error_count": 0,
