@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-11-30T10:13:28.352Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-11-30T12:16:56.485Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -38,6 +38,78 @@ MPOB both champions Malaysian palm oil and polices it. The law asks it to accoun
 Four weeks' quiet on a cross-border cargo can pass as routine. When the 'Malaysian' label carries the industry's imprimatur, a word on the file's status costs less than silence.
 
 https://thefourthangle.pages.dev/issue/2024
+```
+
+### Issue 2023 — Japan plans CO2 storage off Malaysia; 10 years or more after closure, the Government takes over
+
+> ⚡ **Reactive: topic is live in the radar** (huawei says us conviction ‘without legal or factual merit’. the chinese tech giant called ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2023-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2023`
+
+**1/7** _(hook — attach image, NO link)_ · 162 chars
+```
+Japan picked three projects in 2024 to store about 10 million tonnes of CO2 a year off Malaysia. The deal to ship it there was still being finalised in September.
+```
+**2/7** _(fact)_ · 161 chars
+```
+On 23 Oct 2026 Petronas, TotalEnergies and Mitsui signed a joint venture agreement for a CO2 storage hub off Peninsular Malaysia's east coast, up to 5 Mt a year.
+```
+**3/7** _(fact)_ · 146 chars
+```
+Federal rules hand a closed site's monitoring and repair to the Government at least 10 years after closure, once its CO2 is shown to be contained.
+```
+**4/7** _(fact)_ · 167 chars
+```
+Sarawak's 2022 rules set at least 20 years before handover, shorter only if containment is proven, and charge a contribution sized to cover the state's costs after it.
+```
+**5/7** _(reframe)_ · 153 chars
+```
+The asymmetry is built in. The capturing country reports the climate gain; after handover, the country that buries the CO2 inherits the duty to watch it.
+```
+**6/7** _(analogy)_ · 171 chars
+```
+Think of a landlord who takes back a sealed storeroom only after the tenant has kept it ten years, proved it tight and paid in. From then on, the upkeep is the landlord's.
+```
+**7/7** _(view — ONLY post with the link)_ · 209 chars
+```
+Malaysia has written who watches a closed reservoir, and when. Before the first import permit, publish the levy rate and the Japan terms so Malaysians see who pays.
+
+https://thefourthangle.pages.dev/issue/2023
+```
+
+### Issue 2019 — Malaysia backs the Rohingya genocide case. Its Immigration Act has no word for refugee.
+
+> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2019-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2019`
+
+**1/6** _(hook — attach image, NO link)_ · 152 chars
+```
+Malaysia backs The Gambia's genocide case against Myanmar, its foreign minister told an OIC meeting on 24 Sep. The World Court is due to rule on 19 Nov.
+```
+**2/6** _(fact)_ · 171 chars
+```
+The Immigration Act has no refugee category. Rohingya with UNHCR cards remain PATI, the official term for illegal immigrants, the National Security Council said on 10 Sep.
+```
+**3/6** _(fact)_ · 169 chars
+```
+Malaysia's own refugee registration began on 1 Jan with 4,010 detainees in Peninsular depots. By June, 78 Rohingya had been approved as refugees, the Home Minister said.
+```
+**4/6** _(fact)_ · 167 chars
+```
+A return programme for 5,000 Myanmar nationals began on 29 Sep. Records traced so far show no Rohingya sent; their return was under discussion, the PM told Parliament.
+```
+**5/6** _(reframe)_ · 127 chars
+```
+Abroad, Malaysia backs the genocide case for the Rohingya. At home, a Rohingya it recognises as a refugee holds a Special Pass.
+```
+**6/6** _(view — ONLY post with the link)_ · 197 chars
+```
+Whatever the World Court rules on 19 Nov, Malaysia's Immigration Act has no word for refugee. Malaysia chose a time-limited pass over a category in law.
+
+https://thefourthangle.pages.dev/issue/2019
 ```
 
 ### Issue 2018 — Scam compensation: the law says courts 'shall' order it, if prosecutors ask
@@ -114,7 +186,7 @@ https://thefourthangle.pages.dev/issue/2014
 
 ### Issue 2013 — Umno is collecting Najib's RM50m fine into a party account. No law limits or names the donors.
 
-> ⚡ **Reactive: topic is live in the radar** (hrd corp approves rm2.1b for worker training from this year’s levy collection, says deputy). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2013-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2013`
@@ -152,7 +224,7 @@ https://thefourthangle.pages.dev/issue/2013
 
 ### Issue 2010 — Tabung Haji's RM3.4b profit in 2017 was a RM1.4b loss, a Royal Commission found
 
-> ⚡ **Reactive: topic is live in the radar** (airasia third-quarter loss narrows, but cash dwindles and liabilities rise. revenue fell 8). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2010-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2010`
@@ -190,7 +262,7 @@ https://thefourthangle.pages.dev/issue/2010
 
 ### Issue 2008 — Malaysia's new rules make firms vet their algorithms. The state's own are exempt.
 
-> ⚡ **Reactive: topic is live in the radar** (hrd corp approves rm2.1b for worker training from this year’s levy collection, says deputy). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2008-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2008`
@@ -374,44 +446,6 @@ A government can set a target but not guarantee a harvest. Rice security is deci
 https://thefourthangle.pages.dev/issue/2003
 ```
 
-### Issue 2002 — Malaysia's Diabetes Rate Dipped in 2023; the Obesity Driving It Kept Climbing
-
-> ⚡ **Reactive: topic is live in the radar** (airasia third-quarter loss narrows, but cash dwindles and liabilities rise. revenue fell 8). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2002-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2002`
-
-**1/7** _(hook — attach image, NO link)_ · 197 chars
-```
-Adult diabetes fell to 15.6% in 2023, down from 18.3% in 2019, and the drop looks like good news. One survey down is not a trend. The risk factor that drives future diabetes moved the opposite way.
-```
-**2/7** _(fact)_ · 210 chars
-```
-Overweight and obesity climbed to 54.4% of adults in 2023, up from 50.1% (2019), 47.7% (2015) and 44.5% (2011). More than one in two adults now carry excess weight, a major modifiable driver of type 2 diabetes.
-```
-**3/7** _(fact)_ · 248 chars
-```
-Nearly two in five adults with diabetes in 2023 did not know they had it: 5.9 of the 15.6 points came from the survey's own blood test. Known diabetes edged up, from 9.4% in 2019 to 9.7%. The whole fall came in undiagnosed cases, from 8.9% to 5.9%.
-```
-**4/7** _(fact)_ · 189 chars
-```
-One in two adults lead sedentary lives, and about 84% take part in no sport, fitness or leisure activity. Physical inactivity is a modifiable risk factor that feeds the rising weight trend.
-```
-**5/7** _(reframe)_ · 119 chars
-```
-One year's diabetes figure is a snapshot. Body weight, a major modifiable driver, has risen at every survey since 2011.
-```
-**6/7** _(analogy)_ · 178 chars
-```
-Judging the epidemic by one survey is like calling the tide from a single wave. The waterline that shapes future risk, the share of adults overweight, has risen at every reading.
-```
-**7/7** _(view — ONLY post with the link)_ · 127 chars
-```
-One better year in the diabetes data does not reverse a decade of getting heavier.
-
-https://thefourthangle.pages.dev/issue/2002
-```
-
 ### Issue 2000 — Article 49A's expulsion carve-out, blocked from court by the Societies Act
 
 > ⚡ **Reactive: topic is live in the radar** (ex-village head loses bid to cut 18-year jail term for fatal assault. federal court unanim). Post now, don't wait for a slot.
@@ -450,9 +484,43 @@ Article 49A(2)(c) is a constitutional protection Section 18C makes unreachable. 
 https://thefourthangle.pages.dev/issue/2000
 ```
 
+### Issue 1999 — The Sultan's pig-farming decree, and how it became Selangor state law
+
+> ⚡ **Reactive: topic is live in the radar** (huawei says us conviction ‘without legal or factual merit’. the chinese tech giant called ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1999-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1999`
+
+**1/6** _(hook — attach image, NO link)_ · 170 chars
+```
+The royal pig-farming decree became Selangor policy through the lawful Sultan-in-Council route: Article 50 of the State Constitution plus the Exco's 12 February adoption.
+```
+**2/6** _(fact)_ · 128 chars
+```
+Article 50 of Selangor's Constitution vests executive authority in the Sultan. Article 55 binds him to Executive Council advice.
+```
+**3/6** _(fact)_ · 126 chars
+```
+DAP's Wong Siew Ki invoked Federal Constitution Article 8(2) for the pig farmers. The 16 May Daulat Tuanku rally answered her.
+```
+**4/6** _(fact)_ · 257 chars
+```
+The proposed Akta would let a senior police officer detain people for up to two weeks without a court warrant, for investigation. It was a proposal to the government, not a drafted bill. Parliament repealed the ISA, and its detention without trial, in 2012.
+```
+**5/6** _(reframe)_ · 115 chars
+```
+Parliament repealed the ISA in 2012. The Akta would aim ISA-like detention without a warrant at insults to royalty.
+```
+**6/6** _(view — ONLY post with the link)_ · 153 chars
+```
+The Sultan-in-Council route is constitutional. The Akta would borrow from a law Parliament repealed in 2012.
+
+https://thefourthangle.pages.dev/issue/1999
+```
+
 ### Issue 1998 — Malaysia's flood bill fell 32% in 2025. The bill was 10 times larger four years ago.
 
-> ⚡ **Reactive: topic is live in the radar** (airasia third-quarter loss narrows, but cash dwindles and liabilities rise. revenue fell 8). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (axiata to sell 15.64% edotco stake to khazanah for rm659.4mil. this is part of a series of). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1998-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1998`
@@ -528,7 +596,7 @@ https://thefourthangle.pages.dev/issue/1997
 
 ### Issue 1996 — MATRADE briefed +9.3% trade and a 30.4% West Asia drop in one room. Press filed two stories.
 
-> ⚡ **Reactive: topic is live in the radar** (airasia third-quarter loss narrows, but cash dwindles and liabilities rise. revenue fell 8). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1996-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1996`
@@ -602,6 +670,44 @@ Singapore charged four people, then four companies. Malaysia wrote a permit. Twe
 https://thefourthangle.pages.dev/issue/1995
 ```
 
+### Issue 1993 — Rafizi and Nik Nazmi resigned. The Constitution lets both seats stay empty.
+
+> ⚡ **Reactive: topic is live in the radar** (huawei says us conviction ‘without legal or factual merit’. the chinese tech giant called ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1993-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1993`
+
+**1/7** _(hook — attach image, NO link)_ · 139 chars
+```
+Two ex-ministers quit PKR and took over an existing party with no MPs. The buried line: their two seats can lawfully stay empty until GE16.
+```
+**2/7** _(fact)_ · 248 chars
+```
+Pandan and Setiawangsa are set to vacate on 18 May. Article 54(1) lets seats sit empty with fewer than two years left. GE15 was 19 November 2022. The 15th Parliament first sat 19 December 2022; the two-year carve-out window opened 19 December 2025.
+```
+**3/7** _(fact)_ · 125 chars
+```
+Resign the seat first, leave the party second. The MPs say the sequence avoids Article 49A and may sidestep PKR's RM10M bond.
+```
+**4/7** _(fact)_ · 139 chars
+```
+The carve-out used to be six months. A constitutional amendment expanded it to two years. Shad Saleem Faruqi called the change regrettable.
+```
+**5/7** _(reframe)_ · 148 chars
+```
+Anti-hopping was sold as protecting the voter's mandate. Resign the seat before the party, and the sequence circumvents the law without breaking it.
+```
+**6/7** _(analogy)_ · 158 chars
+```
+Like a residents' association chairman resigning 18 months before the AGM, with by-laws blocking any election before then. The chair, by default, stays empty.
+```
+**7/7** _(view — ONLY post with the link)_ · 221 chars
+```
+Two Klang Valley seats may sit empty until the next general election because the Constitution permits it by default. Parliament wrote that rule; only Parliament can revisit it.
+
+https://thefourthangle.pages.dev/issue/1993
+```
+
 ### Issue 1992 — Apex court releases courtroom audio after a dispute over what its bench said.
 
 > ⚡ **Reactive: topic is live in the radar** (ex-village head loses bid to cut 18-year jail term for fatal assault. federal court unanim). Post now, don't wait for a slot.
@@ -640,9 +746,43 @@ Three courts heard the same nine charges and reached three different conclusions
 https://thefourthangle.pages.dev/issue/1992
 ```
 
+### Issue 1991 — Harmony Bill back to drafting after 14 years, cites Singapore, Australia, Zimbabwe.
+
+> ⚡ **Reactive: topic is live in the radar** (huawei says us conviction ‘without legal or factual merit’. the chinese tech giant called ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1991-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1991`
+
+**1/6** _(hook — attach image, NO link)_ · 251 chars
+```
+On 7 April 2026, Putrajaya picked Singapore, Australia and Zimbabwe as models for the new Harmony Bill: 'mediation over punishment'. Three earlier NUCC bills drafted in 2014 were shelved by 2020. The named comparators have track records worth reading.
+```
+**2/6** _(fact)_ · 170 chars
+```
+Najib pledged in 2012 to repeal the Sedition Act. Anwar's coalition pledged repeal in 2018, narrowed it to 'draconian provisions' in 2022, then withdrew in November 2023.
+```
+**3/6** _(fact)_ · 125 chars
+```
+Singapore's Maintenance of Religious Harmony Act took effect in 1992. By 2019, no restraining order had been issued under it.
+```
+**4/6** _(fact)_ · 141 chars
+```
+Zimbabwe's National Peace and Reconciliation Commission closed in 2023 with no Gukurahundi outcome. Its enabling Act took five years to pass.
+```
+**5/6** _(reframe)_ · 99 chars
+```
+After four attempts in 14 years, the Harmony Bill is back in draft. The Sedition Act repeal is not.
+```
+**6/6** _(view — ONLY post with the link)_ · 224 chars
+```
+Singapore's Act issued no restraining order in its first 27 years. Zimbabwe delivered no Gukurahundi outcome. The 2026 Malaysian announcement does not address Sedition Act repeal.
+
+https://thefourthangle.pages.dev/issue/1991
+```
+
 ### Issue 1990 — MACC recommended charges over the RM1.1B ARM chip deal. The deal continues.
 
-> ⚡ **Reactive: topic is live in the radar** (hrd corp approves rm2.1b for worker training from this year’s levy collection, says deputy). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1990-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1990`
@@ -676,7 +816,7 @@ https://thefourthangle.pages.dev/issue/1990
 
 ### Issue 1989 — Malaysian Palm Oil to China Dropped 39% Before Trump Met Xi
 
-> ⚡ **Reactive: topic is live in the radar** (airasia third-quarter loss narrows, but cash dwindles and liabilities rise. revenue fell 8). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1989-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1989`
@@ -826,6 +966,44 @@ Norway acted within its rules. The real cost is 15 years of LCS spending: no del
 https://thefourthangle.pages.dev/issue/1983
 ```
 
+### Issue 1982 — Three Investigations on Chinese Platforms, and What They Don't Prove
+
+> ⚡ **Reactive: topic is live in the radar** (huawei says us conviction ‘without legal or factual merit’. the chinese tech giant called ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1982-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1982`
+
+**1/7** _(hook — attach image, NO link)_ · 152 chars
+```
+Three different investigations point at three different things about Chinese-owned platforms; bundling them produces a story stronger than the evidence.
+```
+**2/7** _(fact)_ · 112 chars
+```
+WeChat surveils images and documents shared between non-China accounts to train its China-side censorship system
+```
+**3/7** _(fact)_ · 121 chars
+```
+Malaysia licensed WeChat and TikTok in Jan 2025, but the Online Safety Act 2025 excludes private messaging from its scope
+```
+**4/7** _(fact)_ · 244 chars
+```
+Chinese-Malaysian favourability of China rose from 41% to 67% between 2016 and 2022, a Merdeka Center/UM survey found RFA and Oriental Daily reported the joint survey. It measured favourable views of China, not belief in any specific narrative.
+```
+**5/7** _(reframe)_ · 175 chars
+```
+The question is not which Malaysian community believes Beijing. It is whether any user (Chinese, Malay, Tamil, English) sees how their platform decides what news reaches them.
+```
+**6/7** _(analogy)_ · 74 chars
+```
+Think of it like a landlord who decides which tenants' mail gets delivered
+```
+**7/7** _(view — ONLY post with the link)_ · 169 chars
+```
+PRC platforms carry a legal duty US and EU platforms do not. Malaysia regulates platform presence more than moderation logic
+
+https://thefourthangle.pages.dev/issue/1982
+```
+
 ### Issue 1981 — Sabah paused a federal rollout. Federal courts paused Sabah's 40% payout.
 
 > ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
@@ -862,6 +1040,40 @@ The High Court found both governments in breach since 1974. Putrajaya pauses the
 Two pauses, two clocks. Putrajaya extends a 48-year delay the court called unconstitutional. Sabah stops a new law before it operates.
 
 https://thefourthangle.pages.dev/issue/1981
+```
+
+### Issue 1980 — Zahid wants firmer law on insults; sedition cases nearly doubled in 2025
+
+> ⚡ **Reactive: topic is live in the radar** (huawei says us conviction ‘without legal or factual merit’. the chinese tech giant called ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1980-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1980`
+
+**1/6** _(hook — attach image, NO link)_ · 121 chars
+```
+DPM Zahid says insults to Islam and the Malay Rulers need firm, fair and wise action, and a strengthened legal framework.
+```
+**2/6** _(fact)_ · 152 chars
+```
+At least three statutes already apply: Sedition Act, Penal Code 298A, and CMA s.233, strengthened to RM500,000 and 'grossly offensive' in February 2025.
+```
+**3/6** _(fact)_ · 136 chars
+```
+CIJ said Sedition Act cases rose to 36 in 2025 from 19. SUARAM found half of all sedition cases targeted criticism of political leaders.
+```
+**4/6** _(fact)_ · 133 chars
+```
+On 6 February 2026 the apex court restored 'offensive' and 'annoy' in CMA s.233, but read them down to require clear intent and harm.
+```
+**5/6** _(reframe)_ · 140 chars
+```
+Amnesty says PM Anwar pledged to abolish and reform laws like the Sedition Act. The Act remains. The promised replacement is still in draft.
+```
+**6/6** _(view — ONLY post with the link)_ · 204 chars
+```
+Parliament raised CMA s.233 fines 10x in Feb 2025. The apex court tightened the law in Feb 2026. The PM once pledged to abolish such laws. Zahid asks for more.
+
+https://thefourthangle.pages.dev/issue/1980
 ```
 
 ### Issue 1979 — 1MDB: RM31.3B Recovered, RM20.1B Left To Pay, RM6B Still In Arbitration
@@ -1118,6 +1330,40 @@ Penang needs a public dashboard tracking residents, rents, and local retention, 
 https://thefourthangle.pages.dev/issue/1970
 ```
 
+### Issue 1965 — US tariff reset after Supreme Court ruling leaves Malaysia worse off
+
+> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1965-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1965`
+
+**1/6** _(hook — attach image, NO link)_ · 142 chars
+```
+The US Supreme Court struck down Trump's IEEPA tariffs on 20 February. Within a month, Malaysia faced a new surcharge and a Section 301 probe.
+```
+**2/6** _(fact)_ · 153 chars
+```
+The Court ruled IEEPA does not authorise tariffs. Section 301 does: USTR may impose duties 'for such time as' it deems appropriate, with no maximum rate.
+```
+**3/6** _(fact)_ · 168 chars
+```
+Chips make up 68% of Malaysia's E&E exports to the US, and American firms operating here ship 65% of those chips, then-trade minister Tengku Zafrul said in August 2025.
+```
+**4/6** _(fact)_ · 92 chars
+```
+A forced-labour probe across 60 economies, Malaysia among them, hands the US a second front.
+```
+**5/6** _(reframe)_ · 124 chars
+```
+The court victory was a trap. IEEPA tariffs fell, and Section 301 duties, if imposed, carry no fixed time limit or rate cap.
+```
+**6/6** _(view — ONLY post with the link)_ · 207 chars
+```
+The vulnerability is real but leverage is underestimated. Malaysia lacks not options but political will to convert CPTPP, RCEP, and the NSSP into actual strategy.
+
+https://thefourthangle.pages.dev/issue/1965
+```
+
 ### Issue 1963 — Data centres vs Johor's water: the curbs cite water, then spare AI centres
 
 > ⚡ **Reactive: topic is live in the radar** (johor targets rm5b in halal investments, 5,000 new companies by 2030, state assembly told.). Post now, don't wait for a slot.
@@ -1188,6 +1434,44 @@ Two prosecutions test two men. A suspected 26-firm cartel tests the procurement 
 The charges matter. But soldiers deserve more than the trial of two generals. They deserve a procurement system that cannot be captured.
 
 https://thefourthangle.pages.dev/issue/1962
+```
+
+### Issue 1960 — Temple Demolished on Private Land: Property Right or Religious Hate Crime?
+
+> ⚡ **Reactive: topic is live in the radar** (huawei says us conviction ‘without legal or factual merit’. the chinese tech giant called ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1960-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1960`
+
+**1/7** _(hook — attach image, NO link)_ · 168 chars
+```
+A foundation levelled what was left of a Hindu temple on its own land, under police supervision, CNA reported. The High Court later lifted a bar on its demolition work.
+```
+**2/7** _(fact)_ · 115 chars
+```
+Land title is enforceable, but demolishing a temple without court process is not the same as exercising that right.
+```
+**3/7** _(fact)_ · 110 chars
+```
+Selangor counted 688 unauthorised Hindu temples in April 2026: 433 on government land and 255 on private land.
+```
+**4/7** _(fact)_ · 139 chars
+```
+A group called Tanah Malaya crowdfunded the RM45,000 backhoe used on the temple and said it raised over RM131,000 in a month, CNA reported.
+```
+**5/7** _(reframe)_ · 140 chars
+```
+The question is not property versus religion. It is why every party in power since 1965 has chosen inaction, and who profits from the chaos.
+```
+**6/7** _(analogy)_ · 254 chars
+```
+Like a squatter settlement where every government promises land titles but nobody ever surveys the plots. The ambiguity serves someone. Unregistered places of worship exist in legal limbo because formalisation would force decisions no party wants to make
+```
+**7/7** _(view — ONLY post with the link)_ · 203 chars
+```
+Malaysia needs statutory reform for unregistered worship sites, but must confront the class and ethnic power dynamics that make reform politically impossible.
+
+https://thefourthangle.pages.dev/issue/1960
 ```
 
 ### Issue 1955 — Government Raya Open Houses Cancelled: Modest Savings, Real Trade-offs
@@ -1294,7 +1578,7 @@ https://thefourthangle.pages.dev/issue/1944
 
 ### Issue 1887 — 18.4 billion e-payments in 2025, yet 63% of non-urban Malaysians used cash daily in a 2021 survey
 
-> ⚡ **Reactive: topic is live in the radar** (airasia third-quarter loss narrows, but cash dwindles and liabilities rise. revenue fell 8). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (axiata to sell 15.64% edotco stake to khazanah for rm659.4mil. this is part of a series of). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1887-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1887`
@@ -1576,6 +1860,44 @@ Parliament voted to end the central injustice in 2024 and the 2025 settlement ga
 https://thefourthangle.pages.dev/issue/1325
 ```
 
+### Issue 1298 — SOSMA Renewal Cycles: Section 4(11) Requires 5-Year Parliamentary Review of Section 4(5) Detention
+
+> ⚡ **Reactive: topic is live in the radar** (huawei says us conviction ‘without legal or factual merit’. the chinese tech giant called ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1298-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1298`
+
+**1/7** _(hook — attach image, NO link)_ · 122 chars
+```
+SOSMA Section 4(11) requires Parliament to extend or let lapse the 28-day pre-charge detention authority every five years.
+```
+**2/7** _(fact)_ · 260 chars
+```
+SOSMA Section 4(11) sets the five-year review trigger for the Section 4(5) Superintendent-or-above detention power. The 2022 renewal was a motion put to a vote. Separately, in December 2025, a parliamentary select committee urged a review of the 28-day period.
+```
+**3/7** _(fact)_ · 260 chars
+```
+The Home Minister counted 6,892 SOSMA detentions from 2012 to 2025. Suaram reports 20-28% of SOSMA detainees are released without charge. The count did not exist at the 2022 renewal vote: it came in a March 2026 written reply, which Suaram cited in April 2026.
+```
+**4/7** _(fact)_ · 133 chars
+```
+Civil-society organisations (Bar Council, Suaram, Lawyers for Liberty) have publicly urged MPs to reject the renewal or repeal SOSMA.
+```
+**5/7** _(reframe)_ · 139 chars
+```
+The renewal mechanism extends an investigative-detention authority. It is not designed to revisit whether the authority should still exist.
+```
+**6/7** _(analogy)_ · 172 chars
+```
+Like renewing a licence with a tick-box form: the paperwork advances, the underlying decision is never re-examined. Renewal procedure is not the same as substantive review.
+```
+**7/7** _(view — ONLY post with the link)_ · 215 chars
+```
+A law permitting 28-day pre-charge detention warrants substantive review at every renewal, anchored on official detention counts and Suaram's release-without-charge data.
+
+https://thefourthangle.pages.dev/issue/1298
+```
+
 ### Issue 1294 — Six States and Federal Territories Named in Legal Challenge Over Post-Indira Conversion Laws
 
 > ⚡ **Reactive: topic is live in the radar** (ex-village head loses bid to cut 18-year jail term for fatal assault. federal court unanim). Post now, don't wait for a slot.
@@ -1720,9 +2042,43 @@ After the 2024 maternal-citizenship amendment, transparency on Article 15A discr
 https://thefourthangle.pages.dev/issue/1265
 ```
 
+### Issue 1247 — Sabah Statelessness: 500,000 to 1 Million People by a 2022 Estimate; No Official Count
+
+> ⚡ **Reactive: topic is live in the radar** (huawei says us conviction ‘without legal or factual merit’. the chinese tech giant called ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1247-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1247`
+
+**1/6** _(hook — attach image, NO link)_ · 118 chars
+```
+A 2022 report on SUHAKAM's Sabah visit put Sabah's stateless people at 500,000 to 1 million. No official count exists.
+```
+**2/6** _(fact)_ · 257 chars
+```
+Federal Constitution Article 14 grants citizenship by birth under specific conditions. Stateless children fall through gaps in jus soli and jus sanguinis. The conditions assume parental documentation many lack, perpetuating statelessness across generations.
+```
+**3/6** _(fact)_ · 154 chars
+```
+Malaysia is not bound by the 1961 Statelessness Convention. It is a party to the CRC with reservations affecting Article 7 (right to acquire nationality).
+```
+**4/6** _(fact)_ · 156 chars
+```
+Two peer-reviewed studies describe Sabah's Bajau Laut as stateless. In February 2026 the UN Committee on the Rights of the Child singled out their children.
+```
+**5/6** _(reframe)_ · 146 chars
+```
+The missing number is the story: UNICEF found 18,781 'invisible' children, and a 2022 report puts stateless people of all ages at up to 1 million.
+```
+**6/6** _(view — ONLY post with the link)_ · 189 chars
+```
+Statelessness in Sabah is structural exclusion. It needs citizenship-pathway legislation and the will to count the affected population honestly.
+
+https://thefourthangle.pages.dev/issue/1247
+```
+
 ### Issue 1241 — SOSMA: 6,892 Detained 2012–2025 by Official Count; Suaram Says 20–28% Freed Without Charge
 
-> ⚡ **Reactive: topic is live in the radar** (hrd corp approves rm2.1b for worker training from this year’s levy collection, says deputy). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1241-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1241`
@@ -2020,76 +2376,6 @@ Either amend the Constitution to give DOE enforcement power, or make conservatio
 https://thefourthangle.pages.dev/issue/1043
 ```
 
-### Issue 2023 — Japan plans CO2 storage off Malaysia; 10 years or more after closure, the Government takes over
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2023-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2023`
-
-**1/7** _(hook — attach image, NO link)_ · 162 chars
-```
-Japan picked three projects in 2024 to store about 10 million tonnes of CO2 a year off Malaysia. The deal to ship it there was still being finalised in September.
-```
-**2/7** _(fact)_ · 161 chars
-```
-On 23 Oct 2026 Petronas, TotalEnergies and Mitsui signed a joint venture agreement for a CO2 storage hub off Peninsular Malaysia's east coast, up to 5 Mt a year.
-```
-**3/7** _(fact)_ · 146 chars
-```
-Federal rules hand a closed site's monitoring and repair to the Government at least 10 years after closure, once its CO2 is shown to be contained.
-```
-**4/7** _(fact)_ · 167 chars
-```
-Sarawak's 2022 rules set at least 20 years before handover, shorter only if containment is proven, and charge a contribution sized to cover the state's costs after it.
-```
-**5/7** _(reframe)_ · 153 chars
-```
-The asymmetry is built in. The capturing country reports the climate gain; after handover, the country that buries the CO2 inherits the duty to watch it.
-```
-**6/7** _(analogy)_ · 171 chars
-```
-Think of a landlord who takes back a sealed storeroom only after the tenant has kept it ten years, proved it tight and paid in. From then on, the upkeep is the landlord's.
-```
-**7/7** _(view — ONLY post with the link)_ · 209 chars
-```
-Malaysia has written who watches a closed reservoir, and when. Before the first import permit, publish the levy rate and the Japan terms so Malaysians see who pays.
-
-https://thefourthangle.pages.dev/issue/2023
-```
-
-### Issue 2019 — Malaysia backs the Rohingya genocide case. Its Immigration Act has no word for refugee.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2019-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2019`
-
-**1/6** _(hook — attach image, NO link)_ · 152 chars
-```
-Malaysia backs The Gambia's genocide case against Myanmar, its foreign minister told an OIC meeting on 24 Sep. The World Court is due to rule on 19 Nov.
-```
-**2/6** _(fact)_ · 171 chars
-```
-The Immigration Act has no refugee category. Rohingya with UNHCR cards remain PATI, the official term for illegal immigrants, the National Security Council said on 10 Sep.
-```
-**3/6** _(fact)_ · 169 chars
-```
-Malaysia's own refugee registration began on 1 Jan with 4,010 detainees in Peninsular depots. By June, 78 Rohingya had been approved as refugees, the Home Minister said.
-```
-**4/6** _(fact)_ · 167 chars
-```
-A return programme for 5,000 Myanmar nationals began on 29 Sep. Records traced so far show no Rohingya sent; their return was under discussion, the PM told Parliament.
-```
-**5/6** _(reframe)_ · 127 chars
-```
-Abroad, Malaysia backs the genocide case for the Rohingya. At home, a Rohingya it recognises as a refugee holds a Special Pass.
-```
-**6/6** _(view — ONLY post with the link)_ · 197 chars
-```
-Whatever the World Court rules on 19 Nov, Malaysia's Immigration Act has no word for refugee. Malaysia chose a time-limited pass over a category in law.
-
-https://thefourthangle.pages.dev/issue/2019
-```
-
 ### Issue 2017 — 'Malaysian' crude: China logged 206 times what Malaysia recorded sending in 2025
 
 - **Status:** PENDING
@@ -2263,37 +2549,41 @@ Ministers now name suspects in Parliament, yet the cheapest way in, a bought bor
 https://thefourthangle.pages.dev/issue/2009
 ```
 
-### Issue 1999 — The Sultan's pig-farming decree, and how it became Selangor state law
+### Issue 2002 — Malaysia's Diabetes Rate Dipped in 2023; the Obesity Driving It Kept Climbing
 
 - **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1999-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1999`
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2002-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2002`
 
-**1/6** _(hook — attach image, NO link)_ · 170 chars
+**1/7** _(hook — attach image, NO link)_ · 197 chars
 ```
-The royal pig-farming decree became Selangor policy through the lawful Sultan-in-Council route: Article 50 of the State Constitution plus the Exco's 12 February adoption.
+Adult diabetes fell to 15.6% in 2023, down from 18.3% in 2019, and the drop looks like good news. One survey down is not a trend. The risk factor that drives future diabetes moved the opposite way.
 ```
-**2/6** _(fact)_ · 128 chars
+**2/7** _(fact)_ · 210 chars
 ```
-Article 50 of Selangor's Constitution vests executive authority in the Sultan. Article 55 binds him to Executive Council advice.
+Overweight and obesity climbed to 54.4% of adults in 2023, up from 50.1% (2019), 47.7% (2015) and 44.5% (2011). More than one in two adults now carry excess weight, a major modifiable driver of type 2 diabetes.
 ```
-**3/6** _(fact)_ · 126 chars
+**3/7** _(fact)_ · 248 chars
 ```
-DAP's Wong Siew Ki invoked Federal Constitution Article 8(2) for the pig farmers. The 16 May Daulat Tuanku rally answered her.
+Nearly two in five adults with diabetes in 2023 did not know they had it: 5.9 of the 15.6 points came from the survey's own blood test. Known diabetes edged up, from 9.4% in 2019 to 9.7%. The whole fall came in undiagnosed cases, from 8.9% to 5.9%.
 ```
-**4/6** _(fact)_ · 257 chars
+**4/7** _(fact)_ · 189 chars
 ```
-The proposed Akta would let a senior police officer detain people for up to two weeks without a court warrant, for investigation. It was a proposal to the government, not a drafted bill. Parliament repealed the ISA, and its detention without trial, in 2012.
+One in two adults lead sedentary lives, and about 84% take part in no sport, fitness or leisure activity. Physical inactivity is a modifiable risk factor that feeds the rising weight trend.
 ```
-**5/6** _(reframe)_ · 115 chars
+**5/7** _(reframe)_ · 119 chars
 ```
-Parliament repealed the ISA in 2012. The Akta would aim ISA-like detention without a warrant at insults to royalty.
+One year's diabetes figure is a snapshot. Body weight, a major modifiable driver, has risen at every survey since 2011.
 ```
-**6/6** _(view — ONLY post with the link)_ · 153 chars
+**6/7** _(analogy)_ · 178 chars
 ```
-The Sultan-in-Council route is constitutional. The Akta would borrow from a law Parliament repealed in 2012.
+Judging the epidemic by one survey is like calling the tide from a single wave. The waterline that shapes future risk, the share of adults overweight, has risen at every reading.
+```
+**7/7** _(view — ONLY post with the link)_ · 127 chars
+```
+One better year in the diabetes data does not reverse a decade of getting heavier.
 
-https://thefourthangle.pages.dev/issue/1999
+https://thefourthangle.pages.dev/issue/2002
 ```
 
 ### Issue 1994 — Malaysia's six licensed exchanges list no dollar stablecoin. Malaysians hold them anyway.
@@ -2331,76 +2621,6 @@ Like checking permits at the front door while every window is open. The permit l
 The dollar is now software. Six licensed exchanges do not list it. US sanctions can freeze it. Bank Negara has not published the count.
 
 https://thefourthangle.pages.dev/issue/1994
-```
-
-### Issue 1993 — Rafizi and Nik Nazmi resigned. The Constitution lets both seats stay empty.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1993-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1993`
-
-**1/7** _(hook — attach image, NO link)_ · 139 chars
-```
-Two ex-ministers quit PKR and took over an existing party with no MPs. The buried line: their two seats can lawfully stay empty until GE16.
-```
-**2/7** _(fact)_ · 248 chars
-```
-Pandan and Setiawangsa are set to vacate on 18 May. Article 54(1) lets seats sit empty with fewer than two years left. GE15 was 19 November 2022. The 15th Parliament first sat 19 December 2022; the two-year carve-out window opened 19 December 2025.
-```
-**3/7** _(fact)_ · 125 chars
-```
-Resign the seat first, leave the party second. The MPs say the sequence avoids Article 49A and may sidestep PKR's RM10M bond.
-```
-**4/7** _(fact)_ · 139 chars
-```
-The carve-out used to be six months. A constitutional amendment expanded it to two years. Shad Saleem Faruqi called the change regrettable.
-```
-**5/7** _(reframe)_ · 148 chars
-```
-Anti-hopping was sold as protecting the voter's mandate. Resign the seat before the party, and the sequence circumvents the law without breaking it.
-```
-**6/7** _(analogy)_ · 158 chars
-```
-Like a residents' association chairman resigning 18 months before the AGM, with by-laws blocking any election before then. The chair, by default, stays empty.
-```
-**7/7** _(view — ONLY post with the link)_ · 221 chars
-```
-Two Klang Valley seats may sit empty until the next general election because the Constitution permits it by default. Parliament wrote that rule; only Parliament can revisit it.
-
-https://thefourthangle.pages.dev/issue/1993
-```
-
-### Issue 1991 — Harmony Bill back to drafting after 14 years, cites Singapore, Australia, Zimbabwe.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1991-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1991`
-
-**1/6** _(hook — attach image, NO link)_ · 251 chars
-```
-On 7 April 2026, Putrajaya picked Singapore, Australia and Zimbabwe as models for the new Harmony Bill: 'mediation over punishment'. Three earlier NUCC bills drafted in 2014 were shelved by 2020. The named comparators have track records worth reading.
-```
-**2/6** _(fact)_ · 170 chars
-```
-Najib pledged in 2012 to repeal the Sedition Act. Anwar's coalition pledged repeal in 2018, narrowed it to 'draconian provisions' in 2022, then withdrew in November 2023.
-```
-**3/6** _(fact)_ · 125 chars
-```
-Singapore's Maintenance of Religious Harmony Act took effect in 1992. By 2019, no restraining order had been issued under it.
-```
-**4/6** _(fact)_ · 141 chars
-```
-Zimbabwe's National Peace and Reconciliation Commission closed in 2023 with no Gukurahundi outcome. Its enabling Act took five years to pass.
-```
-**5/6** _(reframe)_ · 99 chars
-```
-After four attempts in 14 years, the Harmony Bill is back in draft. The Sedition Act repeal is not.
-```
-**6/6** _(view — ONLY post with the link)_ · 224 chars
-```
-Singapore's Act issued no restraining order in its first 27 years. Zimbabwe delivered no Gukurahundi outcome. The 2026 Malaysian announcement does not address Sedition Act repeal.
-
-https://thefourthangle.pages.dev/issue/1991
 ```
 
 ### Issue 1988 — Court of Appeal: no court can review an emergency call, issuance or refusal
@@ -2471,76 +2691,6 @@ The choice was never just 'mandate or exempt.' Three peers built middle paths Ma
 Exemption is the cheapest political answer. Capacity-building is the expensive structural one. The peer models cost more, and produce more lasting compliance.
 
 https://thefourthangle.pages.dev/issue/1985
-```
-
-### Issue 1982 — Three Investigations on Chinese Platforms, and What They Don't Prove
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1982-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1982`
-
-**1/7** _(hook — attach image, NO link)_ · 152 chars
-```
-Three different investigations point at three different things about Chinese-owned platforms; bundling them produces a story stronger than the evidence.
-```
-**2/7** _(fact)_ · 112 chars
-```
-WeChat surveils images and documents shared between non-China accounts to train its China-side censorship system
-```
-**3/7** _(fact)_ · 121 chars
-```
-Malaysia licensed WeChat and TikTok in Jan 2025, but the Online Safety Act 2025 excludes private messaging from its scope
-```
-**4/7** _(fact)_ · 244 chars
-```
-Chinese-Malaysian favourability of China rose from 41% to 67% between 2016 and 2022, a Merdeka Center/UM survey found RFA and Oriental Daily reported the joint survey. It measured favourable views of China, not belief in any specific narrative.
-```
-**5/7** _(reframe)_ · 175 chars
-```
-The question is not which Malaysian community believes Beijing. It is whether any user (Chinese, Malay, Tamil, English) sees how their platform decides what news reaches them.
-```
-**6/7** _(analogy)_ · 74 chars
-```
-Think of it like a landlord who decides which tenants' mail gets delivered
-```
-**7/7** _(view — ONLY post with the link)_ · 169 chars
-```
-PRC platforms carry a legal duty US and EU platforms do not. Malaysia regulates platform presence more than moderation logic
-
-https://thefourthangle.pages.dev/issue/1982
-```
-
-### Issue 1980 — Zahid wants firmer law on insults; sedition cases nearly doubled in 2025
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1980-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1980`
-
-**1/6** _(hook — attach image, NO link)_ · 121 chars
-```
-DPM Zahid says insults to Islam and the Malay Rulers need firm, fair and wise action, and a strengthened legal framework.
-```
-**2/6** _(fact)_ · 152 chars
-```
-At least three statutes already apply: Sedition Act, Penal Code 298A, and CMA s.233, strengthened to RM500,000 and 'grossly offensive' in February 2025.
-```
-**3/6** _(fact)_ · 136 chars
-```
-CIJ said Sedition Act cases rose to 36 in 2025 from 19. SUARAM found half of all sedition cases targeted criticism of political leaders.
-```
-**4/6** _(fact)_ · 133 chars
-```
-On 6 February 2026 the apex court restored 'offensive' and 'annoy' in CMA s.233, but read them down to require clear intent and harm.
-```
-**5/6** _(reframe)_ · 140 chars
-```
-Amnesty says PM Anwar pledged to abolish and reform laws like the Sedition Act. The Act remains. The promised replacement is still in draft.
-```
-**6/6** _(view — ONLY post with the link)_ · 204 chars
-```
-Parliament raised CMA s.233 fines 10x in Feb 2025. The apex court tightened the law in Feb 2026. The PM once pledged to abolish such laws. Zahid asks for more.
-
-https://thefourthangle.pages.dev/issue/1980
 ```
 
 ### Issue 1978 — Court Filings Rose 63% in Four Years. The Chief Justice Has Named the Crisis.
@@ -2720,39 +2870,6 @@ Whatever its political limits, the task now is making the DPP function as actual
 https://thefourthangle.pages.dev/issue/1966
 ```
 
-### Issue 1965 — US tariff reset after Supreme Court ruling leaves Malaysia worse off
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1965-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1965`
-
-**1/6** _(hook — attach image, NO link)_ · 142 chars
-```
-The US Supreme Court struck down Trump's IEEPA tariffs on 20 February. Within a month, Malaysia faced a new surcharge and a Section 301 probe.
-```
-**2/6** _(fact)_ · 153 chars
-```
-The Court ruled IEEPA does not authorise tariffs. Section 301 does: USTR may impose duties 'for such time as' it deems appropriate, with no maximum rate.
-```
-**3/6** _(fact)_ · 168 chars
-```
-Chips make up 68% of Malaysia's E&E exports to the US, and American firms operating here ship 65% of those chips, then-trade minister Tengku Zafrul said in August 2025.
-```
-**4/6** _(fact)_ · 92 chars
-```
-A forced-labour probe across 60 economies, Malaysia among them, hands the US a second front.
-```
-**5/6** _(reframe)_ · 124 chars
-```
-The court victory was a trap. IEEPA tariffs fell, and Section 301 duties, if imposed, carry no fixed time limit or rate cap.
-```
-**6/6** _(view — ONLY post with the link)_ · 207 chars
-```
-The vulnerability is real but leverage is underestimated. Malaysia lacks not options but political will to convert CPTPP, RCEP, and the NSSP into actual strategy.
-
-https://thefourthangle.pages.dev/issue/1965
-```
-
 ### Issue 1961 — Ex-MACC Chief Probed by a System That Answers to Those Who Appointed Him
 
 - **Status:** PENDING
@@ -2784,43 +2901,6 @@ The question is not whether Azam Baki is guilty. It is whether any institution c
 The fix is a permanent independent oversight body for MACC. But that requires a government to surrender power over its own watchdog. None has.
 
 https://thefourthangle.pages.dev/issue/1961
-```
-
-### Issue 1960 — Temple Demolished on Private Land: Property Right or Religious Hate Crime?
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1960-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1960`
-
-**1/7** _(hook — attach image, NO link)_ · 168 chars
-```
-A foundation levelled what was left of a Hindu temple on its own land, under police supervision, CNA reported. The High Court later lifted a bar on its demolition work.
-```
-**2/7** _(fact)_ · 115 chars
-```
-Land title is enforceable, but demolishing a temple without court process is not the same as exercising that right.
-```
-**3/7** _(fact)_ · 110 chars
-```
-Selangor counted 688 unauthorised Hindu temples in April 2026: 433 on government land and 255 on private land.
-```
-**4/7** _(fact)_ · 139 chars
-```
-A group called Tanah Malaya crowdfunded the RM45,000 backhoe used on the temple and said it raised over RM131,000 in a month, CNA reported.
-```
-**5/7** _(reframe)_ · 140 chars
-```
-The question is not property versus religion. It is why every party in power since 1965 has chosen inaction, and who profits from the chaos.
-```
-**6/7** _(analogy)_ · 254 chars
-```
-Like a squatter settlement where every government promises land titles but nobody ever surveys the plots. The ambiguity serves someone. Unregistered places of worship exist in legal limbo because formalisation would force decisions no party wants to make
-```
-**7/7** _(view — ONLY post with the link)_ · 203 chars
-```
-Malaysia needs statutory reform for unregistered worship sites, but must confront the class and ethnic power dynamics that make reform politically impossible.
-
-https://thefourthangle.pages.dev/issue/1960
 ```
 
 ### Issue 1959 — The Sabah claim that won't die: what Malaysia won, and what no court has settled
@@ -3122,76 +3202,6 @@ A foundational concept that different parties read differently is not a fixed te
 Malaysia has had this conversation in fragments. A more honest framing is which constitutional provisions are being read together, and which are being read apart.
 
 https://thefourthangle.pages.dev/issue/1626
-```
-
-### Issue 1298 — SOSMA Renewal Cycles: Section 4(11) Requires 5-Year Parliamentary Review of Section 4(5) Detention
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1298-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1298`
-
-**1/7** _(hook — attach image, NO link)_ · 122 chars
-```
-SOSMA Section 4(11) requires Parliament to extend or let lapse the 28-day pre-charge detention authority every five years.
-```
-**2/7** _(fact)_ · 260 chars
-```
-SOSMA Section 4(11) sets the five-year review trigger for the Section 4(5) Superintendent-or-above detention power. The 2022 renewal was a motion put to a vote. Separately, in December 2025, a parliamentary select committee urged a review of the 28-day period.
-```
-**3/7** _(fact)_ · 260 chars
-```
-The Home Minister counted 6,892 SOSMA detentions from 2012 to 2025. Suaram reports 20-28% of SOSMA detainees are released without charge. The count did not exist at the 2022 renewal vote: it came in a March 2026 written reply, which Suaram cited in April 2026.
-```
-**4/7** _(fact)_ · 133 chars
-```
-Civil-society organisations (Bar Council, Suaram, Lawyers for Liberty) have publicly urged MPs to reject the renewal or repeal SOSMA.
-```
-**5/7** _(reframe)_ · 139 chars
-```
-The renewal mechanism extends an investigative-detention authority. It is not designed to revisit whether the authority should still exist.
-```
-**6/7** _(analogy)_ · 172 chars
-```
-Like renewing a licence with a tick-box form: the paperwork advances, the underlying decision is never re-examined. Renewal procedure is not the same as substantive review.
-```
-**7/7** _(view — ONLY post with the link)_ · 215 chars
-```
-A law permitting 28-day pre-charge detention warrants substantive review at every renewal, anchored on official detention counts and Suaram's release-without-charge data.
-
-https://thefourthangle.pages.dev/issue/1298
-```
-
-### Issue 1247 — Sabah Statelessness: 500,000 to 1 Million People by a 2022 Estimate; No Official Count
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1247-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1247`
-
-**1/6** _(hook — attach image, NO link)_ · 118 chars
-```
-A 2022 report on SUHAKAM's Sabah visit put Sabah's stateless people at 500,000 to 1 million. No official count exists.
-```
-**2/6** _(fact)_ · 257 chars
-```
-Federal Constitution Article 14 grants citizenship by birth under specific conditions. Stateless children fall through gaps in jus soli and jus sanguinis. The conditions assume parental documentation many lack, perpetuating statelessness across generations.
-```
-**3/6** _(fact)_ · 154 chars
-```
-Malaysia is not bound by the 1961 Statelessness Convention. It is a party to the CRC with reservations affecting Article 7 (right to acquire nationality).
-```
-**4/6** _(fact)_ · 156 chars
-```
-Two peer-reviewed studies describe Sabah's Bajau Laut as stateless. In February 2026 the UN Committee on the Rights of the Child singled out their children.
-```
-**5/6** _(reframe)_ · 146 chars
-```
-The missing number is the story: UNICEF found 18,781 'invisible' children, and a 2022 report puts stateless people of all ages at up to 1 million.
-```
-**6/6** _(view — ONLY post with the link)_ · 189 chars
-```
-Statelessness in Sabah is structural exclusion. It needs citizenship-pathway legislation and the will to count the affected population honestly.
-
-https://thefourthangle.pages.dev/issue/1247
 ```
 
 ### Issue 0154 — LCS Programme: RM8.3B Spent by Jan 2026, First Ship in Sea Trials, Schedule 7 Years Late
