@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-11-30T12:16:56.485Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-11-30T14:13:45.630Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -520,7 +520,7 @@ https://thefourthangle.pages.dev/issue/1999
 
 ### Issue 1998 — Malaysia's flood bill fell 32% in 2025. The bill was 10 times larger four years ago.
 
-> ⚡ **Reactive: topic is live in the radar** (axiata to sell 15.64% edotco stake to khazanah for rm659.4mil. this is part of a series of). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1998-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1998`
@@ -1578,7 +1578,7 @@ https://thefourthangle.pages.dev/issue/1944
 
 ### Issue 1887 — 18.4 billion e-payments in 2025, yet 63% of non-urban Malaysians used cash daily in a 2021 survey
 
-> ⚡ **Reactive: topic is live in the radar** (axiata to sell 15.64% edotco stake to khazanah for rm659.4mil. this is part of a series of). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (macquarie-led group to buy axiata assets for us$1.2bil. the group will buy axiata's edotco). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1887-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1887`
@@ -2230,7 +2230,7 @@ https://thefourthangle.pages.dev/issue/1190
 
 ### Issue 1146 — 18.4 billion e-payment transactions in 2025, but 48 e-money issuers face very different economics
 
-> ⚡ **Reactive: topic is live in the radar** (axiata to sell 15.64% edotco stake to khazanah for rm659.4mil. this is part of a series of). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1146-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1146`
