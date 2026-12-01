@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-01T08:19:18.493Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-01T10:15:14.263Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -1542,6 +1542,40 @@ The charges matter. But soldiers deserve more than the trial of two generals. Th
 https://thefourthangle.pages.dev/issue/1962
 ```
 
+### Issue 1961 — Ex-MACC Chief Probed by a System That Answers to Those Who Appointed Him
+
+> ⚡ **Reactive: topic is live in the radar** (marine police foil cross-border drug syndicate, seize 103kg meth worth rm5mil. further inv). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1961-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1961`
+
+**1/6** _(hook — attach image, NO link)_ · 270 chars
+```
+Malaysia's anticorruption chief was investigated in office by a system that answers to those who appointed him Bloomberg alleged Azam Baki colluded with businessmen. He sued it for RM100M over a report on his shareholdings. Abdul Halim Aman succeeded him on 13 May 2026.
+```
+**2/6** _(fact)_ · 100 chars
+```
+The MACC Act sets up three oversight bodies. None of them can criminally investigate the MACC chief.
+```
+**3/6** _(fact)_ · 242 chars
+```
+A minister publicly called for an RCI on 24 February. Three days later, the PM put the decision off until the probe into Azam ends. Under the MACC Act 2009, the PM advises on who heads MACC. His Cabinet also decides whether an RCI goes ahead.
+```
+**4/6** _(fact)_ · 230 chars
+```
+MACC chief Azam Baki estimated in May 2024 that corruption cost Malaysia about RM277 billion over five years. CPI improved to 54th before the Bloomberg revelations. The RM100M suit signals investigating corruption carries a price.
+```
+**5/6** _(reframe)_ · 159 chars
+```
+The question is not whether Azam Baki is guilty. It is whether any institution can answer that independently when every government has chosen not to build one.
+```
+**6/6** _(view — ONLY post with the link)_ · 187 chars
+```
+The fix is a permanent independent oversight body for MACC. But that requires a government to surrender power over its own watchdog. None has.
+
+https://thefourthangle.pages.dev/issue/1961
+```
+
 ### Issue 1960 — Temple Demolished on Private Land: Property Right or Religious Hate Crime?
 
 > ⚡ **Reactive: topic is live in the radar** (huawei says us conviction ‘without legal or factual merit’. the chinese tech giant called ). Post now, don't wait for a slot.
@@ -2905,39 +2939,6 @@ Registration serves the state and employers first. The test is whether the DPP b
 Whatever its political limits, the task now is making the DPP function as actual protection.
 
 https://thefourthangle.pages.dev/issue/1966
-```
-
-### Issue 1961 — Ex-MACC Chief Probed by a System That Answers to Those Who Appointed Him
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1961-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1961`
-
-**1/6** _(hook — attach image, NO link)_ · 270 chars
-```
-Malaysia's anticorruption chief was investigated in office by a system that answers to those who appointed him Bloomberg alleged Azam Baki colluded with businessmen. He sued it for RM100M over a report on his shareholdings. Abdul Halim Aman succeeded him on 13 May 2026.
-```
-**2/6** _(fact)_ · 100 chars
-```
-The MACC Act sets up three oversight bodies. None of them can criminally investigate the MACC chief.
-```
-**3/6** _(fact)_ · 242 chars
-```
-A minister publicly called for an RCI on 24 February. Three days later, the PM put the decision off until the probe into Azam ends. Under the MACC Act 2009, the PM advises on who heads MACC. His Cabinet also decides whether an RCI goes ahead.
-```
-**4/6** _(fact)_ · 230 chars
-```
-MACC chief Azam Baki estimated in May 2024 that corruption cost Malaysia about RM277 billion over five years. CPI improved to 54th before the Bloomberg revelations. The RM100M suit signals investigating corruption carries a price.
-```
-**5/6** _(reframe)_ · 159 chars
-```
-The question is not whether Azam Baki is guilty. It is whether any institution can answer that independently when every government has chosen not to build one.
-```
-**6/6** _(view — ONLY post with the link)_ · 187 chars
-```
-The fix is a permanent independent oversight body for MACC. But that requires a government to surrender power over its own watchdog. None has.
-
-https://thefourthangle.pages.dev/issue/1961
 ```
 
 ### Issue 1959 — The Sabah claim that won't die: what Malaysia won, and what no court has settled
