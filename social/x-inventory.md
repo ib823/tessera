@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-01T06:23:59.929Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-01T08:19:18.493Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -144,6 +144,40 @@ The 2012 law binds the judge once a prosecutor asks. It binds no one to ask.
 If compensation hinges on prosecutorial discretion, the Attorney General's Chambers should publish the ledger: requests made, orders granted, and what victims are actually paid.
 
 https://thefourthangle.pages.dev/issue/2018
+```
+
+### Issue 2016 — Peninsular data centres got their own water tariff in 2025. Still no EIA category
+
+> ⚡ **Reactive: topic is live in the radar** (malaysia tak boleh hanya jadi ‘tuan tanah’ pusat data, kata ahli parlimen. teresa kok berk). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2016-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2016`
+
+**1/6** _(hook — attach image, NO link)_ · 163 chars
+```
+Google pledged US$15b on 4 Nov and to pay 100% of its campuses' power. Who pays is now written into data-centre rules. Who gets heard rests on older, general ones.
+```
+**2/6** _(fact)_ · 150 chars
+```
+RimbaWatch and allies, Greenpeace Malaysia among them, asked the DOE on 24 Jul to list data centres for a public-display EIA. The 2015 Order has none.
+```
+**3/6** _(fact)_ · 126 chars
+```
+By Dec 2024, data-centre power applications already equalled about 40% of Peninsular Malaysia's 27,000MW capacity, AMRO found.
+```
+**4/6** _(fact)_ · 213 chars
+```
+In Peninsular states under the 1976 planning Act, neighbouring landowners get a statutory 21-day notice to object only where no local plan exists. Elsewhere the statutory window is the local plan's drafting stage.
+```
+**5/6** _(reframe)_ · 156 chars
+```
+In the Peninsula, a data centre now has its own water-tariff category. It still has no category in the EIA Order, which decides what goes on public display.
+```
+**6/6** _(view — ONLY post with the link)_ · 160 chars
+```
+The Data Centre Bill, scheduled for Cabinet in 2027, is where Malaysia can write who gets heard, not only who pays.
+
+https://thefourthangle.pages.dev/issue/2016
 ```
 
 ### Issue 2014 — Southern Thailand: Mossad was named in two capitals. No case we checked puts Israel there.
@@ -482,7 +516,7 @@ https://thefourthangle.pages.dev/issue/2003
 
 ### Issue 2000 — Article 49A's expulsion carve-out, blocked from court by the Societies Act
 
-> ⚡ **Reactive: topic is live in the radar** (ex-village head loses bid to cut 18-year jail term for fatal assault. federal court unanim). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2000-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2000`
@@ -704,6 +738,44 @@ Singapore charged four people, then four companies. Malaysia wrote a permit. Twe
 https://thefourthangle.pages.dev/issue/1995
 ```
 
+### Issue 1994 — Malaysia's six licensed exchanges list no dollar stablecoin. Malaysians hold them anyway.
+
+> ⚡ **Reactive: topic is live in the radar** (malaysia tak boleh hanya jadi ‘tuan tanah’ pusat data, kata ahli parlimen. teresa kok berk). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1994-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1994`
+
+**1/7** _(hook — attach image, NO link)_ · 263 chars
+```
+Malaysia's six licensed exchanges approve no dollar stablecoin. The dollar arrived anyway, on rails Bank Negara has not publicly counted. Licensed exchange volume hit RM13.9 billion in 2024, up from RM5.4 billion. None of that captures off-platform USDT and USDC.
+```
+**2/7** _(fact)_ · 256 chars
+```
+Standard Chartered modelled US$1 trillion in deposit flight from emerging-market banks into dollar stablecoins by 2028. Egypt, Pakistan, Turkey, India and Brazil are among the high-risk markets named. Malaysia is not. The mechanism does not require naming.
+```
+**3/7** _(fact)_ · 262 chars
+```
+Tether has frozen US$4.4 billion in tokens globally, including US$2.1 billion at US-authority direction. The reach is extraterritorial. The GENIUS Act, signed 18 July 2025, made on-chain sanctions compliance a federal obligation for permitted stablecoin issuers.
+```
+**4/7** _(fact)_ · 268 chars
+```
+Thailand approved USDT and USDC on its exchanges in March 2025. Singapore wrote rules for dollar stablecoins in 2023. Bank Negara's three 2026 pilots are all ringgit. BNM promises clarity on ringgit stablecoins by end-2026. The pilots do not address the dollar demand.
+```
+**5/7** _(reframe)_ · 114 chars
+```
+Malaysia walled off the ringgit in 1998. The dollar now arrives as software, and US sanctions decide who keeps it.
+```
+**6/7** _(analogy)_ · 227 chars
+```
+Like checking permits at the front door while every window is open. The permit list shows who applied, not who came in. The SC approved list is the permit. P2P apps, offshore exchanges, and self-custody wallets are the windows.
+```
+**7/7** _(view — ONLY post with the link)_ · 180 chars
+```
+The dollar is now software. Six licensed exchanges do not list it. US sanctions can freeze it. Bank Negara has not published the count.
+
+https://thefourthangle.pages.dev/issue/1994
+```
+
 ### Issue 1993 — Rafizi and Nik Nazmi resigned. The Constitution lets both seats stay empty.
 
 > ⚡ **Reactive: topic is live in the radar** (huawei says us conviction ‘without legal or factual merit’. the chinese tech giant called ). Post now, don't wait for a slot.
@@ -744,7 +816,7 @@ https://thefourthangle.pages.dev/issue/1993
 
 ### Issue 1992 — Apex court releases courtroom audio after a dispute over what its bench said.
 
-> ⚡ **Reactive: topic is live in the radar** (ex-village head loses bid to cut 18-year jail term for fatal assault. federal court unanim). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1992-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1992`
@@ -1298,7 +1370,7 @@ https://thefourthangle.pages.dev/issue/1972
 
 ### Issue 1971 — Shah Alam's forest corridor fell to a backdated gazette; courts never asked if it was lawful
 
-> ⚡ **Reactive: topic is live in the radar** (ex-village head loses bid to cut 18-year jail term for fatal assault. federal court unanim). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1971-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1971`
@@ -1506,6 +1578,40 @@ Like a squatter settlement where every government promises land titles but nobod
 Malaysia needs statutory reform for unregistered worship sites, but must confront the class and ethnic power dynamics that make reform politically impossible.
 
 https://thefourthangle.pages.dev/issue/1960
+```
+
+### Issue 1958 — One Death, Six Proposals, Thin Data: Malaysia's Drunk Driving Blind Spot
+
+> ⚡ **Reactive: topic is live in the radar** (malaysia tak boleh hanya jadi ‘tuan tanah’ pusat data, kata ahli parlimen. teresa kok berk). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1958-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1958`
+
+**1/6** _(hook — attach image, NO link)_ · 125 chars
+```
+A drunk, drugged driver killed a father of three. Politicians demanded the death penalty. The penalty is already 10-15 years.
+```
+**2/6** _(fact)_ · 253 chars
+```
+149 DUI crash cases charged from 2021 to September 2024. 1,261 DUI convictions in 11 months of 2025. Neither figure counts breath tests. The 149 covers Section 44 only (death or injury). The 1,261 spans Sections 44, 45 and 45A, January to November 2025.
+```
+**3/6** _(fact)_ · 134 chars
+```
+12 fatal crashes caused by drunk road users in 2024, 0.19% of all fatal crashes. Testing is discretionary. The real number is unknown.
+```
+**4/6** _(fact)_ · 134 chars
+```
+4,340 motorcyclists killed in 2025. 13.7% of accidents, 66.4% of deaths. The gig economy's youngest workers on the deadliest vehicles.
+```
+**5/6** _(reframe)_ · 164 chars
+```
+Penalties already exist. The real question is whether Malaysia detects drunk drivers before they kill, and whether alcohol is even the main killer of motorcyclists.
+```
+**6/6** _(view — ONLY post with the link)_ · 224 chars
+```
+Deterrence requires detection. Compensation requires architecture. 4,340 motorcyclists died in 2025: most sober, on roads not built for them, riding because they had no other way.
+
+https://thefourthangle.pages.dev/issue/1958
 ```
 
 ### Issue 1955 — Government Raya Open Houses Cancelled: Modest Savings, Real Trade-offs
@@ -1862,7 +1968,7 @@ https://thefourthangle.pages.dev/issue/1445
 
 ### Issue 1325 — Maternal Citizenship Amendment Passed 2024; March 2025 Court Settlement Covered Pre-Amendment Cases
 
-> ⚡ **Reactive: topic is live in the radar** (ex-village head loses bid to cut 18-year jail term for fatal assault. federal court unanim). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1325-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1325`
@@ -1934,7 +2040,7 @@ https://thefourthangle.pages.dev/issue/1298
 
 ### Issue 1294 — Six States and Federal Territories Named in Legal Challenge Over Post-Indira Conversion Laws
 
-> ⚡ **Reactive: topic is live in the radar** (ex-village head loses bid to cut 18-year jail term for fatal assault. federal court unanim). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1294-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1294`
@@ -1968,7 +2074,7 @@ https://thefourthangle.pages.dev/issue/1294
 
 ### Issue 1292 — POCA Allows 2-Year Renewable Detention; Federal Court Voided Its Review Ban in 2022
 
-> ⚡ **Reactive: topic is live in the radar** (ex-village head loses bid to cut 18-year jail term for fatal assault. federal court unanim). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1292-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1292`
@@ -2044,7 +2150,7 @@ https://thefourthangle.pages.dev/issue/1267
 
 ### Issue 1265 — Article 15A Citizenship Applications: No Published Success Criteria, Documented Multi-Year Waits
 
-> ⚡ **Reactive: topic is live in the radar** (ex-village head loses bid to cut 18-year jail term for fatal assault. federal court unanim). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1265-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1265`
@@ -2443,39 +2549,6 @@ Malaysia can stay out of Washington's sanctions and still guard its own label. P
 https://thefourthangle.pages.dev/issue/2017
 ```
 
-### Issue 2016 — Peninsular data centres got their own water tariff in 2025. Still no EIA category
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2016-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2016`
-
-**1/6** _(hook — attach image, NO link)_ · 163 chars
-```
-Google pledged US$15b on 4 Nov and to pay 100% of its campuses' power. Who pays is now written into data-centre rules. Who gets heard rests on older, general ones.
-```
-**2/6** _(fact)_ · 150 chars
-```
-RimbaWatch and allies, Greenpeace Malaysia among them, asked the DOE on 24 Jul to list data centres for a public-display EIA. The 2015 Order has none.
-```
-**3/6** _(fact)_ · 126 chars
-```
-By Dec 2024, data-centre power applications already equalled about 40% of Peninsular Malaysia's 27,000MW capacity, AMRO found.
-```
-**4/6** _(fact)_ · 213 chars
-```
-In Peninsular states under the 1976 planning Act, neighbouring landowners get a statutory 21-day notice to object only where no local plan exists. Elsewhere the statutory window is the local plan's drafting stage.
-```
-**5/6** _(reframe)_ · 156 chars
-```
-In the Peninsula, a data centre now has its own water-tariff category. It still has no category in the EIA Order, which decides what goes on public display.
-```
-**6/6** _(view — ONLY post with the link)_ · 160 chars
-```
-The Data Centre Bill, scheduled for Cabinet in 2027, is where Malaysia can write who gets heard, not only who pays.
-
-https://thefourthangle.pages.dev/issue/2016
-```
-
 ### Issue 2011 — Sarawak haze hit API 475. The haze law Cabinet backed in 2020 was dropped in 2023.
 
 - **Status:** PENDING
@@ -2585,43 +2658,6 @@ Judging the epidemic by one survey is like calling the tide from a single wave. 
 One better year in the diabetes data does not reverse a decade of getting heavier.
 
 https://thefourthangle.pages.dev/issue/2002
-```
-
-### Issue 1994 — Malaysia's six licensed exchanges list no dollar stablecoin. Malaysians hold them anyway.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1994-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1994`
-
-**1/7** _(hook — attach image, NO link)_ · 263 chars
-```
-Malaysia's six licensed exchanges approve no dollar stablecoin. The dollar arrived anyway, on rails Bank Negara has not publicly counted. Licensed exchange volume hit RM13.9 billion in 2024, up from RM5.4 billion. None of that captures off-platform USDT and USDC.
-```
-**2/7** _(fact)_ · 256 chars
-```
-Standard Chartered modelled US$1 trillion in deposit flight from emerging-market banks into dollar stablecoins by 2028. Egypt, Pakistan, Turkey, India and Brazil are among the high-risk markets named. Malaysia is not. The mechanism does not require naming.
-```
-**3/7** _(fact)_ · 262 chars
-```
-Tether has frozen US$4.4 billion in tokens globally, including US$2.1 billion at US-authority direction. The reach is extraterritorial. The GENIUS Act, signed 18 July 2025, made on-chain sanctions compliance a federal obligation for permitted stablecoin issuers.
-```
-**4/7** _(fact)_ · 268 chars
-```
-Thailand approved USDT and USDC on its exchanges in March 2025. Singapore wrote rules for dollar stablecoins in 2023. Bank Negara's three 2026 pilots are all ringgit. BNM promises clarity on ringgit stablecoins by end-2026. The pilots do not address the dollar demand.
-```
-**5/7** _(reframe)_ · 114 chars
-```
-Malaysia walled off the ringgit in 1998. The dollar now arrives as software, and US sanctions decide who keeps it.
-```
-**6/7** _(analogy)_ · 227 chars
-```
-Like checking permits at the front door while every window is open. The permit list shows who applied, not who came in. The SC approved list is the permit. P2P apps, offshore exchanges, and self-custody wallets are the windows.
-```
-**7/7** _(view — ONLY post with the link)_ · 180 chars
-```
-The dollar is now software. Six licensed exchanges do not list it. US sanctions can freeze it. Bank Negara has not published the count.
-
-https://thefourthangle.pages.dev/issue/1994
 ```
 
 ### Issue 1988 — Court of Appeal: no court can review an emergency call, issuance or refusal
@@ -2935,39 +2971,6 @@ The real question is not who owns Sabah. Self-determination and 63 years of stat
 Malaysia wins on law. The Philippines loses on law. The people who pay (stateless families, border communities) have no seat at either table.
 
 https://thefourthangle.pages.dev/issue/1959
-```
-
-### Issue 1958 — One Death, Six Proposals, Thin Data: Malaysia's Drunk Driving Blind Spot
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1958-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1958`
-
-**1/6** _(hook — attach image, NO link)_ · 125 chars
-```
-A drunk, drugged driver killed a father of three. Politicians demanded the death penalty. The penalty is already 10-15 years.
-```
-**2/6** _(fact)_ · 253 chars
-```
-149 DUI crash cases charged from 2021 to September 2024. 1,261 DUI convictions in 11 months of 2025. Neither figure counts breath tests. The 149 covers Section 44 only (death or injury). The 1,261 spans Sections 44, 45 and 45A, January to November 2025.
-```
-**3/6** _(fact)_ · 134 chars
-```
-12 fatal crashes caused by drunk road users in 2024, 0.19% of all fatal crashes. Testing is discretionary. The real number is unknown.
-```
-**4/6** _(fact)_ · 134 chars
-```
-4,340 motorcyclists killed in 2025. 13.7% of accidents, 66.4% of deaths. The gig economy's youngest workers on the deadliest vehicles.
-```
-**5/6** _(reframe)_ · 164 chars
-```
-Penalties already exist. The real question is whether Malaysia detects drunk drivers before they kill, and whether alcohol is even the main killer of motorcyclists.
-```
-**6/6** _(view — ONLY post with the link)_ · 224 chars
-```
-Deterrence requires detection. Compensation requires architecture. 4,340 motorcyclists died in 2025: most sober, on roads not built for them, riding because they had no other way.
-
-https://thefourthangle.pages.dev/issue/1958
 ```
 
 ### Issue 1957 — BYD Stalled, Proton Shielded, Affordable Local EVs Fenced Off: Who Wins?
