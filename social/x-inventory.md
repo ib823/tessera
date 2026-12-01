@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-01T04:17:26.466Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-01T06:23:59.929Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -222,6 +222,40 @@ The fine is raised in an account only party members may see, under a law that do
 https://thefourthangle.pages.dev/issue/2013
 ```
 
+### Issue 2012 — Eight Felda deals were audited in 2019. In 2026 MACC has files open on seven of them.
+
+> ⚡ **Reactive: topic is live in the radar** (johor open to reviewing concession contracts over bumiputera contractors’ complaints, exco). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2012-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2012`
+
+**1/6** _(hook — attach image, NO link)_ · 248 chars
+```
+Putrajaya is weighing whether to order a forensic audit of Felda. Ernst & Young finished one in 2019. Parliament has had the summary since. Its 26-page summary report on the eight deals was annexed to the FELDA White Paper, tabled on 10 April 2019.
+```
+**2/6** _(fact)_ · 111 chars
+```
+Mohd Isa Abdul Samad's conviction concerns a Kuching hotel purchase that is not one of the eight audited deals.
+```
+**3/6** _(fact)_ · 247 chars
+```
+Ernst & Young put the original value of the deals it could quantify at RM4.4 billion, and loss and impairment at about RM2.2 billion. It also found governance failure, approvals without due diligence, and elements of non-compliance and misconduct.
+```
+**4/6** _(fact)_ · 150 chars
+```
+MACC opened six new files on Felda deals on 2 September 2026. With one file open since 2017, seven of the eight audited deals are under investigation.
+```
+**5/6** _(reframe)_ · 151 chars
+```
+After the audit the state funded Felda's recovery and sued over one of the eight deals. Criminal enforcement on the eight is still open seven years on.
+```
+**6/6** _(view — ONLY post with the link)_ · 162 chars
+```
+Felda has had a forensic audit, a recovery plan and a civil suit. Scrutiny was never what failed. Follow-through was.
+
+https://thefourthangle.pages.dev/issue/2012
+```
+
 ### Issue 2010 — Tabung Haji's RM3.4b profit in 2017 was a RM1.4b loss, a Royal Commission found
 
 > ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
@@ -300,7 +334,7 @@ https://thefourthangle.pages.dev/issue/2008
 
 ### Issue 2007 — High Court refused MACC's bid to freeze RM548m linked to Na'imah in Singapore
 
-> ⚡ **Reactive: topic is live in the radar** (macquarie-led group to buy axiata assets for us$1.2bil. the group will buy axiata's edotco). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (anwar says putrajaya cuts new borrowing to rm70b, but legacy debts linger. kuala terenggan). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2007-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2007`
@@ -1544,7 +1578,7 @@ https://thefourthangle.pages.dev/issue/1951
 
 ### Issue 1944 — RM2.27 Billion, 25 Charges, One Verdict, and the Reform Bill Still Unpassed
 
-> ⚡ **Reactive: topic is live in the radar** (macquarie-led group to buy axiata assets for us$1.2bil. the group will buy axiata's edotco). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1944-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1944`
@@ -1578,7 +1612,7 @@ https://thefourthangle.pages.dev/issue/1944
 
 ### Issue 1887 — 18.4 billion e-payments in 2025, yet 63% of non-urban Malaysians used cash daily in a 2021 survey
 
-> ⚡ **Reactive: topic is live in the radar** (macquarie-led group to buy axiata assets for us$1.2bil. the group will buy axiata's edotco). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1887-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1887`
@@ -2192,7 +2226,7 @@ https://thefourthangle.pages.dev/issue/1201
 
 ### Issue 1190 — EPF Flexible Account Withdrawals Reach RM14.79B by 30 June 2025
 
-> ⚡ **Reactive: topic is live in the radar** (macquarie-led group to buy axiata assets for us$1.2bil. the group will buy axiata's edotco). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1190-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1190`
@@ -2302,7 +2336,7 @@ https://thefourthangle.pages.dev/issue/1128
 
 ### Issue 1102 — Subsidy Rationalisation Savings Cited at ~RM15.5B by Budget 2026; Delivery Audit Still Limited
 
-> ⚡ **Reactive: topic is live in the radar** (macquarie-led group to buy axiata assets for us$1.2bil. the group will buy axiata's edotco). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1102-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1102`
@@ -2440,39 +2474,6 @@ In the Peninsula, a data centre now has its own water-tariff category. It still 
 The Data Centre Bill, scheduled for Cabinet in 2027, is where Malaysia can write who gets heard, not only who pays.
 
 https://thefourthangle.pages.dev/issue/2016
-```
-
-### Issue 2012 — Eight Felda deals were audited in 2019. In 2026 MACC has files open on seven of them.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2012-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2012`
-
-**1/6** _(hook — attach image, NO link)_ · 248 chars
-```
-Putrajaya is weighing whether to order a forensic audit of Felda. Ernst & Young finished one in 2019. Parliament has had the summary since. Its 26-page summary report on the eight deals was annexed to the FELDA White Paper, tabled on 10 April 2019.
-```
-**2/6** _(fact)_ · 111 chars
-```
-Mohd Isa Abdul Samad's conviction concerns a Kuching hotel purchase that is not one of the eight audited deals.
-```
-**3/6** _(fact)_ · 247 chars
-```
-Ernst & Young put the original value of the deals it could quantify at RM4.4 billion, and loss and impairment at about RM2.2 billion. It also found governance failure, approvals without due diligence, and elements of non-compliance and misconduct.
-```
-**4/6** _(fact)_ · 150 chars
-```
-MACC opened six new files on Felda deals on 2 September 2026. With one file open since 2017, seven of the eight audited deals are under investigation.
-```
-**5/6** _(reframe)_ · 151 chars
-```
-After the audit the state funded Felda's recovery and sued over one of the eight deals. Criminal enforcement on the eight is still open seven years on.
-```
-**6/6** _(view — ONLY post with the link)_ · 162 chars
-```
-Felda has had a forensic audit, a recovery plan and a civil suit. Scrutiny was never what failed. Follow-through was.
-
-https://thefourthangle.pages.dev/issue/2012
 ```
 
 ### Issue 2011 — Sarawak haze hit API 475. The haze law Cabinet backed in 2020 was dropped in 2023.
