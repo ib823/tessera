@@ -1,10 +1,10 @@
 {
-  "last_scan": "2026-12-01T20:14:51.008909+00:00",
-  "events_fetched": 468,
-  "issues_tracked": 430,
+  "last_scan": "2026-12-01T22:13:51.194706+00:00",
+  "events_fetched": 471,
+  "issues_tracked": 432,
   "sources": {
     "news_rss": {
-      "last_fetch": "2026-12-01T20:12:27.913136+00:00",
+      "last_fetch": "2026-12-01T22:11:19.820007+00:00",
       "error_rate": 0.3333333333333333,
       "success_count": 10,
       "error_count": 5,
@@ -100,7 +100,7 @@
       ]
     },
     "reddit": {
-      "last_fetch": "2026-12-01T20:12:28.468995+00:00",
+      "last_fetch": "2026-12-01T22:11:20.107135+00:00",
       "error_rate": 0.0,
       "success_count": 1,
       "error_count": 0,
@@ -121,7 +121,7 @@
       ]
     },
     "gdelt": {
-      "last_fetch": "2026-12-01T20:14:32.491484+00:00",
+      "last_fetch": "2026-12-01T22:13:32.245319+00:00",
       "error_rate": 1.0,
       "success_count": 0,
       "error_count": 11,
@@ -131,11 +131,17 @@
         "attempted": 11,
         "succeeded": 0,
         "failed": 11,
-        "rate_limited": 10
+        "rate_limited": 8
       },
       "batch_results": [
         {
           "label": "domestic",
+          "status": "failed",
+          "events_fetched": 0,
+          "reason": "invalid_articles_response"
+        },
+        {
+          "label": "malaysia_interest",
           "status": "rate_limited",
           "events_fetched": 0,
           "reason": "http_429"
@@ -145,6 +151,18 @@
           "status": "rate_limited",
           "events_fetched": 0,
           "reason": "http_429"
+        },
+        {
+          "label": "malaysia_interest",
+          "status": "rate_limited",
+          "events_fetched": 0,
+          "reason": "http_429"
+        },
+        {
+          "label": "malaysia_interest",
+          "status": "failed",
+          "events_fetched": 0,
+          "reason": "non_json_response"
         },
         {
           "label": "malaysia_interest",
@@ -174,25 +192,7 @@
           "label": "malaysia_interest",
           "status": "failed",
           "events_fetched": 0,
-          "reason": "invalid_articles_response"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
+          "reason": "non_json_response"
         },
         {
           "label": "malaysia_interest",
@@ -203,12 +203,12 @@
       ]
     },
     "parliament": {
-      "last_fetch": "2026-12-01T20:14:43.707694+00:00",
+      "last_fetch": "2026-12-01T22:13:43.458445+00:00",
       "error_rate": 0.0,
       "success_count": 1,
       "error_count": 0,
       "status": "healthy",
-      "events_fetched": 21,
+      "events_fetched": 24,
       "batches": {
         "attempted": 1,
         "succeeded": 1,
@@ -219,12 +219,12 @@
         {
           "label": "parliament",
           "status": "healthy",
-          "events_fetched": 21
+          "events_fetched": 24
         }
       ]
     },
     "court": {
-      "last_fetch": "2026-12-01T20:14:50.037540+00:00",
+      "last_fetch": "2026-12-01T22:13:49.927646+00:00",
       "error_rate": 0.0,
       "success_count": 1,
       "error_count": 0,
