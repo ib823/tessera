@@ -1,10 +1,10 @@
 {
-  "last_scan": "2026-12-02T02:19:24.980538+00:00",
-  "events_fetched": 474,
-  "issues_tracked": 437,
+  "last_scan": "2026-12-02T04:16:31.399690+00:00",
+  "events_fetched": 483,
+  "issues_tracked": 432,
   "sources": {
     "news_rss": {
-      "last_fetch": "2026-12-02T02:16:42.062818+00:00",
+      "last_fetch": "2026-12-02T04:13:52.948426+00:00",
       "error_rate": 0.3333333333333333,
       "success_count": 10,
       "error_count": 5,
@@ -100,7 +100,7 @@
       ]
     },
     "reddit": {
-      "last_fetch": "2026-12-02T02:16:42.647454+00:00",
+      "last_fetch": "2026-12-02T04:13:53.607766+00:00",
       "error_rate": 0.0,
       "success_count": 1,
       "error_count": 0,
@@ -121,21 +121,56 @@
       ]
     },
     "gdelt": {
-      "last_fetch": "2026-12-02T02:19:06.791247+00:00",
-      "error_rate": 1.0,
-      "success_count": 0,
-      "error_count": 11,
-      "status": "failed",
-      "events_fetched": 0,
+      "last_fetch": "2026-12-02T04:16:12.391974+00:00",
+      "error_rate": 0.9090909090909091,
+      "success_count": 1,
+      "error_count": 10,
+      "status": "degraded",
+      "events_fetched": 7,
       "batches": {
         "attempted": 11,
-        "succeeded": 0,
-        "failed": 11,
-        "rate_limited": 10
+        "succeeded": 1,
+        "failed": 10,
+        "rate_limited": 6
       },
       "batch_results": [
         {
           "label": "domestic",
+          "status": "healthy",
+          "events_fetched": 7
+        },
+        {
+          "label": "malaysia_interest",
+          "status": "rate_limited",
+          "events_fetched": 0,
+          "reason": "http_429"
+        },
+        {
+          "label": "malaysia_interest",
+          "status": "failed",
+          "events_fetched": 0,
+          "reason": "non_json_response"
+        },
+        {
+          "label": "malaysia_interest",
+          "status": "rate_limited",
+          "events_fetched": 0,
+          "reason": "http_429"
+        },
+        {
+          "label": "malaysia_interest",
+          "status": "failed",
+          "events_fetched": 0,
+          "reason": "non_json_response"
+        },
+        {
+          "label": "malaysia_interest",
+          "status": "rate_limited",
+          "events_fetched": 0,
+          "reason": "http_429"
+        },
+        {
+          "label": "malaysia_interest",
           "status": "failed",
           "events_fetched": 0,
           "reason": "invalid_articles_response"
@@ -154,45 +189,9 @@
         },
         {
           "label": "malaysia_interest",
-          "status": "rate_limited",
+          "status": "failed",
           "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
-        },
-        {
-          "label": "malaysia_interest",
-          "status": "rate_limited",
-          "events_fetched": 0,
-          "reason": "http_429"
+          "reason": "non_json_response"
         },
         {
           "label": "malaysia_interest",
@@ -203,7 +202,7 @@
       ]
     },
     "parliament": {
-      "last_fetch": "2026-12-02T02:19:17.974605+00:00",
+      "last_fetch": "2026-12-02T04:16:23.738725+00:00",
       "error_rate": 0.0,
       "success_count": 1,
       "error_count": 0,
@@ -224,12 +223,12 @@
       ]
     },
     "court": {
-      "last_fetch": "2026-12-02T02:19:24.312835+00:00",
+      "last_fetch": "2026-12-02T04:16:30.074624+00:00",
       "error_rate": 0.0,
       "success_count": 1,
       "error_count": 0,
       "status": "healthy",
-      "events_fetched": 13,
+      "events_fetched": 15,
       "batches": {
         "attempted": 1,
         "succeeded": 1,
@@ -240,7 +239,7 @@
         {
           "label": "court",
           "status": "healthy",
-          "events_fetched": 13
+          "events_fetched": 15
         }
       ]
     },
