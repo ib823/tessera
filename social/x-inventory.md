@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-03T12:20:05.749Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-03T14:16:06.780Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -150,82 +150,6 @@ Every case we checked puts Israel in Bangkok, Pattaya, Phuket or Kuala Lumpur. T
 https://thefourthangle.pages.dev/issue/2014
 ```
 
-### Issue 2013 — Umno is collecting Najib's RM50m fine into a party account. No law limits or names the donors.
-
-> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2013-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2013`
-
-**1/7** _(hook — attach image, NO link)_ · 179 chars
-```
-Najib's RM50 million fine became a condition of house arrest on 18 September. By evening Umno was collecting for it in a party account: RM634,562 in three hours, by its own count.
-```
-**2/7** _(fact)_ · 152 chars
-```
-Tabung Solidariti Najib Razak takes gifts into an account in Umno's registered name, supervised by party HQ. Its launch set no cap, donor rule or audit.
-```
-**3/7** _(fact)_ · 159 chars
-```
-Najib announced the committee that first recommended the Act on 14 August 2015, amid the furore over RM2.6 billion in his accounts. The minister now says 2027.
-```
-**4/7** _(fact)_ · 178 chars
-```
-On 8 September the minister drafting the Act said, as a lawyer: without it 'many politicians will be charged with corruption'. Azalina Othman Said is also Umno information chief.
-```
-**5/7** _(reframe)_ · 148 chars
-```
-A fine can be crowdfunded through a party account only members may see. That is not a loophole in the political-financing law. There is no such law.
-```
-**6/7** _(analogy)_ · 148 chars
-```
-It is like a bank that promised a know-your-customer rule in 2015, studied it under four governments, and still takes deposits with no form to fill.
-```
-**7/7** _(view — ONLY post with the link)_ · 218 chars
-```
-The fine is raised in an account only party members may see, under a law that does not exist. Pakatan Harapan promised it in 2018; its government says 2027. One is a choice.
-
-https://thefourthangle.pages.dev/issue/2013
-```
-
-### Issue 2010 — Tabung Haji's RM3.4b profit in 2017 was a RM1.4b loss, a Royal Commission found
-
-> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2010-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2010`
-
-**1/7** _(hook — attach image, NO link)_ · 130 chars
-```
-Tabung Haji declared a RM3.4 billion profit for 2017 and paid hibah on it. A Royal Commission found 2017 was a RM1.4 billion loss.
-```
-**2/7** _(fact)_ · 153 chars
-```
-The commission found the chairman and several board members from 2014 to 2018 came from among politicians. The Act sets no competence test for the board.
-```
-**3/7** _(fact)_ · 149 chars
-```
-PwC's table shows the fund short after every payout from 2014. In 2017 it paid RM3.32 billion and ended RM4.09 billion short; hibah fell 72% in 2018.
-```
-**4/7** _(fact)_ · 152 chars
-```
-One section 22 test: assets cover liabilities. Depositors' money sat as equity from 2010; the books appeared to pass. The commission: misrepresentation.
-```
-**5/7** _(reframe)_ · 176 chars
-```
-On page 199 the commission asked the Government to consider publishing what it could. The report stayed classified almost four years. The stated reason: depositors might panic.
-```
-**6/7** _(analogy)_ · 148 chars
-```
-A savings fund loosens its write-down rule twice in a year, pays out on the result, then keeps the inspector's report in a drawer lest savers worry.
-```
-**7/7** _(view — ONLY post with the link)_ · 223 chars
-```
-Tabung Haji says it now pays on audited accounts. The politician ban has yet to reach Parliament. Four years of hibah rested on numbers the commission says the Act never allowed.
-
-https://thefourthangle.pages.dev/issue/2010
-```
-
 ### Issue 2009 — Malaysia names Mossad suspects, but no court has convicted one of spying
 
 > ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
@@ -266,7 +190,7 @@ https://thefourthangle.pages.dev/issue/2009
 
 ### Issue 2008 — Malaysia's new rules make firms vet their algorithms. The state's own are exempt.
 
-> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2008-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2008`
@@ -342,7 +266,7 @@ https://thefourthangle.pages.dev/issue/2007
 
 ### Issue 2006 — Graft charges over Sabah mining licences; the 1999 law to overhaul that system is still not in force
 
-> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2006-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2006`
@@ -380,7 +304,7 @@ https://thefourthangle.pages.dev/issue/2006
 
 ### Issue 2005 — MACC says a CEO took bribes to release payment, not to win the contract
 
-> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2005-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2005`
@@ -566,7 +490,7 @@ https://thefourthangle.pages.dev/issue/1996
 
 ### Issue 1995 — Singapore's chip case: four people and four firms charged. No Malaysian operator publicly charged.
 
-> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1995-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1995`
@@ -642,7 +566,7 @@ https://thefourthangle.pages.dev/issue/1992
 
 ### Issue 1990 — MACC recommended charges over the RM1.1B ARM chip deal. The deal continues.
 
-> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (anwar: google’s us$15b investment reflects confidence in tnb’s ability to ensure reliable ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1990-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1990`
@@ -676,7 +600,7 @@ https://thefourthangle.pages.dev/issue/1990
 
 ### Issue 1989 — Malaysian Palm Oil to China Dropped 39% Before Trump Met Xi
 
-> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (anwar: google’s us$15b investment reflects confidence in tnb’s ability to ensure reliable ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1989-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1989`
@@ -1014,7 +938,7 @@ https://thefourthangle.pages.dev/issue/1977
 
 ### Issue 1975 — E-money transactions hit 6.4 billion in 2025; PIDM does not directly insure the balances
 
-> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (sabah to get remaining rm900mil interim special grant tomorrow. rm600 million was paid ear). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1975-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1975`
@@ -1362,40 +1286,6 @@ The conviction closes a case. It does not change the financing rules that produc
 Connected elites across the political spectrum benefit from the absence of donor-disclosure law. Vulnerable households carry the longer-term fiscal cost.
 
 https://thefourthangle.pages.dev/issue/1944
-```
-
-### Issue 1887 — 18.4 billion e-payments in 2025, yet 63% of non-urban Malaysians used cash daily in a 2021 survey
-
-> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1887-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1887`
-
-**1/6** _(hook — attach image, NO link)_ · 132 chars
-```
-18.4 billion e-payment transactions in 2025, about 538 per Malaysian. The headline growth is real. The framing of the divide is not.
-```
-**2/6** _(fact)_ · 267 chars
-```
-DuitNow QR doubled to 3 billion transactions in 2025 with nearly 3 million touchpoints. Average e-money transaction size rose to RM43 from RM33. BNM AR 2024: DuitNow QR merchant payments worth RM31.1 billion over 2024. ReDI signed up 22,368 small traders by May 2025.
-```
-**3/6** _(fact)_ · 164 chars
-```
-PayNet's late-2021 survey found 36.2% of urban and 63.5% of non-urban Malaysians used cash daily. BNM's Basic Banking policy keeps cash services for basic accounts.
-```
-**4/6** _(fact)_ · 126 chars
-```
-RM2.8B is the 2025 scam impact across all channels, not e-wallet fraud. Banks blocked about RM1.2B of fraudulent transactions.
-```
-**5/6** _(reframe)_ · 135 chars
-```
-The real question is not how fast we reach 100% cashless. It is who gets left without working alternatives when the cash window closes.
-```
-**6/6** _(view — ONLY post with the link)_ · 212 chars
-```
-Malaysia has the rails. The next decade is about whether consumer protection catches up before more vulnerable users are pushed onto a system that cannot protect them.
-
-https://thefourthangle.pages.dev/issue/1887
 ```
 
 ### Issue 1867 — MACC: 1MDB Recovery Reaches RM31.3 Billion, 74.5% of RM42B Losses
@@ -1754,44 +1644,6 @@ Statelessness in Sabah is structural exclusion. It needs citizenship-pathway leg
 https://thefourthangle.pages.dev/issue/1247
 ```
 
-### Issue 1241 — SOSMA: 6,892 Detained 2012–2025 by Official Count; Suaram Says 20–28% Freed Without Charge
-
-> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1241-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1241`
-
-**1/7** _(hook — attach image, NO link)_ · 146 chars
-```
-6,892 people detained under SOSMA from 2012 to 2025, by the Home Minister's count. Suaram says 20-28% of SOSMA detainees walk free without charge.
-```
-**2/7** _(fact)_ · 151 chars
-```
-SOSMA Section 4 allows 28 days of pre-charge police detention since 2012. The Act replaced the ISA but retains extended investigative-detention powers.
-```
-**3/7** _(fact)_ · 163 chars
-```
-SUHAKAM announced a public inquiry in 2025 into alleged human rights violations linked to a 17 January 2025 Taiping Prison incident that led to a death in custody.
-```
-**4/7** _(fact)_ · 132 chars
-```
-Suaram's annual reports are a regularly cited civil-society source on SOSMA usage. Disaggregated official reporting remains limited.
-```
-**5/7** _(reframe)_ · 152 chars
-```
-SOSMA is a routine pre-charge detention regime. Suaram's reported 20-28% release-without-charge rate is the live editorial fact, not a one-time anomaly.
-```
-**6/7** _(analogy)_ · 160 chars
-```
-Like a 28-day holding cell where one in four to five occupants is released with no charge, and there is no fully disaggregated public log of who entered or why.
-```
-**7/7** _(view — ONLY post with the link)_ · 193 chars
-```
-Genuine SOSMA reform requires disaggregated public reporting on arrests, durations, charges and outcomes, not just renewal debates every five years.
-
-https://thefourthangle.pages.dev/issue/1241
-```
-
 ### Issue 1201 — Malaysia's 2024 Deficit 4.1%, 2025 Came In at 3.7%; PFFRA Targets Frame the Glide Path
 
 > ⚡ **Reactive: topic is live in the radar** (pac urges phb to fix or sell rm7bil in troubled assets. the parliamentary watchdog makes 1). Post now, don't wait for a slot.
@@ -1832,7 +1684,7 @@ https://thefourthangle.pages.dev/issue/1201
 
 ### Issue 1190 — EPF Flexible Account Withdrawals Reach RM14.79B by 30 June 2025
 
-> ⚡ **Reactive: topic is live in the radar** (no rm1bil cut in education development allocation, says deputy minister. wong kah woh says). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (sabah to get remaining rm900mil interim special grant tomorrow. rm600 million was paid ear). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1190-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1190`
@@ -2081,6 +1933,43 @@ Malaysia can stay out of Washington's sanctions and still guard its own label. P
 https://thefourthangle.pages.dev/issue/2017
 ```
 
+### Issue 2013 — Umno is collecting Najib's RM50m fine into a party account. No law limits or names the donors.
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2013-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2013`
+
+**1/7** _(hook — attach image, NO link)_ · 179 chars
+```
+Najib's RM50 million fine became a condition of house arrest on 18 September. By evening Umno was collecting for it in a party account: RM634,562 in three hours, by its own count.
+```
+**2/7** _(fact)_ · 152 chars
+```
+Tabung Solidariti Najib Razak takes gifts into an account in Umno's registered name, supervised by party HQ. Its launch set no cap, donor rule or audit.
+```
+**3/7** _(fact)_ · 159 chars
+```
+Najib announced the committee that first recommended the Act on 14 August 2015, amid the furore over RM2.6 billion in his accounts. The minister now says 2027.
+```
+**4/7** _(fact)_ · 178 chars
+```
+On 8 September the minister drafting the Act said, as a lawyer: without it 'many politicians will be charged with corruption'. Azalina Othman Said is also Umno information chief.
+```
+**5/7** _(reframe)_ · 148 chars
+```
+A fine can be crowdfunded through a party account only members may see. That is not a loophole in the political-financing law. There is no such law.
+```
+**6/7** _(analogy)_ · 148 chars
+```
+It is like a bank that promised a know-your-customer rule in 2015, studied it under four governments, and still takes deposits with no form to fill.
+```
+**7/7** _(view — ONLY post with the link)_ · 218 chars
+```
+The fine is raised in an account only party members may see, under a law that does not exist. Pakatan Harapan promised it in 2018; its government says 2027. One is a choice.
+
+https://thefourthangle.pages.dev/issue/2013
+```
+
 ### Issue 2012 — Eight Felda deals were audited in 2019. In 2026 MACC has files open on seven of them.
 
 - **Status:** PENDING
@@ -2149,6 +2038,43 @@ It is like a town that keeps drafting a fire code, files it away when the neighb
 A haze law would not put out the fires; Putrajaya said so in 2023. Its point was to tell Malaysian planters abroad the smoke follows them home. Two governments declined to say it.
 
 https://thefourthangle.pages.dev/issue/2011
+```
+
+### Issue 2010 — Tabung Haji's RM3.4b profit in 2017 was a RM1.4b loss, a Royal Commission found
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2010-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2010`
+
+**1/7** _(hook — attach image, NO link)_ · 130 chars
+```
+Tabung Haji declared a RM3.4 billion profit for 2017 and paid hibah on it. A Royal Commission found 2017 was a RM1.4 billion loss.
+```
+**2/7** _(fact)_ · 153 chars
+```
+The commission found the chairman and several board members from 2014 to 2018 came from among politicians. The Act sets no competence test for the board.
+```
+**3/7** _(fact)_ · 149 chars
+```
+PwC's table shows the fund short after every payout from 2014. In 2017 it paid RM3.32 billion and ended RM4.09 billion short; hibah fell 72% in 2018.
+```
+**4/7** _(fact)_ · 152 chars
+```
+One section 22 test: assets cover liabilities. Depositors' money sat as equity from 2010; the books appeared to pass. The commission: misrepresentation.
+```
+**5/7** _(reframe)_ · 176 chars
+```
+On page 199 the commission asked the Government to consider publishing what it could. The report stayed classified almost four years. The stated reason: depositors might panic.
+```
+**6/7** _(analogy)_ · 148 chars
+```
+A savings fund loosens its write-down rule twice in a year, pays out on the result, then keeps the inspector's report in a drawer lest savers worry.
+```
+**7/7** _(view — ONLY post with the link)_ · 223 chars
+```
+Tabung Haji says it now pays on audited accounts. The politician ban has yet to reach Parliament. Four years of hibah rested on numbers the commission says the Act never allowed.
+
+https://thefourthangle.pages.dev/issue/2010
 ```
 
 ### Issue 2003 — Malaysia Targets 80% Rice Self-Sufficiency by 2030; the Rate Fell to 53% in 2024
@@ -2950,6 +2876,39 @@ A quota cut without published targeting methodology, a transitional package or a
 https://thefourthangle.pages.dev/issue/1952
 ```
 
+### Issue 1887 — 18.4 billion e-payments in 2025, yet 63% of non-urban Malaysians used cash daily in a 2021 survey
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1887-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1887`
+
+**1/6** _(hook — attach image, NO link)_ · 132 chars
+```
+18.4 billion e-payment transactions in 2025, about 538 per Malaysian. The headline growth is real. The framing of the divide is not.
+```
+**2/6** _(fact)_ · 267 chars
+```
+DuitNow QR doubled to 3 billion transactions in 2025 with nearly 3 million touchpoints. Average e-money transaction size rose to RM43 from RM33. BNM AR 2024: DuitNow QR merchant payments worth RM31.1 billion over 2024. ReDI signed up 22,368 small traders by May 2025.
+```
+**3/6** _(fact)_ · 164 chars
+```
+PayNet's late-2021 survey found 36.2% of urban and 63.5% of non-urban Malaysians used cash daily. BNM's Basic Banking policy keeps cash services for basic accounts.
+```
+**4/6** _(fact)_ · 126 chars
+```
+RM2.8B is the 2025 scam impact across all channels, not e-wallet fraud. Banks blocked about RM1.2B of fraudulent transactions.
+```
+**5/6** _(reframe)_ · 135 chars
+```
+The real question is not how fast we reach 100% cashless. It is who gets left without working alternatives when the cash window closes.
+```
+**6/6** _(view — ONLY post with the link)_ · 212 chars
+```
+Malaysia has the rails. The next decade is about whether consumer protection catches up before more vulnerable users are pushed onto a system that cannot protect them.
+
+https://thefourthangle.pages.dev/issue/1887
+```
+
 ### Issue 1871 — Lahad Datu at 13: no kidnappings since 2020, but ESSCOM's island base stalled at 41%
 
 - **Status:** PENDING
@@ -3121,6 +3080,43 @@ Citizenship granted by undocumented substantive discretion is not citizenship. I
 After the 2024 maternal-citizenship amendment, transparency on Article 15A discretion remains the next reform: published criteria, statutory deadlines, disaggregated outcomes.
 
 https://thefourthangle.pages.dev/issue/1265
+```
+
+### Issue 1241 — SOSMA: 6,892 Detained 2012–2025 by Official Count; Suaram Says 20–28% Freed Without Charge
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1241-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1241`
+
+**1/7** _(hook — attach image, NO link)_ · 146 chars
+```
+6,892 people detained under SOSMA from 2012 to 2025, by the Home Minister's count. Suaram says 20-28% of SOSMA detainees walk free without charge.
+```
+**2/7** _(fact)_ · 151 chars
+```
+SOSMA Section 4 allows 28 days of pre-charge police detention since 2012. The Act replaced the ISA but retains extended investigative-detention powers.
+```
+**3/7** _(fact)_ · 163 chars
+```
+SUHAKAM announced a public inquiry in 2025 into alleged human rights violations linked to a 17 January 2025 Taiping Prison incident that led to a death in custody.
+```
+**4/7** _(fact)_ · 132 chars
+```
+Suaram's annual reports are a regularly cited civil-society source on SOSMA usage. Disaggregated official reporting remains limited.
+```
+**5/7** _(reframe)_ · 152 chars
+```
+SOSMA is a routine pre-charge detention regime. Suaram's reported 20-28% release-without-charge rate is the live editorial fact, not a one-time anomaly.
+```
+**6/7** _(analogy)_ · 160 chars
+```
+Like a 28-day holding cell where one in four to five occupants is released with no charge, and there is no fully disaggregated public log of who entered or why.
+```
+**7/7** _(view — ONLY post with the link)_ · 193 chars
+```
+Genuine SOSMA reform requires disaggregated public reporting on arrests, durations, charges and outcomes, not just renewal debates every five years.
+
+https://thefourthangle.pages.dev/issue/1241
 ```
 
 ### Issue 1229 — Kampung Baru Master Redevelopment Remains Unrealised; PKB Has Delivered Smaller Projects
