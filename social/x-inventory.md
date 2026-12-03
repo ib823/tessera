@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-03T02:21:06.495Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-03T04:16:40.457Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -78,40 +78,6 @@ Malaysia has written who watches a closed reservoir, and when. Before the first 
 https://thefourthangle.pages.dev/issue/2023
 ```
 
-### Issue 2019 — Malaysia backs the Rohingya genocide case. Its Immigration Act has no word for refugee.
-
-> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2019-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2019`
-
-**1/6** _(hook — attach image, NO link)_ · 152 chars
-```
-Malaysia backs The Gambia's genocide case against Myanmar, its foreign minister told an OIC meeting on 24 Sep. The World Court is due to rule on 19 Nov.
-```
-**2/6** _(fact)_ · 171 chars
-```
-The Immigration Act has no refugee category. Rohingya with UNHCR cards remain PATI, the official term for illegal immigrants, the National Security Council said on 10 Sep.
-```
-**3/6** _(fact)_ · 169 chars
-```
-Malaysia's own refugee registration began on 1 Jan with 4,010 detainees in Peninsular depots. By June, 78 Rohingya had been approved as refugees, the Home Minister said.
-```
-**4/6** _(fact)_ · 167 chars
-```
-A return programme for 5,000 Myanmar nationals began on 29 Sep. Records traced so far show no Rohingya sent; their return was under discussion, the PM told Parliament.
-```
-**5/6** _(reframe)_ · 127 chars
-```
-Abroad, Malaysia backs the genocide case for the Rohingya. At home, a Rohingya it recognises as a refugee holds a Special Pass.
-```
-**6/6** _(view — ONLY post with the link)_ · 197 chars
-```
-Whatever the World Court rules on 19 Nov, Malaysia's Immigration Act has no word for refugee. Malaysia chose a time-limited pass over a category in law.
-
-https://thefourthangle.pages.dev/issue/2019
-```
-
 ### Issue 2018 — Scam compensation: the law says courts 'shall' order it, if prosecutors ask
 
 > ⚡ **Reactive: topic is live in the radar** (anwar says putrajaya cuts new borrowing to rm70b, but legacy debts linger. kuala terenggan). Post now, don't wait for a slot.
@@ -144,6 +110,40 @@ The 2012 law binds the judge once a prosecutor asks. It binds no one to ask.
 If compensation hinges on prosecutorial discretion, the Attorney General's Chambers should publish the ledger: requests made, orders granted, and what victims are actually paid.
 
 https://thefourthangle.pages.dev/issue/2018
+```
+
+### Issue 2017 — 'Malaysian' crude: China logged 206 times what Malaysia recorded sending in 2025
+
+> ⚡ **Reactive: topic is live in the radar** (pac wants cooking oil quota reviewed to match actual demand. the committee says estimated ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2017-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2017`
+
+**1/6** _(hook — attach image, NO link)_ · 140 chars
+```
+China's customs logged 64.7 million tonnes of crude 'from Malaysia' in 2025. Malaysia's own trade statistics logged 314,000 tonnes to China.
+```
+**2/6** _(fact)_ · 149 chars
+```
+US Treasury said in November 2025 that Iran's military oil seller, Sepehr Energy Jahan, labelled its oil 'as Malaysian heavy crude, a common tactic'.
+```
+**3/6** _(fact)_ · 226 chars
+```
+China's 2025 'Malaysian' crude works out to 1.30m barrels a day, more than 2.5 times all the crude and condensate Malaysia produced. At 7.33 barrels a tonne. DOSM's preliminary 2025 output: 183.6m barrels, about 503,000 a day.
+```
+**4/6** _(fact)_ · 269 chars
+```
+Traders told Reuters in November 2025 the label was moving to 'Indonesian', after bank scrutiny and Malaysia's July 2025 vow to detain ships. In 2025 China's customs logged 14.5m tonnes of crude 'from Indonesia'. Indonesia's own statistics logged 0.17m tonnes to China.
+```
+**5/6** _(reframe)_ · 131 chars
+```
+The 'Malaysian' label on an oil cargo is a national asset. In 2025 it was stretched over more than 2.5 times Malaysia's own output.
+```
+**6/6** _(view — ONLY post with the link)_ · 202 chars
+```
+Malaysia can stay out of Washington's sanctions and still guard its own label. Provenance is no favour to Washington; honest 'Malaysian' cargoes trade on it.
+
+https://thefourthangle.pages.dev/issue/2017
 ```
 
 ### Issue 2016 — Peninsular data centres got their own water tariff in 2025. Still no EIA category
@@ -182,7 +182,7 @@ https://thefourthangle.pages.dev/issue/2016
 
 ### Issue 2014 — Southern Thailand: Mossad was named in two capitals. No case we checked puts Israel there.
 
-> ⚡ **Reactive: topic is live in the radar** (johor targets rm5b in halal investments, 5,000 new companies by 2030, state assembly told.). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (dewan rakyat lulus belanjawan 2027. rang undang-undang perbekalan itu diluluskan melalui u). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2014-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2014`
@@ -514,47 +514,9 @@ Whether charges follow or not, the lesson is the payment desk: scrutiny that sto
 https://thefourthangle.pages.dev/issue/2005
 ```
 
-### Issue 2003 — Malaysia Targets 80% Rice Self-Sufficiency by 2030; the Rate Fell to 53% in 2024
-
-> ⚡ **Reactive: topic is live in the radar** (johor targets rm5b in halal investments, 5,000 new companies by 2030, state assembly told.). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2003-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2003`
-
-**1/7** _(hook — attach image, NO link)_ · 172 chars
-```
-Malaysia targets 80% rice self-sufficiency by 2030. The actual rate fell to 52.9% in 2024. That is down from 56.2% a year earlier, moving away from the goal, not toward it.
-```
-**2/7** _(fact)_ · 219 chars
-```
-Rice self-sufficiency is sliding: 56.2% in 2023, then 52.9% in 2024. The competition regulator traces a longer fall from about 70% in 2017. The gap to the 80% target is now about 27 points, with five years left to 2030.
-```
-**3/7** _(fact)_ · 140 chars
-```
-In 2024 Malaysia imported 1.50m tonnes of rice, more than the 1.36m tonnes it grew, tying the staple to other governments' export decisions.
-```
-**4/7** _(fact)_ · 192 chars
-```
-Malaysia's food import bill reached RM93.8 billion in 2024, up 19.1% on the year before. DOSM says the bill reflects 'continued reliance on external sources for several essential commodities'.
-```
-**5/7** _(reframe)_ · 139 chars
-```
-The target climbs on paper while the rate falls in the field. A gap that widens each year is not closed by raising the number written down.
-```
-**6/7** _(analogy)_ · 178 chars
-```
-Setting a higher self-sufficiency target while output drops is like lifting your savings goal as your income shrinks. The number on paper rises; the balance in the account falls.
-```
-**7/7** _(view — ONLY post with the link)_ · 173 chars
-```
-A government can set a target but not guarantee a harvest. Rice security is decided in the paddy field, not the policy document.
-
-https://thefourthangle.pages.dev/issue/2003
-```
-
 ### Issue 2000 — Article 49A's expulsion carve-out, blocked from court by the Societies Act
 
-> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2000-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2000`
@@ -778,7 +740,7 @@ https://thefourthangle.pages.dev/issue/1995
 
 ### Issue 1992 — Apex court releases courtroom audio after a dispute over what its bench said.
 
-> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1992-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1992`
@@ -1222,7 +1184,7 @@ https://thefourthangle.pages.dev/issue/1978
 
 ### Issue 1977 — Johor Voted 40-16 to Add Five Appointed Assemblymen After Legal Adviser Said No
 
-> ⚡ **Reactive: topic is live in the radar** (johor targets rm5b in halal investments, 5,000 new companies by 2030, state assembly told.). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (johor open to reviewing concession contracts over bumiputera contractors’ complaints, exco). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1977-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1977`
@@ -1370,7 +1332,7 @@ https://thefourthangle.pages.dev/issue/1972
 
 ### Issue 1971 — Shah Alam's forest corridor fell to a backdated gazette; courts never asked if it was lawful
 
-> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1971-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1971`
@@ -1436,78 +1398,6 @@ Penang needs a public dashboard tracking residents, rents, and local retention, 
 https://thefourthangle.pages.dev/issue/1970
 ```
 
-### Issue 1965 — US tariff reset after Supreme Court ruling leaves Malaysia worse off
-
-> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1965-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1965`
-
-**1/6** _(hook — attach image, NO link)_ · 142 chars
-```
-The US Supreme Court struck down Trump's IEEPA tariffs on 20 February. Within a month, Malaysia faced a new surcharge and a Section 301 probe.
-```
-**2/6** _(fact)_ · 153 chars
-```
-The Court ruled IEEPA does not authorise tariffs. Section 301 does: USTR may impose duties 'for such time as' it deems appropriate, with no maximum rate.
-```
-**3/6** _(fact)_ · 168 chars
-```
-Chips make up 68% of Malaysia's E&E exports to the US, and American firms operating here ship 65% of those chips, then-trade minister Tengku Zafrul said in August 2025.
-```
-**4/6** _(fact)_ · 92 chars
-```
-A forced-labour probe across 60 economies, Malaysia among them, hands the US a second front.
-```
-**5/6** _(reframe)_ · 124 chars
-```
-The court victory was a trap. IEEPA tariffs fell, and Section 301 duties, if imposed, carry no fixed time limit or rate cap.
-```
-**6/6** _(view — ONLY post with the link)_ · 207 chars
-```
-The vulnerability is real but leverage is underestimated. Malaysia lacks not options but political will to convert CPTPP, RCEP, and the NSSP into actual strategy.
-
-https://thefourthangle.pages.dev/issue/1965
-```
-
-### Issue 1963 — Data centres vs Johor's water: the curbs cite water, then spare AI centres
-
-> ⚡ **Reactive: topic is live in the radar** (johor targets rm5b in halal investments, 5,000 new companies by 2030, state assembly told.). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1963-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1963`
-
-**1/7** _(hook — attach image, NO link)_ · 259 chars
-```
-Malaysia is betting its future on data centres. Johor residents are asking who'll be left with water. Gelang Patah residents protested a China-based site. Power applications from data centres passed 11,000MW by December 2024, about 40% of Peninsular capacity.
-```
-**2/7** _(fact)_ · 143 chars
-```
-AI applications are 'easily approved', the PM said. AMRO calls the AI boom a key driver of the build-out, and AI work highly compute-intensive.
-```
-**3/7** _(fact)_ · 145 chars
-```
-The PM cited water too. In June 2026 the energy and water minister gave national totals only: centres drew 28.68 million litres a day in January.
-```
-**4/7** _(fact)_ · 253 chars
-```
-Johor went from almost no data centre capacity in 2020 to about 80% of Malaysia's operating capacity in 2024, AMRO says. More than half its centres exceed 100MW, driven by demand from international operators that provide cloud and AI-intensive services.
-```
-**5/7** _(reframe)_ · 84 chars
-```
-The federal line asks what a centre computes, not how much water and power it draws.
-```
-**6/7** _(analogy)_ · 81 chars
-```
-Like a water ration that checks what each house is for, not what its meter reads.
-```
-**7/7** _(view — ONLY post with the link)_ · 175 chars
-```
-The ambition is not wrong. The filter is. Judge each centre by the water and power it draws, and publish the figures site by site.
-
-https://thefourthangle.pages.dev/issue/1963
-```
-
 ### Issue 1955 — Government Raya Open Houses Cancelled: Modest Savings, Real Trade-offs
 
 > ⚡ **Reactive: topic is live in the radar** (anwar says putrajaya cuts new borrowing to rm70b, but legacy debts linger. kuala terenggan). Post now, don't wait for a slot.
@@ -1540,6 +1430,40 @@ The question is not whether to host this year. It is whether procurement for off
 Symbolic austerity is real signalling, but small in fiscal terms. A durable answer is published procurement and audited costs for official festive events, not an on-off switch.
 
 https://thefourthangle.pages.dev/issue/1955
+```
+
+### Issue 1952 — RON95 Quota Cut, April to August 2026: The 90% 'Unaffected' Figure Had No Published Basis
+
+> ⚡ **Reactive: topic is live in the radar** (pac wants cooking oil quota reviewed to match actual demand. the committee says estimated ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1952-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1952`
+
+**1/6** _(hook — attach image, NO link)_ · 264 chars
+```
+From 1 April 2026, RON95 stayed at RM1.99 only for the first 200 litres. MOF said nearly 90% of users would not be affected. MOF gave no methodology or sample period for the figure and called the cut temporary. The quota returned to 300 litres on 1 September 2026.
+```
+**2/6** _(fact)_ · 247 chars
+```
+Above-quota RON95 sold at the weekly unsubsidised price from 1 April. The week of 16-22 April listed RM4.02 versus the subsidised RM1.99. That gap is about 102% per litre. RM3.87 applied from 26 March to 8 April and from 23 to 29 April, a 94% gap.
+```
+**3/6** _(fact)_ · 236 chars
+```
+Indonesia's earlier subsidy cuts ran with direct cash assistance such as BLT BBM. Malaysia kept STR and SARA but added no dedicated BUDI95 transfer. Each country's quota design, transfer and timing differ; the comparison is directional.
+```
+**4/6** _(fact)_ · 251 chars
+```
+E-hailing operators kept a separate 800-litre monthly ceiling. MOF published no usage spread showing which other users cross 200 litres. The quota cut took effect four days after the Aidilfitri festive price-control scheme for goods ended on 28 March.
+```
+**5/6** _(reframe)_ · 135 chars
+```
+The question is not whether 90% escaped the cut. It is whether even a temporary cut can rest on a number published without its working.
+```
+**6/6** _(view — ONLY post with the link)_ · 210 chars
+```
+A quota cut without published targeting methodology, a transitional package or an alternatives plan rests on assertion. Show the arithmetic before the price changes.
+
+https://thefourthangle.pages.dev/issue/1952
 ```
 
 ### Issue 1951 — Seven Ships, One Phone Call: Malaysia Off Iran's Safe List, Cleared by PM Direct Appeal
@@ -1714,7 +1638,7 @@ https://thefourthangle.pages.dev/issue/1805
 
 ### Issue 1751 — MRT3 Circle Line: Budget 2023 Targets ~RM45B Total, Down from RM68B in 2018
 
-> ⚡ **Reactive: topic is live in the radar** (johor targets rm5b in halal investments, 5,000 new companies by 2030, state assembly told.). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1751-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1751`
@@ -1824,7 +1748,7 @@ https://thefourthangle.pages.dev/issue/1618
 
 ### Issue 1445 — Medical Tourism Hit RM2.72B in 2024; 2030 Target RM12B, Public Specialist Shortages Persist
 
-> ⚡ **Reactive: topic is live in the radar** (johor targets rm5b in halal investments, 5,000 new companies by 2030, state assembly told.). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1445-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1445`
@@ -1862,7 +1786,7 @@ https://thefourthangle.pages.dev/issue/1445
 
 ### Issue 1325 — Maternal Citizenship Amendment Passed 2024; March 2025 Court Settlement Covered Pre-Amendment Cases
 
-> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1325-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1325`
@@ -1896,7 +1820,7 @@ https://thefourthangle.pages.dev/issue/1325
 
 ### Issue 1294 — Six States and Federal Territories Named in Legal Challenge Over Post-Indira Conversion Laws
 
-> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1294-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1294`
@@ -1930,7 +1854,7 @@ https://thefourthangle.pages.dev/issue/1294
 
 ### Issue 1292 — POCA Allows 2-Year Renewable Detention; Federal Court Voided Its Review Ban in 2022
 
-> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1292-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1292`
@@ -1968,7 +1892,7 @@ https://thefourthangle.pages.dev/issue/1292
 
 ### Issue 1267 — Malaysia Hosts 2.13 Million Registered Migrant Workers, Three Years at Tier 2 on Trafficking
 
-> ⚡ **Reactive: topic is live in the radar** (johor targets rm5b in halal investments, 5,000 new companies by 2030, state assembly told.). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (one in four jobs, rm14.4b in value: sabah tourism’s economic clout on display. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1267-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1267`
@@ -2002,40 +1926,6 @@ Like a factory that treats its workers' welfare as a compliance line item: essen
 Wider Employment Act coverage is necessary but not sufficient. The 2025 TIP asks Malaysia to identify victims in palm oil and gloves and to prosecute trafficking cases.
 
 https://thefourthangle.pages.dev/issue/1267
-```
-
-### Issue 1265 — Article 15A Citizenship Applications: No Published Success Criteria, Documented Multi-Year Waits
-
-> ⚡ **Reactive: topic is live in the radar** (najib drops bid to revive rm1.9mil suit against tommy thomas. former prime minister withdr). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1265-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1265`
-
-**1/6** _(hook — attach image, NO link)_ · 150 chars
-```
-Article 15A is a discretionary citizenship route used by stateless children. JPN publishes application conditions but no substantive success criteria.
-```
-**2/6** _(fact)_ · 135 chars
-```
-Article 15A grants federal-government discretion to register minors as citizens. The transparency question is the substantive criteria.
-```
-**3/6** _(fact)_ · 157 chars
-```
-The 2024 Constitution (Amendment) Bill fixes the maternal-citizenship gap and lowers Article 15A's age limit from 21 to 18, but leaves the discretion intact.
-```
-**4/6** _(fact)_ · 261 chars
-```
-SUHAKAM reports that stateless children face lack of identity documents, school-admission delays or denial, and high medical costs or denial of care. Malay Mail reported in 2019 that one Article 15A applicant won citizenship after more than a decade of waiting.
-```
-**5/6** _(reframe)_ · 158 chars
-```
-Citizenship granted by undocumented substantive discretion is not citizenship. It is favour. The fix is publishing success criteria, not amending the article.
-```
-**6/6** _(view — ONLY post with the link)_ · 220 chars
-```
-After the 2024 maternal-citizenship amendment, transparency on Article 15A discretion remains the next reform: published criteria, statutory deadlines, disaggregated outcomes.
-
-https://thefourthangle.pages.dev/issue/1265
 ```
 
 ### Issue 1247 — Sabah Statelessness: 500,000 to 1 Million People by a 2022 Estimate; No Official Count
@@ -2150,7 +2040,7 @@ https://thefourthangle.pages.dev/issue/1229
 
 ### Issue 1201 — Malaysia's 2024 Deficit 4.1%, 2025 Came In at 3.7%; PFFRA Targets Frame the Glide Path
 
-> ⚡ **Reactive: topic is live in the radar** (johor targets rm5b in halal investments, 5,000 new companies by 2030, state assembly told.). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (pac urges phb to fix or sell rm7bil in troubled assets. the parliamentary watchdog makes 1). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1201-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1201`
@@ -2410,37 +2300,37 @@ Oversight did happen: PAC reports, declassification, a CBT charge that ended in 
 https://thefourthangle.pages.dev/issue/0154
 ```
 
-### Issue 2017 — 'Malaysian' crude: China logged 206 times what Malaysia recorded sending in 2025
+### Issue 2019 — Malaysia backs the Rohingya genocide case. Its Immigration Act has no word for refugee.
 
 - **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2017-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2017`
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2019-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2019`
 
-**1/6** _(hook — attach image, NO link)_ · 140 chars
+**1/6** _(hook — attach image, NO link)_ · 152 chars
 ```
-China's customs logged 64.7 million tonnes of crude 'from Malaysia' in 2025. Malaysia's own trade statistics logged 314,000 tonnes to China.
+Malaysia backs The Gambia's genocide case against Myanmar, its foreign minister told an OIC meeting on 24 Sep. The World Court is due to rule on 19 Nov.
 ```
-**2/6** _(fact)_ · 149 chars
+**2/6** _(fact)_ · 171 chars
 ```
-US Treasury said in November 2025 that Iran's military oil seller, Sepehr Energy Jahan, labelled its oil 'as Malaysian heavy crude, a common tactic'.
+The Immigration Act has no refugee category. Rohingya with UNHCR cards remain PATI, the official term for illegal immigrants, the National Security Council said on 10 Sep.
 ```
-**3/6** _(fact)_ · 226 chars
+**3/6** _(fact)_ · 169 chars
 ```
-China's 2025 'Malaysian' crude works out to 1.30m barrels a day, more than 2.5 times all the crude and condensate Malaysia produced. At 7.33 barrels a tonne. DOSM's preliminary 2025 output: 183.6m barrels, about 503,000 a day.
+Malaysia's own refugee registration began on 1 Jan with 4,010 detainees in Peninsular depots. By June, 78 Rohingya had been approved as refugees, the Home Minister said.
 ```
-**4/6** _(fact)_ · 269 chars
+**4/6** _(fact)_ · 167 chars
 ```
-Traders told Reuters in November 2025 the label was moving to 'Indonesian', after bank scrutiny and Malaysia's July 2025 vow to detain ships. In 2025 China's customs logged 14.5m tonnes of crude 'from Indonesia'. Indonesia's own statistics logged 0.17m tonnes to China.
+A return programme for 5,000 Myanmar nationals began on 29 Sep. Records traced so far show no Rohingya sent; their return was under discussion, the PM told Parliament.
 ```
-**5/6** _(reframe)_ · 131 chars
+**5/6** _(reframe)_ · 127 chars
 ```
-The 'Malaysian' label on an oil cargo is a national asset. In 2025 it was stretched over more than 2.5 times Malaysia's own output.
+Abroad, Malaysia backs the genocide case for the Rohingya. At home, a Rohingya it recognises as a refugee holds a Special Pass.
 ```
-**6/6** _(view — ONLY post with the link)_ · 202 chars
+**6/6** _(view — ONLY post with the link)_ · 197 chars
 ```
-Malaysia can stay out of Washington's sanctions and still guard its own label. Provenance is no favour to Washington; honest 'Malaysian' cargoes trade on it.
+Whatever the World Court rules on 19 Nov, Malaysia's Immigration Act has no word for refugee. Malaysia chose a time-limited pass over a category in law.
 
-https://thefourthangle.pages.dev/issue/2017
+https://thefourthangle.pages.dev/issue/2019
 ```
 
 ### Issue 2011 — Sarawak haze hit API 475. The haze law Cabinet backed in 2020 was dropped in 2023.
@@ -2478,6 +2368,43 @@ It is like a town that keeps drafting a fire code, files it away when the neighb
 A haze law would not put out the fires; Putrajaya said so in 2023. Its point was to tell Malaysian planters abroad the smoke follows them home. Two governments declined to say it.
 
 https://thefourthangle.pages.dev/issue/2011
+```
+
+### Issue 2003 — Malaysia Targets 80% Rice Self-Sufficiency by 2030; the Rate Fell to 53% in 2024
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2003-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2003`
+
+**1/7** _(hook — attach image, NO link)_ · 172 chars
+```
+Malaysia targets 80% rice self-sufficiency by 2030. The actual rate fell to 52.9% in 2024. That is down from 56.2% a year earlier, moving away from the goal, not toward it.
+```
+**2/7** _(fact)_ · 219 chars
+```
+Rice self-sufficiency is sliding: 56.2% in 2023, then 52.9% in 2024. The competition regulator traces a longer fall from about 70% in 2017. The gap to the 80% target is now about 27 points, with five years left to 2030.
+```
+**3/7** _(fact)_ · 140 chars
+```
+In 2024 Malaysia imported 1.50m tonnes of rice, more than the 1.36m tonnes it grew, tying the staple to other governments' export decisions.
+```
+**4/7** _(fact)_ · 192 chars
+```
+Malaysia's food import bill reached RM93.8 billion in 2024, up 19.1% on the year before. DOSM says the bill reflects 'continued reliance on external sources for several essential commodities'.
+```
+**5/7** _(reframe)_ · 139 chars
+```
+The target climbs on paper while the rate falls in the field. A gap that widens each year is not closed by raising the number written down.
+```
+**6/7** _(analogy)_ · 178 chars
+```
+Setting a higher self-sufficiency target while output drops is like lifting your savings goal as your income shrinks. The number on paper rises; the balance in the account falls.
+```
+**7/7** _(view — ONLY post with the link)_ · 173 chars
+```
+A government can set a target but not guarantee a harvest. Rice security is decided in the paddy field, not the policy document.
+
+https://thefourthangle.pages.dev/issue/2003
 ```
 
 ### Issue 2002 — Malaysia's Diabetes Rate Dipped in 2023; the Obesity Driving It Kept Climbing
@@ -2801,6 +2728,76 @@ Whatever its political limits, the task now is making the DPP function as actual
 https://thefourthangle.pages.dev/issue/1966
 ```
 
+### Issue 1965 — US tariff reset after Supreme Court ruling leaves Malaysia worse off
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1965-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1965`
+
+**1/6** _(hook — attach image, NO link)_ · 142 chars
+```
+The US Supreme Court struck down Trump's IEEPA tariffs on 20 February. Within a month, Malaysia faced a new surcharge and a Section 301 probe.
+```
+**2/6** _(fact)_ · 153 chars
+```
+The Court ruled IEEPA does not authorise tariffs. Section 301 does: USTR may impose duties 'for such time as' it deems appropriate, with no maximum rate.
+```
+**3/6** _(fact)_ · 168 chars
+```
+Chips make up 68% of Malaysia's E&E exports to the US, and American firms operating here ship 65% of those chips, then-trade minister Tengku Zafrul said in August 2025.
+```
+**4/6** _(fact)_ · 92 chars
+```
+A forced-labour probe across 60 economies, Malaysia among them, hands the US a second front.
+```
+**5/6** _(reframe)_ · 124 chars
+```
+The court victory was a trap. IEEPA tariffs fell, and Section 301 duties, if imposed, carry no fixed time limit or rate cap.
+```
+**6/6** _(view — ONLY post with the link)_ · 207 chars
+```
+The vulnerability is real but leverage is underestimated. Malaysia lacks not options but political will to convert CPTPP, RCEP, and the NSSP into actual strategy.
+
+https://thefourthangle.pages.dev/issue/1965
+```
+
+### Issue 1963 — Data centres vs Johor's water: the curbs cite water, then spare AI centres
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1963-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1963`
+
+**1/7** _(hook — attach image, NO link)_ · 259 chars
+```
+Malaysia is betting its future on data centres. Johor residents are asking who'll be left with water. Gelang Patah residents protested a China-based site. Power applications from data centres passed 11,000MW by December 2024, about 40% of Peninsular capacity.
+```
+**2/7** _(fact)_ · 143 chars
+```
+AI applications are 'easily approved', the PM said. AMRO calls the AI boom a key driver of the build-out, and AI work highly compute-intensive.
+```
+**3/7** _(fact)_ · 145 chars
+```
+The PM cited water too. In June 2026 the energy and water minister gave national totals only: centres drew 28.68 million litres a day in January.
+```
+**4/7** _(fact)_ · 253 chars
+```
+Johor went from almost no data centre capacity in 2020 to about 80% of Malaysia's operating capacity in 2024, AMRO says. More than half its centres exceed 100MW, driven by demand from international operators that provide cloud and AI-intensive services.
+```
+**5/7** _(reframe)_ · 84 chars
+```
+The federal line asks what a centre computes, not how much water and power it draws.
+```
+**6/7** _(analogy)_ · 81 chars
+```
+Like a water ration that checks what each house is for, not what its meter reads.
+```
+**7/7** _(view — ONLY post with the link)_ · 175 chars
+```
+The ambition is not wrong. The filter is. Judge each centre by the water and power it draws, and publish the figures site by site.
+
+https://thefourthangle.pages.dev/issue/1963
+```
+
 ### Issue 1962 — Generals charged at last; MACC's procurement probe spans 4,600-plus projects
 
 - **Status:** PENDING
@@ -3106,39 +3103,6 @@ Hormuz raised the cost of input dependency. NAFAS buffer stocks exist, but with 
 https://thefourthangle.pages.dev/issue/1953
 ```
 
-### Issue 1952 — RON95 Quota Cut, April to August 2026: The 90% 'Unaffected' Figure Had No Published Basis
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1952-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1952`
-
-**1/6** _(hook — attach image, NO link)_ · 264 chars
-```
-From 1 April 2026, RON95 stayed at RM1.99 only for the first 200 litres. MOF said nearly 90% of users would not be affected. MOF gave no methodology or sample period for the figure and called the cut temporary. The quota returned to 300 litres on 1 September 2026.
-```
-**2/6** _(fact)_ · 247 chars
-```
-Above-quota RON95 sold at the weekly unsubsidised price from 1 April. The week of 16-22 April listed RM4.02 versus the subsidised RM1.99. That gap is about 102% per litre. RM3.87 applied from 26 March to 8 April and from 23 to 29 April, a 94% gap.
-```
-**3/6** _(fact)_ · 236 chars
-```
-Indonesia's earlier subsidy cuts ran with direct cash assistance such as BLT BBM. Malaysia kept STR and SARA but added no dedicated BUDI95 transfer. Each country's quota design, transfer and timing differ; the comparison is directional.
-```
-**4/6** _(fact)_ · 251 chars
-```
-E-hailing operators kept a separate 800-litre monthly ceiling. MOF published no usage spread showing which other users cross 200 litres. The quota cut took effect four days after the Aidilfitri festive price-control scheme for goods ended on 28 March.
-```
-**5/6** _(reframe)_ · 135 chars
-```
-The question is not whether 90% escaped the cut. It is whether even a temporary cut can rest on a number published without its working.
-```
-**6/6** _(view — ONLY post with the link)_ · 210 chars
-```
-A quota cut without published targeting methodology, a transitional package or an alternatives plan rests on assertion. Show the arithmetic before the price changes.
-
-https://thefourthangle.pages.dev/issue/1952
-```
-
 ### Issue 1871 — Lahad Datu at 13: no kidnappings since 2020, but ESSCOM's island base stalled at 41%
 
 - **Status:** PENDING
@@ -3240,6 +3204,39 @@ Like renewing a licence with a tick-box form: the paperwork advances, the underl
 A law permitting 28-day pre-charge detention warrants substantive review at every renewal, anchored on official detention counts and Suaram's release-without-charge data.
 
 https://thefourthangle.pages.dev/issue/1298
+```
+
+### Issue 1265 — Article 15A Citizenship Applications: No Published Success Criteria, Documented Multi-Year Waits
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1265-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1265`
+
+**1/6** _(hook — attach image, NO link)_ · 150 chars
+```
+Article 15A is a discretionary citizenship route used by stateless children. JPN publishes application conditions but no substantive success criteria.
+```
+**2/6** _(fact)_ · 135 chars
+```
+Article 15A grants federal-government discretion to register minors as citizens. The transparency question is the substantive criteria.
+```
+**3/6** _(fact)_ · 157 chars
+```
+The 2024 Constitution (Amendment) Bill fixes the maternal-citizenship gap and lowers Article 15A's age limit from 21 to 18, but leaves the discretion intact.
+```
+**4/6** _(fact)_ · 261 chars
+```
+SUHAKAM reports that stateless children face lack of identity documents, school-admission delays or denial, and high medical costs or denial of care. Malay Mail reported in 2019 that one Article 15A applicant won citizenship after more than a decade of waiting.
+```
+**5/6** _(reframe)_ · 158 chars
+```
+Citizenship granted by undocumented substantive discretion is not citizenship. It is favour. The fix is publishing success criteria, not amending the article.
+```
+**6/6** _(view — ONLY post with the link)_ · 220 chars
+```
+After the 2024 maternal-citizenship amendment, transparency on Article 15A discretion remains the next reform: published criteria, statutory deadlines, disaggregated outcomes.
+
+https://thefourthangle.pages.dev/issue/1265
 ```
 
 ### Issue 0146 — Gig Workers Act 2025: Mandatory SOCSO Registration; EPF Retirement Still Outside
