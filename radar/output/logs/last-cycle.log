@@ -1,51 +1,50 @@
-[32m2026-12-05 12:12:20[0m | [1mINFO    [0m | [36mmain                [0m | T4A Radar starting
-[32m2026-12-05 12:12:20[0m | [33m[1mWARNING [0m | [36msource_aggregator   [0m | TWITTER_BEARER_TOKEN not set — skipping Twitter source
-[32m2026-12-05 12:12:20[0m | [1mINFO    [0m | [36msource_aggregator   [0m | Initialized 5 source connectors: ['news_rss', 'reddit', 'gdelt', 'parliament', 'court']
-[32m2026-12-05 12:12:21[0m | [1mINFO    [0m | [36mstreams             [0m | Initialized 6/6 streams: ['volume_monitor', 'cascade_tracker', 'polarization', 'narrative_fragmentation', 'network_bridge', 'silence_detector']
-[32m2026-12-05 12:12:21[0m | [1mINFO    [0m | [36mstate               [0m | Loaded state from /home/runner/work/tessera/tessera/radar/output/state.json
-[32m2026-12-05 12:12:21[0m | [1mINFO    [0m | [36mfusion              [0m | Loaded 462 topics from state
-[32m2026-12-05 12:12:21[0m | [1mINFO    [0m | [36mmain                [0m | Running single cycle (--once)
-[32m2026-12-05 12:12:21[0m | [1mINFO    [0m | [36mcycle               [0m | Cycle started at 2026-12-05T12:12:21.094756+00:00
-[32m2026-12-05 12:12:28[0m | [1mINFO    [0m | [36msource.news_rss     [0m | Fetched 439 events
-[32m2026-12-05 12:12:29[0m | [1mINFO    [0m | [36msource.reddit       [0m | Fetched 0 events
-[32m2026-12-05 12:12:53[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT domestic request failed: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)
-[32m2026-12-05 12:13:05[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-05 12:13:17[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-05 12:13:29[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-05 12:13:41[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-05 12:13:53[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-05 12:14:07[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-05 12:14:19[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-05 12:14:30[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-05 12:14:41[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-05 12:14:52[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-05 12:14:52[0m | [1mINFO    [0m | [36msource.gdelt        [0m | Fetched 0 events
-[32m2026-12-05 12:15:03[0m | [1mINFO    [0m | [36msource.parliament   [0m | Fetched 9 events
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msource.court        [0m | Fetched 5 events
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msource_aggregator   [0m | Aggregated 453 events from 5 sources
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36mcycle               [0m | Fetched 453 events
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36mforeign_events      [0m | Foreign events buffer: 385 within 24h (154 pruned)
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0001 [bill_reading] "Beyond border security, Serikin hopes new ICQS will unlock trade, tourism and jobs. BAU, Dec 4 — The construction of the RM43.66 million Immigration, Customs, Quarantine and Security (ICQS) Complex al" importance=0.54
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0002 [high_court_ruling] "DPM Zahid in Doha for talks, Doha Forum appearances. DOHA, Dec 5 — Deputy Prime Minister Datuk Seri Dr Ahmad Zahid Hamidi arrived here today for a four-day working visit, hi..." importance=0.31
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0003 [bill_reading] "Anwar: Malaysia will stand firm on Singapore border issues, but talks must stay productive. IPOH, Dec 5 — Malaysia remains committed to protecting its national interests while ensuring negotiations wi" importance=0.46
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0004 [bill_reading] "Remand extended for trio held over SPM paper leak. Acting Ipoh police chief Sajidan Abdul Sukor says the suspects' remand has been extended until Dec 8." importance=0.41
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0005 [federal_court_ruling] "US Army prepares to execute Fort Hood shooter Nidal Hasan. The US Army is preparing to execute Nidal Hasan, whose lawyers have filed a habeas corpus petition in a federal court in Kansas in a last-dit" importance=0.56
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0006 [bill_reading] "Malaysia, Singapore update Johor Strait boundary coordinates in new pact, say Anwar and Wong. KUALA LUMPUR, Dec 5 — Malaysia and Singapore have signed a supplementary agreement updating the geographic" importance=0.46
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0007 [bill_reading] "Malaysia, Singapore exchange nuclear safety pact as both weigh nuclear power options, say Anwar and Wong. KUALA LUMPUR, Dec 5 — Malaysia and Singapore have formalised closer cooperation on nuclear saf" importance=0.46
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0008 [bill_reading] "Saravanan sedia pertahan Tapah. Timbalan Presiden MIC, M Saravanan, mewakili Parlimen Tapah sejak 2008." importance=0.46
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0009 [high_court_ruling] "Kelantan MP expected to face Syariah charge tomorrow over remarks on Prophet Muhammad’s companions. KOTA BHARU, Dec 5 — A Kelantan Opposition MP is expected to be charged at the Syariah Court tomorrow" importance=0.46
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0010 [bill_reading] "Same faces, same loans? Minister wants Tekun Nasional to find new entrepreneurs too as funding rises to RM1.3b. BUTTERWORTH, Dec 5 — Tabung Ekonomi Kumpulan Usaha Niaga (Tekun) Nasional has approved R" importance=0.48
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0011 [high_court_ruling] "Domestic inquiries: substance must prevail over form. The absence of a formal domestic inquiry does not automatically render a dismissal unlawful, as the Industrial Court will examine the evidence afr" importance=0.36
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0012 [bill_reading] "Parents conspiring to leak exam papers could face jail term, warns lawyer. Mahmud Jumaat says parents may be prosecuted under the Official Secrets Act if it is proven that they solicited, or bought, l" importance=0.41
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0013 [bill_reading] "Middle powers like Malaysia matter because they help build trust, Zahid says at Doha Forum roundtable. DOHA, Dec 5 — Malaysia hopes that middle powers will play a greater role in shaping the global or" importance=0.46
-[32m2026-12-05 12:15:09[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0014 [high_court_ruling] "Middle powers like Malaysia matter because they help build trust, Zahid says at Doha Forum roundtable. DOHA, Dec 5 — Malaysia hopes that middle powers will play a greater role in shaping the global or" importance=0.36
-[32m2026-12-05 12:15:11[0m | [1mINFO    [0m | [36mcycle               [0m | Streams processed: {'network_bridge': 'ok', 'polarization': 'ok', 'narrative_fragmentation': 'ok', 'silence_detector': 'ok', 'cascade_tracker': 'ok', 'volume_monitor': 'ok'}
-[32m2026-12-05 12:15:11[0m | [1mINFO    [0m | [36mcycle               [0m | Matched 27 config keywords in events. Top: [('government', 32), ('minister', 27), ('chinese', 19), ('india', 18), ('prime minister', 13), ('policy', 6), ('economy', 6), ('indian', 6), ('election', 5), ('opposition', 5)]
-[32m2026-12-05 12:15:11[0m | [1mINFO    [0m | [36mcycle               [0m | Silence detector: 11 events monitored, 11 flagged
-[32m2026-12-05 12:15:11[0m | [1mINFO    [0m | [36mfusion              [0m | Archived 2 low-score topics
-[32m2026-12-05 12:15:11[0m | [1mINFO    [0m | [36mcycle               [0m | Issue queue: 464 active topics
-[32m2026-12-05 12:15:11[0m | [1mINFO    [0m | [36moutput              [0m | 464 active issues, 4 new, 2 pruned
-[32m2026-12-05 12:15:11[0m | [1mINFO    [0m | [36mstate               [0m | Loaded state from /home/runner/work/tessera/tessera/radar/output/state.json
-[32m2026-12-05 12:15:39[0m | [1mINFO    [0m | [36mcycle               [0m | Predictions: days_of_data=228  hmm=OK/57  cox=RT/464  sarima=RT/464
-[32m2026-12-05 12:15:39[0m | [1mINFO    [0m | [36mcycle               [0m | Silence watch: 25 picks over threshold (queue=464)
-[32m2026-12-05 12:15:40[0m | [1mINFO    [0m | [36mcycle               [0m | Cycle complete. 464 active topics. Top: indian (score: 0.14)
+[32m2026-12-05 14:08:09[0m | [1mINFO    [0m | [36mmain                [0m | T4A Radar starting
+[32m2026-12-05 14:08:09[0m | [33m[1mWARNING [0m | [36msource_aggregator   [0m | TWITTER_BEARER_TOKEN not set — skipping Twitter source
+[32m2026-12-05 14:08:09[0m | [1mINFO    [0m | [36msource_aggregator   [0m | Initialized 5 source connectors: ['news_rss', 'reddit', 'gdelt', 'parliament', 'court']
+[32m2026-12-05 14:08:10[0m | [1mINFO    [0m | [36mstreams             [0m | Initialized 6/6 streams: ['volume_monitor', 'cascade_tracker', 'polarization', 'narrative_fragmentation', 'network_bridge', 'silence_detector']
+[32m2026-12-05 14:08:10[0m | [1mINFO    [0m | [36mstate               [0m | Loaded state from /home/runner/work/tessera/tessera/radar/output/state.json
+[32m2026-12-05 14:08:10[0m | [1mINFO    [0m | [36mfusion              [0m | Loaded 464 topics from state
+[32m2026-12-05 14:08:10[0m | [1mINFO    [0m | [36mmain                [0m | Running single cycle (--once)
+[32m2026-12-05 14:08:10[0m | [1mINFO    [0m | [36mcycle               [0m | Cycle started at 2026-12-05T14:08:10.177649+00:00
+[32m2026-12-05 14:08:52[0m | [1mINFO    [0m | [36msource.news_rss     [0m | Fetched 439 events
+[32m2026-12-05 14:08:52[0m | [1mINFO    [0m | [36msource.reddit       [0m | Fetched 0 events
+[32m2026-12-05 14:09:04[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (domestic) — skipping this batch
+[32m2026-12-05 14:09:16[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-05 14:09:28[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-05 14:09:53[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-05 14:10:04[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-05 14:10:42[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-05 14:10:55[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-05 14:11:10[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-05 14:11:22[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-05 14:11:22[0m | [1mINFO    [0m | [36msource.gdelt        [0m | Fetched 0 events
+[32m2026-12-05 14:11:33[0m | [1mINFO    [0m | [36msource.parliament   [0m | Fetched 10 events
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msource.court        [0m | Fetched 5 events
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msource_aggregator   [0m | Aggregated 454 events from 5 sources
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36mcycle               [0m | Fetched 454 events
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36mforeign_events      [0m | Foreign events buffer: 363 within 24h (153 pruned)
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0001 [high_court_ruling] "DPM Zahid in Doha for talks, Doha Forum appearances. DOHA, Dec 5 — Deputy Prime Minister Datuk Seri Dr Ahmad Zahid Hamidi arrived here today for a four-day working visit, hi..." importance=0.31
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0002 [bill_reading] "Anwar: Malaysia will stand firm on Singapore border issues, but talks must stay productive. IPOH, Dec 5 — Malaysia remains committed to protecting its national interests while ensuring negotiations wi" importance=0.46
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0003 [bill_reading] "Malaysia, Singapore update Johor Strait boundary coordinates in new pact, say Anwar and Wong. KUALA LUMPUR, Dec 5 — Malaysia and Singapore have signed a supplementary agreement updating the geographic" importance=0.46
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0004 [bill_reading] "Malaysia, Singapore exchange nuclear safety pact as both weigh nuclear power options, say Anwar and Wong. KUALA LUMPUR, Dec 5 — Malaysia and Singapore have formalised closer cooperation on nuclear saf" importance=0.46
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0005 [bill_reading] "Saravanan sedia pertahan Tapah. Timbalan Presiden MIC, M Saravanan, mewakili Parlimen Tapah sejak 2008." importance=0.46
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0006 [high_court_ruling] "Kelantan MP expected to face Syariah charge tomorrow over remarks on Prophet Muhammad’s companions. KOTA BHARU, Dec 5 — A Kelantan Opposition MP is expected to be charged at the Syariah Court tomorrow" importance=0.46
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0007 [bill_reading] "Same faces, same loans? Minister wants Tekun Nasional to find new entrepreneurs too as funding rises to RM1.3b. BUTTERWORTH, Dec 5 — Tabung Ekonomi Kumpulan Usaha Niaga (Tekun) Nasional has approved R" importance=0.48
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0008 [high_court_ruling] "Domestic inquiries: substance must prevail over form. The absence of a formal domestic inquiry does not automatically render a dismissal unlawful, as the Industrial Court will examine the evidence afr" importance=0.36
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0009 [bill_reading] "Parents conspiring to leak exam papers could face jail term, warns lawyer. Mahmud Jumaat says parents may be prosecuted under the Official Secrets Act if it is proven that they solicited, or bought, l" importance=0.41
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0010 [bill_reading] "Middle powers like Malaysia matter because they help build trust, Zahid says at Doha Forum roundtable. DOHA, Dec 5 — Malaysia hopes that middle powers will play a greater role in shaping the global or" importance=0.46
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0011 [high_court_ruling] "Middle powers like Malaysia matter because they help build trust, Zahid says at Doha Forum roundtable. DOHA, Dec 5 — Malaysia hopes that middle powers will play a greater role in shaping the global or" importance=0.36
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0012 [bill_reading] "Action on exam leak shows govt will expose corruption, says Anwar. The prime minister says such incidents had happened before, 'but the difference is that when someone commits an offence, we expose it" importance=0.41
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0013 [bill_reading] "Norris on top in final Abu Dhabi Grand Prix practice. Lando Norris clocked a best lap of 1 min 24.902sec, beating George Russell by 0.160sec, with McLaren teammate Oscar Piastri two-tenths off the pac" importance=0.41
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0014 [high_court_ruling] "Zahid can withstand online attacks, says Saifuddin. PKR vice-president responds to Umno’s claim that its president is the target of a coordinated smear campaign." importance=0.31
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0015 [bill_reading] "Hat Yai, here we come! School break sends Malaysians streaming across the border for Thai getaways. PASIR MAS, Dec 5 — The start of the year-end school holidays has brought increased activity at the M" importance=0.46
+[32m2026-12-05 14:11:39[0m | [1mINFO    [0m | [36mcycle               [0m | Streams processed: {'narrative_fragmentation': 'ok', 'polarization': 'ok', 'network_bridge': 'ok', 'cascade_tracker': 'ok', 'silence_detector': 'ok', 'volume_monitor': 'ok'}
+[32m2026-12-05 14:11:40[0m | [1mINFO    [0m | [36mcycle               [0m | Matched 29 config keywords in events. Top: [('government', 31), ('minister', 27), ('chinese', 21), ('india', 18), ('prime minister', 14), ('economy', 8), ('indian', 7), ('policy', 5), ('election', 4), ('scandal', 4)]
+[32m2026-12-05 14:11:40[0m | [1mINFO    [0m | [36mcycle               [0m | Silence detector: 11 events monitored, 11 flagged
+[32m2026-12-05 14:11:40[0m | [1mINFO    [0m | [36mfusion              [0m | Archived 3 low-score topics
+[32m2026-12-05 14:11:40[0m | [1mINFO    [0m | [36mcycle               [0m | Issue queue: 465 active topics
+[32m2026-12-05 14:11:40[0m | [1mINFO    [0m | [36moutput              [0m | 465 active issues, 4 new, 3 pruned
+[32m2026-12-05 14:11:40[0m | [1mINFO    [0m | [36mstate               [0m | Loaded state from /home/runner/work/tessera/tessera/radar/output/state.json
+[32m2026-12-05 14:11:50[0m | [1mINFO    [0m | [36mcycle               [0m | Predictions: days_of_data=228  hmm=OK/58  cox=RT/465  sarima=RT/465
+[32m2026-12-05 14:11:50[0m | [1mINFO    [0m | [36mcycle               [0m | Silence watch: 25 picks over threshold (queue=465)
+[32m2026-12-05 14:11:50[0m | [1mINFO    [0m | [36mcycle               [0m | Cycle complete. 465 active topics. Top: perdana menteri (score: 0.14)
