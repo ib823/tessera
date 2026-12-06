@@ -1,6 +1,6 @@
 # Radar — Silence Watch
 
-Scan: 2026-12-06 08:13 UTC. Queue size: 457. Accumulated picks: 25. Fresh picks: 15.
+Scan: 2026-12-06 10:11 UTC. Queue size: 457. Accumulated picks: 25. Fresh picks: 15.
 
 Structurally important events sitting in the radar queue with
 unexpectedly low coverage. Already-published topics and in-flight
@@ -31,7 +31,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.662 (silence=0.99 × importance=0.67, no age weighting)
 
-- **Age in queue:** 1.9 days (source date: 2026-12-04, first seen: 2026-12-04)
+- **Age in queue:** 2.0 days (source date: 2026-12-04, first seen: 2026-12-04)
 
 - **Coverage:** 9 news, 3 social — pattern: _below-expected coverage_
 
@@ -53,7 +53,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.661 (silence=0.99 × importance=0.67, no age weighting)
 
-- **Age in queue:** 1.8 days (source date: 2026-12-04, first seen: 2026-12-04)
+- **Age in queue:** 1.9 days (source date: 2026-12-04, first seen: 2026-12-04)
 
 - **Coverage:** 10 news, 5 social — pattern: _below-expected coverage_
 
@@ -64,7 +64,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.659 (silence=0.99 × importance=0.67, no age weighting)
 
-- **Age in queue:** 3.0 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 3.1 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 18 news, 3 social — pattern: _below-expected coverage_
 
@@ -75,7 +75,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.646 (silence=0.97 × importance=0.67, no age weighting)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 5.0 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 47 news, 18 social — pattern: _below-expected coverage_
 
@@ -108,7 +108,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.610 (silence=0.99 × importance=0.61, no age weighting)
 
-- **Age in queue:** 3.9 days (source date: 2026-12-02, first seen: 2026-12-02)
+- **Age in queue:** 4.0 days (source date: 2026-12-02, first seen: 2026-12-02)
 
 - **Coverage:** 6 news, 4 social — pattern: _below-expected coverage_
 
@@ -119,7 +119,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.598 (silence=0.97 × importance=0.61, no age weighting)
 
-- **Age in queue:** 6.1 days (source date: 2026-11-30, first seen: 2026-11-30)
+- **Age in queue:** 6.2 days (source date: 2026-11-30, first seen: 2026-11-30)
 
 - **Coverage:** 32 news, 4 social — pattern: _below-expected coverage_
 
@@ -130,7 +130,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.597 (silence=1.00 × importance=0.60, no age weighting)
 
-- **Age in queue:** 2.7 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 2.8 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 2 news, 1 social — pattern: _below-expected coverage_
 
@@ -141,7 +141,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.589 (silence=0.96 × importance=0.61, no age weighting)
 
-- **Age in queue:** 4.8 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 4.9 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 45 news, 9 social — pattern: _below-expected coverage_
 
@@ -152,7 +152,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.563 (silence=1.00 × importance=0.56, no age weighting)
 
-- **Age in queue:** 5.1 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 5.2 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 2 news, 1 social — pattern: _below-expected coverage_
 
@@ -163,7 +163,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.561 (silence=0.99 × importance=0.56, no age weighting)
 
-- **Age in queue:** 2.8 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 2.9 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 3 news, 3 social — pattern: _below-expected coverage_
 
@@ -174,7 +174,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.560 (silence=0.99 × importance=0.56, no age weighting)
 
-- **Age in queue:** 6.0 days (source date: 2026-11-30, first seen: 2026-11-30)
+- **Age in queue:** 6.1 days (source date: 2026-11-30, first seen: 2026-11-30)
 
 - **Coverage:** 5 news, 3 social — pattern: _below-expected coverage_
 
@@ -185,7 +185,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.559 (silence=0.99 × importance=0.56, no age weighting)
 
-- **Age in queue:** 3.1 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 3.2 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 6 news, 3 social — pattern: _below-expected coverage_
 
@@ -200,7 +200,7 @@ developed, and the develop list drifts into old news.
 
 ### S1. pac urges phb to fix or sell rm7bil in troubled assets. the parliamentary watchdog makes 12 recommendations...
 
-- **Rank score:** 0.792 (silence=0.99 × importance=0.67 × age_factor)
+- **Rank score:** 0.794 (silence=0.99 × importance=0.67 × age_factor)
 
 - **Age in queue:** 6.0 days (source date: 2026-11-30, first seen: 2026-11-30)
 
@@ -211,9 +211,9 @@ developed, and the develop list drifts into old news.
 
 ### S2. anwar: google’s us$15b investment reflects confidence in tnb’s ability to ensure reliable power supply. kua...
 
-- **Rank score:** 0.752 (silence=0.97 × importance=0.67 × age_factor)
+- **Rank score:** 0.754 (silence=0.97 × importance=0.67 × age_factor)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 5.0 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 47 news, 18 social — pattern: _below-expected coverage_
 
@@ -222,9 +222,9 @@ developed, and the develop list drifts into old news.
 
 ### S3. perak assembly approves state’s largest-ever budget at rm1.69b. ipoh, december 3 — the perak state legislat...
 
-- **Rank score:** 0.726 (silence=0.99 × importance=0.67 × age_factor)
+- **Rank score:** 0.728 (silence=0.99 × importance=0.67 × age_factor)
 
-- **Age in queue:** 3.0 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 3.1 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 18 news, 3 social — pattern: _below-expected coverage_
 
@@ -233,9 +233,9 @@ developed, and the develop list drifts into old news.
 
 ### S4. sabah to get remaining rm900mil interim special grant tomorrow. rm600 million was paid earlier this year ou...
 
-- **Rank score:** 0.719 (silence=0.97 × importance=0.61 × age_factor)
+- **Rank score:** 0.721 (silence=0.97 × importance=0.61 × age_factor)
 
-- **Age in queue:** 6.1 days (source date: 2026-11-30, first seen: 2026-11-30)
+- **Age in queue:** 6.2 days (source date: 2026-11-30, first seen: 2026-11-30)
 
 - **Coverage:** 32 news, 4 social — pattern: _below-expected coverage_
 
@@ -244,9 +244,9 @@ developed, and the develop list drifts into old news.
 
 ### S5. sabah tables record rm7.1b budget for 2027, projects rm30m surplus. kota kinabalu, dec 4 — sabah has tabled...
 
-- **Rank score:** 0.704 (silence=0.99 × importance=0.67 × age_factor)
+- **Rank score:** 0.706 (silence=0.99 × importance=0.67 × age_factor)
 
-- **Age in queue:** 1.9 days (source date: 2026-12-04, first seen: 2026-12-04)
+- **Age in queue:** 2.0 days (source date: 2026-12-04, first seen: 2026-12-04)
 
 - **Coverage:** 9 news, 3 social — pattern: _below-expected coverage_
 
@@ -255,9 +255,9 @@ developed, and the develop list drifts into old news.
 
 ### S6. rm30mil surplus forecast in sabah’s 2027 budget. the budget estimates of rm7.106 billion in expenditure are...
 
-- **Rank score:** 0.701 (silence=0.99 × importance=0.67 × age_factor)
+- **Rank score:** 0.703 (silence=0.99 × importance=0.67 × age_factor)
 
-- **Age in queue:** 1.8 days (source date: 2026-12-04, first seen: 2026-12-04)
+- **Age in queue:** 1.9 days (source date: 2026-12-04, first seen: 2026-12-04)
 
 - **Coverage:** 10 news, 5 social — pattern: _below-expected coverage_
 
@@ -266,9 +266,9 @@ developed, and the develop list drifts into old news.
 
 ### S7. kenapa tak bangkang perjanjian helikopter rm16.6 bilion dalam kabinet, yii soal gps. ahli parlimen dap itu ...
 
-- **Rank score:** 0.690 (silence=0.99 × importance=0.61 × age_factor)
+- **Rank score:** 0.692 (silence=0.99 × importance=0.61 × age_factor)
 
-- **Age in queue:** 3.9 days (source date: 2026-12-02, first seen: 2026-12-02)
+- **Age in queue:** 4.0 days (source date: 2026-12-02, first seen: 2026-12-02)
 
 - **Coverage:** 6 news, 4 social — pattern: _below-expected coverage_
 
@@ -277,7 +277,7 @@ developed, and the develop list drifts into old news.
 
 ### S8. chong serah dokumen pajakan rm300 juta pesawat pada sprm. ketua dap sarawak persoal mengapa hornbill skyway...
 
-- **Rank score:** 0.689 (silence=0.99 × importance=0.63 × age_factor)
+- **Rank score:** 0.691 (silence=0.99 × importance=0.63 × age_factor)
 
 - **Age in queue:** 3.1 days (source date: 2026-12-03, first seen: 2026-12-03)
 
@@ -288,7 +288,7 @@ developed, and the develop list drifts into old news.
 
 ### S9. chong submits documents to macc over rm300mil jet deal. the sarawak dap chief has questioned why hornbill s...
 
-- **Rank score:** 0.684 (silence=0.98 × importance=0.63 × age_factor)
+- **Rank score:** 0.685 (silence=0.98 × importance=0.63 × age_factor)
 
 - **Age in queue:** 3.1 days (source date: 2026-12-03, first seen: 2026-12-03)
 
@@ -299,9 +299,9 @@ developed, and the develop list drifts into old news.
 
 ### S10. federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent threshold for revie...
 
-- **Rank score:** 0.683 (silence=0.96 × importance=0.61 × age_factor)
+- **Rank score:** 0.685 (silence=0.96 × importance=0.61 × age_factor)
 
-- **Age in queue:** 4.8 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 4.9 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 45 news, 9 social — pattern: _below-expected coverage_
 
@@ -310,9 +310,9 @@ developed, and the develop list drifts into old news.
 
 ### S11. kelindan lori hilang lengan gagal tuntut pampasan daripada syarikat insurans. mahkamah persekutuan menolak ...
 
-- **Rank score:** 0.671 (silence=0.99 × importance=0.56 × age_factor)
+- **Rank score:** 0.673 (silence=0.99 × importance=0.56 × age_factor)
 
-- **Age in queue:** 6.0 days (source date: 2026-11-30, first seen: 2026-11-30)
+- **Age in queue:** 6.1 days (source date: 2026-11-30, first seen: 2026-11-30)
 
 - **Coverage:** 5 news, 3 social — pattern: _below-expected coverage_
 
@@ -321,9 +321,9 @@ developed, and the develop list drifts into old news.
 
 ### S12. court of appeal reserves ruling on govt bid to overturn rm40m damages over pastor koh, amri che mat disappe...
 
-- **Rank score:** 0.660 (silence=0.97 × importance=0.57 × age_factor)
+- **Rank score:** 0.662 (silence=0.97 × importance=0.57 × age_factor)
 
-- **Age in queue:** 5.9 days (source date: 2026-11-30, first seen: 2026-11-30)
+- **Age in queue:** 6.0 days (source date: 2026-11-30, first seen: 2026-11-30)
 
 - **Coverage:** 21 news, 7 social — pattern: _below-expected coverage_
 
@@ -332,9 +332,9 @@ developed, and the develop list drifts into old news.
 
 ### S13. bersatu pj lulus usul pemilihan segera, jajaran politik baharu. usul itu bagi mengisi kekosongan jawatan ti...
 
-- **Rank score:** 0.660 (silence=1.00 × importance=0.56 × age_factor)
+- **Rank score:** 0.661 (silence=1.00 × importance=0.56 × age_factor)
 
-- **Age in queue:** 5.1 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 5.2 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 2 news, 1 social — pattern: _below-expected coverage_
 
@@ -343,9 +343,9 @@ developed, and the develop list drifts into old news.
 
 ### S14. lorry attendant who lost arm fails in bid to make insurer pay. federal court dismisses amir danial roslan’s...
 
-- **Rank score:** 0.658 (silence=0.97 × importance=0.56 × age_factor)
+- **Rank score:** 0.660 (silence=0.97 × importance=0.56 × age_factor)
 
-- **Age in queue:** 6.0 days (source date: 2026-11-30, first seen: 2026-11-30)
+- **Age in queue:** 6.1 days (source date: 2026-11-30, first seen: 2026-11-30)
 
 - **Coverage:** 16 news, 9 social — pattern: _below-expected coverage_
 
@@ -354,9 +354,9 @@ developed, and the develop list drifts into old news.
 
 ### S15. rm56.84 juta dilulus naik taraf 2 depoh biodiesel di lembah klang. menurut kpk, projek akan bermula pada 20...
 
-- **Rank score:** 0.650 (silence=1.00 × importance=0.60 × age_factor)
+- **Rank score:** 0.652 (silence=1.00 × importance=0.60 × age_factor)
 
-- **Age in queue:** 2.7 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 2.8 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 2 news, 1 social — pattern: _below-expected coverage_
 
@@ -365,9 +365,9 @@ developed, and the develop list drifts into old news.
 
 ### S16. ex-arbitration centre head fails in bid to revive appeal against publisher. federal court dismisses ex-asia...
 
-- **Rank score:** 0.640 (silence=0.97 × importance=0.56 × age_factor)
+- **Rank score:** 0.641 (silence=0.97 × importance=0.56 × age_factor)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 5.0 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 20 news, 3 social — pattern: _below-expected coverage_
 
@@ -376,7 +376,7 @@ developed, and the develop list drifts into old news.
 
 ### S17. israel’s parliament takes key step to overturn netanyahu’s judicial reforms. lawmakers voted 60 to 43 in a ...
 
-- **Rank score:** 0.629 (silence=0.94 × importance=0.56 × age_factor)
+- **Rank score:** 0.630 (silence=0.94 × importance=0.56 × age_factor)
 
 - **Age in queue:** 5.4 days (source date: 2026-11-30, first seen: 2026-11-30)
 
@@ -387,9 +387,9 @@ developed, and the develop list drifts into old news.
 
 ### S18. mysiren’s rm235mil cost funded by telco contributions, says mcmc. the 10-year contract for the emergency al...
 
-- **Rank score:** 0.622 (silence=0.98 × importance=0.53 × age_factor)
+- **Rank score:** 0.624 (silence=0.98 × importance=0.53 × age_factor)
 
-- **Age in queue:** 6.0 days (source date: 2026-11-30, first seen: 2026-11-30)
+- **Age in queue:** 6.1 days (source date: 2026-11-30, first seen: 2026-11-30)
 
 - **Coverage:** 8 news, 3 social — pattern: _below-expected coverage_
 
@@ -398,9 +398,9 @@ developed, and the develop list drifts into old news.
 
 ### S19. public bank gagal rayuan kekalkan skop luas cap dagangan ‘wise’. mahkamah persekutuan mengehadkan perlindun...
 
-- **Rank score:** 0.617 (silence=0.99 × importance=0.56 × age_factor)
+- **Rank score:** 0.618 (silence=0.99 × importance=0.56 × age_factor)
 
-- **Age in queue:** 3.1 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 3.2 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 6 news, 3 social — pattern: _below-expected coverage_
 
@@ -409,42 +409,42 @@ developed, and the develop list drifts into old news.
 
 ### S20. rosmah mohon batal rayuan pendakwaan di mahkamah persekutuan. mahkamah persekutuan menetapkan 9 april 2027 ...
 
-- **Rank score:** 0.614 (silence=0.99 × importance=0.56 × age_factor)
+- **Rank score:** 0.616 (silence=0.99 × importance=0.56 × age_factor)
 
-- **Age in queue:** 2.8 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 2.9 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 3 news, 3 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal
 
 
-### S21. pastikan peruncit minyak masak subsidi tidak rugi, kpdn diberitahu. ahli parlimen lim lip eng berkata margi...
+### S21. cadangan tambah kerusi parlimen sabah, sarawak mungkin dibentang awal 2027. timbalan perdana menteri fadill...
 
-- **Rank score:** 0.614 (silence=0.99 × importance=0.52 × age_factor)
+- **Rank score:** 0.615 (silence=0.99 × importance=0.56 × age_factor)
 
-- **Age in queue:** 6.1 days (source date: 2026-11-30, first seen: 2026-11-30)
-
-- **Coverage:** 4 news, 3 social — pattern: _below-expected coverage_
-
-- **Dimensions at risk:** economic, political
-
-
-### S22. cadangan tambah kerusi parlimen sabah, sarawak mungkin dibentang awal 2027. timbalan perdana menteri fadill...
-
-- **Rank score:** 0.614 (silence=0.99 × importance=0.56 × age_factor)
-
-- **Age in queue:** 3.0 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 3.1 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 8 news, 3 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** political
 
 
+### S22. pastikan peruncit minyak masak subsidi tidak rugi, kpdn diberitahu. ahli parlimen lim lip eng berkata margi...
+
+- **Rank score:** 0.615 (silence=0.99 × importance=0.52 × age_factor)
+
+- **Age in queue:** 6.2 days (source date: 2026-11-30, first seen: 2026-11-30)
+
+- **Coverage:** 4 news, 3 social — pattern: _below-expected coverage_
+
+- **Dimensions at risk:** economic, political
+
+
 ### S23. malaysia perlu pertimbang undang-undang berkait algoritma media sosial. menteri komunikasi berkata australi...
 
-- **Rank score:** 0.611 (silence=0.98 × importance=0.56 × age_factor)
+- **Rank score:** 0.613 (silence=0.98 × importance=0.56 × age_factor)
 
-- **Age in queue:** 3.0 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 3.1 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 10 news, 5 social — pattern: _below-expected coverage_
 
@@ -453,9 +453,9 @@ developed, and the develop list drifts into old news.
 
 ### S24. thailand passes clean air bill to tackle pollution. the clean air bill will increase powers to punish emitt...
 
-- **Rank score:** 0.611 (silence=0.99 × importance=0.52 × age_factor)
+- **Rank score:** 0.612 (silence=0.99 × importance=0.52 × age_factor)
 
-- **Age in queue:** 6.0 days (source date: 2026-11-30, first seen: 2026-11-30)
+- **Age in queue:** 6.1 days (source date: 2026-11-30, first seen: 2026-11-30)
 
 - **Coverage:** 7 news, 1 social — pattern: _below-expected coverage_
 
@@ -464,9 +464,9 @@ developed, and the develop list drifts into old news.
 
 ### S25. bn cadang gst pada kadar permulaan 3% hingga 4%. pengerusi sekretariat ahli parlimen bn, manndzri nasib ber...
 
-- **Rank score:** 0.610 (silence=0.98 × importance=0.52 × age_factor)
+- **Rank score:** 0.611 (silence=0.98 × importance=0.52 × age_factor)
 
-- **Age in queue:** 6.1 days (source date: 2026-11-30, first seen: 2026-11-30)
+- **Age in queue:** 6.2 days (source date: 2026-11-30, first seen: 2026-11-30)
 
 - **Coverage:** 6 news, 4 social — pattern: _below-expected coverage_
 
