@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-05T22:11:18.143Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-06T00:27:03.890Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -304,7 +304,7 @@ https://thefourthangle.pages.dev/issue/2006
 
 ### Issue 2005 — MACC says a CEO took bribes to release payment, not to win the contract
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (chong submits documents to macc over rm300mil jet deal. the sarawak dap chief has question). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2005-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2005`
@@ -942,7 +942,7 @@ https://thefourthangle.pages.dev/issue/1975
 
 ### Issue 1974 — DOE chief charged with taking RM100K over an EIA exemption, on a road that killed nine
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (chong submits documents to macc over rm300mil jet deal. the sarawak dap chief has question). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1974-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1974`
