@@ -1,51 +1,48 @@
-[32m2026-12-06 04:10:05[0m | [1mINFO    [0m | [36mmain                [0m | T4A Radar starting
-[32m2026-12-06 04:10:05[0m | [33m[1mWARNING [0m | [36msource_aggregator   [0m | TWITTER_BEARER_TOKEN not set — skipping Twitter source
-[32m2026-12-06 04:10:05[0m | [1mINFO    [0m | [36msource_aggregator   [0m | Initialized 5 source connectors: ['news_rss', 'reddit', 'gdelt', 'parliament', 'court']
-[32m2026-12-06 04:10:06[0m | [1mINFO    [0m | [36mstreams             [0m | Initialized 6/6 streams: ['volume_monitor', 'cascade_tracker', 'polarization', 'narrative_fragmentation', 'network_bridge', 'silence_detector']
-[32m2026-12-06 04:10:06[0m | [1mINFO    [0m | [36mstate               [0m | Loaded state from /home/runner/work/tessera/tessera/radar/output/state.json
-[32m2026-12-06 04:10:06[0m | [1mINFO    [0m | [36mfusion              [0m | Loaded 466 topics from state
-[32m2026-12-06 04:10:06[0m | [1mINFO    [0m | [36mmain                [0m | Running single cycle (--once)
-[32m2026-12-06 04:10:06[0m | [1mINFO    [0m | [36mcycle               [0m | Cycle started at 2026-12-06T04:10:06.314293+00:00
-[32m2026-12-06 04:10:12[0m | [1mINFO    [0m | [36msource.news_rss     [0m | Fetched 434 events
-[32m2026-12-06 04:10:13[0m | [1mINFO    [0m | [36msource.reddit       [0m | Fetched 0 events
-[32m2026-12-06 04:10:26[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (domestic) — skipping this batch
-[32m2026-12-06 04:10:38[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-06 04:10:51[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-06 04:11:07[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT malaysia_interest request failed: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)
-[32m2026-12-06 04:11:19[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-06 04:11:32[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT malaysia_interest non-JSON: Your query was too short or too long.
-[32m2026-12-06 04:11:44[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-06 04:11:55[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-06 04:12:07[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-06 04:12:20[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-06 04:12:32[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
-[32m2026-12-06 04:12:32[0m | [1mINFO    [0m | [36msource.gdelt        [0m | Fetched 0 events
-[32m2026-12-06 04:12:43[0m | [1mINFO    [0m | [36msource.parliament   [0m | Fetched 10 events
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msource.court        [0m | Fetched 4 events
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msource_aggregator   [0m | Aggregated 448 events from 5 sources
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36mcycle               [0m | Fetched 448 events
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36mforeign_events      [0m | Foreign events buffer: 292 within 24h (156 pruned)
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0001 [bill_reading] "Middle powers like Malaysia matter because they help build trust, Zahid says at Doha Forum roundtable. DOHA, Dec 5 — Malaysia hopes that middle powers will play a greater role in shaping the global or" importance=0.46
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0002 [high_court_ruling] "Middle powers like Malaysia matter because they help build trust, Zahid says at Doha Forum roundtable. DOHA, Dec 5 — Malaysia hopes that middle powers will play a greater role in shaping the global or" importance=0.36
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0003 [bill_reading] "Hat Yai, here we come! School break sends Malaysians streaming across the border for Thai getaways. PASIR MAS, Dec 5 — The start of the year-end school holidays has brought increased activity at the M" importance=0.46
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0004 [bill_reading] "Imam assaulted over recitation of Quranic verses. Police said the attack was believed to have stemmed from the suspect's dissatisfaction with the imam's recitation." importance=0.41
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0005 [bill_reading] "Peraturan papan tanda tempatan sudah memadai di Sabah, kata LDP. Naib Presiden LDP, Sim Fui, kata garis panduan bagi papan tanda premis perniagaan yang dikeluarkan oleh Kementerian Perumahan dan Keraj" importance=0.41
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0006 [bill_reading] "Yemen’s Houthis threaten to hit Saudi skyscraper, Aramco HQ. The Houthis' threat followed an evacuation order by the Saudi-led coalition for a fuel depot in Yemen's rebel-held capital, Sanaa, ahead of" importance=0.41
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0007 [high_court_ruling] "US Army firing squad executes convicted military base shooter. The US Army executed Nidal Hasan, marking the first time the military has carried out a death sentence in more than 60 years." importance=0.36
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0008 [bill_reading] "Mercedes, unions strike cost-cutting deal to avert plant closures. Employees agreed to work an extra 2.5 hours a week without additional pay, while Mercedes committed to investing more than €7 billion" importance=0.46
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0009 [bill_reading] "PAS faces balancing act amid Umno talks, Wawasan demand. PAS must weigh Wawasan's claim to Bersatu's 31 parliamentary seats against its own interests and Umno's desire to recover its former seats." importance=0.46
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0010 [high_court_ruling] "Malaysia need not be a superpower to contribute to global peace, says Zahid. DOHA, Dec 6 — The global geopolitical landscape is shifting from unipolar or bipolar dominance towards a multipolar syst..." importance=0.36
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0011 [bill_reading] "DAP backs Sarawak’s free education scheme but says too many students are missing out. KUCHING, Dec 6 — The Democratic Action Party (DAP) has called on the Gabungan Parti Sarawak (GPS) government to ex" importance=0.46
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0012 [high_court_ruling] "Malaysia and Qatar to step up defence cooperation, says Zahid. The deputy prime minister says the two sides discussed joint efforts on the sidelines of the 24th Doha Forum on Saturday." importance=0.36
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0013 [bill_reading] "‘Melaka After Dark’ is here to stay with new attractions in the works for 2027, chief minister says. MELAKA, Dec 6 — The Melaka government will continue the Melaka Bila Larut Malam (MBLM) programme ne" importance=0.46
-[32m2026-12-06 04:12:49[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0014 [bill_reading] "SPM paper leaks: Three teachers to face Official Secrets Act charges tomorrow, AG says. KUALA LUMPUR, Dec 6 — Three teachers are expected to be charged under the Official Secrets Act 1972 tomorrow ove" importance=0.41
-[32m2026-12-06 04:12:50[0m | [1mINFO    [0m | [36mcycle               [0m | Streams processed: {'cascade_tracker': 'ok', 'polarization': 'ok', 'network_bridge': 'ok', 'narrative_fragmentation': 'ok', 'silence_detector': 'ok', 'volume_monitor': 'ok'}
-[32m2026-12-06 04:12:50[0m | [1mINFO    [0m | [36mcycle               [0m | Matched 30 config keywords in events. Top: [('government', 31), ('minister', 29), ('india', 20), ('chinese', 16), ('prime minister', 13), ('policy', 9), ('indian', 9), ('economy', 6), ('race', 5), ('election', 4)]
-[32m2026-12-06 04:12:50[0m | [1mINFO    [0m | [36mcycle               [0m | Silence detector: 10 events monitored, 10 flagged
-[32m2026-12-06 04:12:50[0m | [1mINFO    [0m | [36mfusion              [0m | Archived 5 low-score topics
-[32m2026-12-06 04:12:50[0m | [1mINFO    [0m | [36mcycle               [0m | Issue queue: 463 active topics
-[32m2026-12-06 04:12:50[0m | [1mINFO    [0m | [36moutput              [0m | 463 active issues, 2 new, 5 pruned
-[32m2026-12-06 04:12:50[0m | [1mINFO    [0m | [36mstate               [0m | Loaded state from /home/runner/work/tessera/tessera/radar/output/state.json
-[32m2026-12-06 04:13:03[0m | [1mINFO    [0m | [36mcycle               [0m | Predictions: days_of_data=229  hmm=OK/59  cox=RT/463  sarima=RT/463
-[32m2026-12-06 04:13:03[0m | [1mINFO    [0m | [36mcycle               [0m | Silence watch: 25 picks over threshold (queue=463)
-[32m2026-12-06 04:13:03[0m | [1mINFO    [0m | [36mcycle               [0m | Cycle complete. 463 active topics. Top: indian (score: 0.15)
+[32m2026-12-06 06:14:27[0m | [1mINFO    [0m | [36mmain                [0m | T4A Radar starting
+[32m2026-12-06 06:14:27[0m | [33m[1mWARNING [0m | [36msource_aggregator   [0m | TWITTER_BEARER_TOKEN not set — skipping Twitter source
+[32m2026-12-06 06:14:27[0m | [1mINFO    [0m | [36msource_aggregator   [0m | Initialized 5 source connectors: ['news_rss', 'reddit', 'gdelt', 'parliament', 'court']
+[32m2026-12-06 06:14:27[0m | [1mINFO    [0m | [36mstreams             [0m | Initialized 6/6 streams: ['volume_monitor', 'cascade_tracker', 'polarization', 'narrative_fragmentation', 'network_bridge', 'silence_detector']
+[32m2026-12-06 06:14:27[0m | [1mINFO    [0m | [36mstate               [0m | Loaded state from /home/runner/work/tessera/tessera/radar/output/state.json
+[32m2026-12-06 06:14:27[0m | [1mINFO    [0m | [36mfusion              [0m | Loaded 463 topics from state
+[32m2026-12-06 06:14:27[0m | [1mINFO    [0m | [36mmain                [0m | Running single cycle (--once)
+[32m2026-12-06 06:14:27[0m | [1mINFO    [0m | [36mcycle               [0m | Cycle started at 2026-12-06T06:14:27.923584+00:00
+[32m2026-12-06 06:14:33[0m | [1mINFO    [0m | [36msource.news_rss     [0m | Fetched 435 events
+[32m2026-12-06 06:14:34[0m | [1mINFO    [0m | [36msource.reddit       [0m | Fetched 0 events
+[32m2026-12-06 06:14:44[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (domestic) — skipping this batch
+[32m2026-12-06 06:14:56[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-06 06:15:07[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-06 06:15:36[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-06 06:15:48[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-06 06:16:02[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-06 06:16:14[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-06 06:16:26[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT malaysia_interest non-JSON: Your query was too short or too long.
+[32m2026-12-06 06:16:37[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-06 06:16:49[0m | [33m[1mWARNING [0m | [36msource.gdelt        [0m | GDELT rate limited (malaysia_interest) — skipping this batch
+[32m2026-12-06 06:16:49[0m | [1mINFO    [0m | [36msource.gdelt        [0m | Fetched 0 events
+[32m2026-12-06 06:17:00[0m | [1mINFO    [0m | [36msource.parliament   [0m | Fetched 9 events
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msource.court        [0m | Fetched 3 events
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msource_aggregator   [0m | Aggregated 447 events from 5 sources
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36mcycle               [0m | Fetched 447 events
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36mforeign_events      [0m | Foreign events buffer: 279 within 24h (161 pruned)
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0001 [bill_reading] "Hat Yai, here we come! School break sends Malaysians streaming across the border for Thai getaways. PASIR MAS, Dec 5 — The start of the year-end school holidays has brought increased activity at the M" importance=0.46
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0002 [bill_reading] "Mercedes, unions strike cost-cutting deal to avert plant closures. Employees agreed to work an extra 2.5 hours a week without additional pay, while Mercedes committed to investing more than €7 billion" importance=0.46
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0003 [bill_reading] "PAS faces balancing act amid Umno talks, Wawasan demand. PAS must weigh Wawasan's claim to Bersatu's 31 parliamentary seats against its own interests and Umno's desire to recover its former seats." importance=0.46
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0004 [high_court_ruling] "Malaysia need not be a superpower to contribute to global peace, says Zahid. DOHA, Dec 6 — The global geopolitical landscape is shifting from unipolar or bipolar dominance towards a multipolar syst..." importance=0.36
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0005 [bill_reading] "DAP backs Sarawak’s free education scheme but says too many students are missing out. KUCHING, Dec 6 — The Democratic Action Party (DAP) has called on the Gabungan Parti Sarawak (GPS) government to ex" importance=0.46
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0006 [high_court_ruling] "Malaysia and Qatar to step up defence cooperation, says Zahid. The deputy prime minister says the two sides discussed joint efforts on the sidelines of the 24th Doha Forum on Saturday." importance=0.36
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0007 [bill_reading] "‘Melaka After Dark’ is here to stay with new attractions in the works for 2027, chief minister says. MELAKA, Dec 6 — The Melaka government will continue the Melaka Bila Larut Malam (MBLM) programme ne" importance=0.46
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0008 [bill_reading] "SPM paper leaks: Three teachers to face Official Secrets Act charges tomorrow, AG says. KUALA LUMPUR, Dec 6 — Three teachers are expected to be charged under the Official Secrets Act 1972 tomorrow ove" importance=0.41
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0009 [bill_reading] "4-day remand for man who allegedly assaulted imam. Police say the incident is believed to have stemmed from the suspect’s dissatisfaction with recitation of Quranic verses." importance=0.41
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0010 [bill_reading] "Lelaki pukul imam masjid direman 4 hari. Perintah reman terhadap suspek dikeluarkan Majistret Nur Athirah Hashim di Mahkamah Majistret Kuala Berang." importance=0.51
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0011 [high_court_ruling] "Lelaki pukul imam masjid direman 4 hari. Perintah reman terhadap suspek dikeluarkan Majistret Nur Athirah Hashim di Mahkamah Majistret Kuala Berang." importance=0.41
+[32m2026-12-06 06:17:06[0m | [1mINFO    [0m | [36msilence_detector    [0m | Tracking: INST-0012 [bill_reading] "Woman, 62, found dead in Penang apartment. Police say the deceased had a history of psychiatric disorder and had received treatment at a hospital." importance=0.41
+[32m2026-12-06 06:17:07[0m | [1mINFO    [0m | [36mcycle               [0m | Streams processed: {'polarization': 'ok', 'narrative_fragmentation': 'ok', 'network_bridge': 'ok', 'cascade_tracker': 'ok', 'silence_detector': 'ok', 'volume_monitor': 'ok'}
+[32m2026-12-06 06:17:07[0m | [1mINFO    [0m | [36mcycle               [0m | Matched 30 config keywords in events. Top: [('minister', 33), ('government', 29), ('india', 20), ('chinese', 18), ('prime minister', 13), ('indian', 9), ('policy', 8), ('economy', 8), ('race', 5), ('pas', 4)]
+[32m2026-12-06 06:17:07[0m | [1mINFO    [0m | [36mcycle               [0m | Silence detector: 10 events monitored, 10 flagged
+[32m2026-12-06 06:17:07[0m | [1mINFO    [0m | [36mfusion              [0m | Archived 9 low-score topics
+[32m2026-12-06 06:17:07[0m | [1mINFO    [0m | [36mcycle               [0m | Issue queue: 457 active topics
+[32m2026-12-06 06:17:08[0m | [1mINFO    [0m | [36moutput              [0m | 457 active issues, 3 new, 9 pruned
+[32m2026-12-06 06:17:08[0m | [1mINFO    [0m | [36mstate               [0m | Loaded state from /home/runner/work/tessera/tessera/radar/output/state.json
+[32m2026-12-06 06:17:35[0m | [1mINFO    [0m | [36mcycle               [0m | Predictions: days_of_data=229  hmm=OK/59  cox=RT/457  sarima=RT/457
+[32m2026-12-06 06:17:35[0m | [1mINFO    [0m | [36mcycle               [0m | Silence watch: 25 picks over threshold (queue=457)
+[32m2026-12-06 06:17:36[0m | [1mINFO    [0m | [36mcycle               [0m | Cycle complete. 457 active topics. Top: indian (score: 0.14)
