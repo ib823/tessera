@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-07T04:15:18.031Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-07T06:24:08.796Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -42,6 +42,40 @@ Think of a landlord who takes back a sealed storeroom only after the tenant has 
 Malaysia has written who watches a closed reservoir, and when. Before the first import permit, publish the levy rate and the Japan terms so Malaysians see who pays.
 
 https://thefourthangle.pages.dev/issue/2023
+```
+
+### Issue 2019 — Malaysia backs the Rohingya genocide case. Its Immigration Act has no word for refugee.
+
+> ⚡ **Reactive: topic is live in the radar** (ex-arbitration centre head fails in bid to revive appeal against publisher. federal court ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2019-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2019`
+
+**1/6** _(hook — attach image, NO link)_ · 152 chars
+```
+Malaysia backs The Gambia's genocide case against Myanmar, its foreign minister told an OIC meeting on 24 Sep. The World Court is due to rule on 19 Nov.
+```
+**2/6** _(fact)_ · 171 chars
+```
+The Immigration Act has no refugee category. Rohingya with UNHCR cards remain PATI, the official term for illegal immigrants, the National Security Council said on 10 Sep.
+```
+**3/6** _(fact)_ · 169 chars
+```
+Malaysia's own refugee registration began on 1 Jan with 4,010 detainees in Peninsular depots. By June, 78 Rohingya had been approved as refugees, the Home Minister said.
+```
+**4/6** _(fact)_ · 167 chars
+```
+A return programme for 5,000 Myanmar nationals began on 29 Sep. Records traced so far show no Rohingya sent; their return was under discussion, the PM told Parliament.
+```
+**5/6** _(reframe)_ · 127 chars
+```
+Abroad, Malaysia backs the genocide case for the Rohingya. At home, a Rohingya it recognises as a refugee holds a Special Pass.
+```
+**6/6** _(view — ONLY post with the link)_ · 197 chars
+```
+Whatever the World Court rules on 19 Nov, Malaysia's Immigration Act has no word for refugee. Malaysia chose a time-limited pass over a category in law.
+
+https://thefourthangle.pages.dev/issue/2019
 ```
 
 ### Issue 2018 — Scam compensation: the law says courts 'shall' order it, if prosecutors ask
@@ -904,7 +938,7 @@ https://thefourthangle.pages.dev/issue/1977
 
 ### Issue 1975 — E-money transactions hit 6.4 billion in 2025; PIDM does not directly insure the balances
 
-> ⚡ **Reactive: topic is live in the radar** (sabah to get remaining rm900mil interim special grant tomorrow. rm600 million was paid ear). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rm30mil surplus forecast in sabah’s 2027 budget. the budget estimates of rm7.106 billion i). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1975-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1975`
@@ -1396,7 +1430,7 @@ https://thefourthangle.pages.dev/issue/1625
 
 ### Issue 1445 — Medical Tourism Hit RM2.72B in 2024; 2030 Target RM12B, Public Specialist Shortages Persist
 
-> ⚡ **Reactive: topic is live in the radar** (sabah to get remaining rm900mil interim special grant tomorrow. rm600 million was paid ear). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rm30mil surplus forecast in sabah’s 2027 budget. the budget estimates of rm7.106 billion i). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1445-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1445`
@@ -1538,76 +1572,38 @@ Judges, not legislators, reopened POCA detention to court review. Two-year renew
 https://thefourthangle.pages.dev/issue/1292
 ```
 
-### Issue 1267 — Malaysia Hosts 2.13 Million Registered Migrant Workers, Three Years at Tier 2 on Trafficking
+### Issue 1265 — Article 15A Citizenship Applications: No Published Success Criteria, Documented Multi-Year Waits
 
-> ⚡ **Reactive: topic is live in the radar** (sabah to get remaining rm900mil interim special grant tomorrow. rm600 million was paid ear). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (ex-arbitration centre head fails in bid to revive appeal against publisher. federal court ). Post now, don't wait for a slot.
 - **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1267-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1267`
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1265-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1265`
 
-**1/7** _(hook — attach image, NO link)_ · 270 chars
+**1/6** _(hook — attach image, NO link)_ · 150 chars
 ```
-Malaysia hosts 2.13 million registered migrant workers. The US TIP Report keeps flagging the same forced-labour patterns. The 2026 TIP Report kept Malaysia at Tier 2. The 2025 report found no labour-trafficking prosecutions in palm oil or disposable-glove manufacturing.
+Article 15A is a discretionary citizenship route used by stateless children. JPN publishes application conditions but no substantive success criteria.
 ```
-**2/7** _(fact)_ · 140 chars
+**2/6** _(fact)_ · 135 chars
 ```
-Since 1 September 2022 the Employment Act 1955 has covered anyone on a contract of service in Peninsular Malaysia, foreign workers included.
+Article 15A grants federal-government discretion to register minors as citizens. The transparency question is the substantive criteria.
 ```
-**3/7** _(fact)_ · 266 chars
+**3/6** _(fact)_ · 157 chars
 ```
-The US TIP Report's Tier 2 status reflects increasing efforts but unmet minimum standards in several key areas. Convictions fell to 26 from 54 in the 2025 report, then rose to 36 in the 2026 report, which found no employment agency prosecuted for recruitment abuses.
+The 2024 Constitution (Amendment) Bill fixes the maternal-citizenship gap and lowers Article 15A's age limit from 21 to 18, but leaves the discretion intact.
 ```
-**4/7** _(fact)_ · 211 chars
+**4/6** _(fact)_ · 261 chars
 ```
-Foreign workers are officially allowed in manufacturing, construction, agriculture, plantations and services. MOF end-August 2024: Bangladesh 37.8%, Indonesia 23.7% and Nepal 16.7% were the top source countries.
+SUHAKAM reports that stateless children face lack of identity documents, school-admission delays or denial, and high medical costs or denial of care. Malay Mail reported in 2019 that one Article 15A applicant won citizenship after more than a decade of waiting.
 ```
-**5/7** _(reframe)_ · 138 chars
+**5/6** _(reframe)_ · 158 chars
 ```
-Tier 2 is not a passing grade. Malaysia sat at Tier 3 in 2014 and again in 2021 and 2022, and still falls short of TVPA minimum standards.
+Citizenship granted by undocumented substantive discretion is not citizenship. It is favour. The fix is publishing success criteria, not amending the article.
 ```
-**6/7** _(analogy)_ · 200 chars
+**6/6** _(view — ONLY post with the link)_ · 220 chars
 ```
-Like a factory that treats its workers' welfare as a compliance line item: essential to hire, not to protect. Documentation buys access to labour but not enforcement of the protections already in law.
-```
-**7/7** _(view — ONLY post with the link)_ · 213 chars
-```
-Wider Employment Act coverage is necessary but not sufficient. The 2025 TIP asks Malaysia to identify victims in palm oil and gloves and to prosecute trafficking cases.
+After the 2024 maternal-citizenship amendment, transparency on Article 15A discretion remains the next reform: published criteria, statutory deadlines, disaggregated outcomes.
 
-https://thefourthangle.pages.dev/issue/1267
-```
-
-### Issue 1247 — Sabah Statelessness: 500,000 to 1 Million People by a 2022 Estimate; No Official Count
-
-> ⚡ **Reactive: topic is live in the radar** (sabah to get remaining rm900mil interim special grant tomorrow. rm600 million was paid ear). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1247-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1247`
-
-**1/6** _(hook — attach image, NO link)_ · 118 chars
-```
-A 2022 report on SUHAKAM's Sabah visit put Sabah's stateless people at 500,000 to 1 million. No official count exists.
-```
-**2/6** _(fact)_ · 257 chars
-```
-Federal Constitution Article 14 grants citizenship by birth under specific conditions. Stateless children fall through gaps in jus soli and jus sanguinis. The conditions assume parental documentation many lack, perpetuating statelessness across generations.
-```
-**3/6** _(fact)_ · 154 chars
-```
-Malaysia is not bound by the 1961 Statelessness Convention. It is a party to the CRC with reservations affecting Article 7 (right to acquire nationality).
-```
-**4/6** _(fact)_ · 156 chars
-```
-Two peer-reviewed studies describe Sabah's Bajau Laut as stateless. In February 2026 the UN Committee on the Rights of the Child singled out their children.
-```
-**5/6** _(reframe)_ · 146 chars
-```
-The missing number is the story: UNICEF found 18,781 'invisible' children, and a 2022 report puts stateless people of all ages at up to 1 million.
-```
-**6/6** _(view — ONLY post with the link)_ · 189 chars
-```
-Statelessness in Sabah is structural exclusion. It needs citizenship-pathway legislation and the will to count the affected population honestly.
-
-https://thefourthangle.pages.dev/issue/1247
+https://thefourthangle.pages.dev/issue/1265
 ```
 
 ### Issue 1201 — Malaysia's 2024 Deficit 4.1%, 2025 Came In at 3.7%; PFFRA Targets Frame the Glide Path
@@ -1646,44 +1642,6 @@ Like a household that hit its annual savings target. The trend is right; the que
 PFFRA provides the statutory frame. The test is enforcement: whether its fiscal-adjustment mechanism is triggered if the glide path slips.
 
 https://thefourthangle.pages.dev/issue/1201
-```
-
-### Issue 1190 — EPF Flexible Account Withdrawals Reach RM14.79B by 30 June 2025
-
-> ⚡ **Reactive: topic is live in the radar** (sabah to get remaining rm900mil interim special grant tomorrow. rm600 million was paid ear). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1190-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1190`
-
-**1/7** _(hook — attach image, NO link)_ · 234 chars
-```
-RM14.79 billion withdrawn from EPF Akaun Fleksibel by 30 June 2025. 4.63 million members had made at least one withdrawal. EPF later found most use was for essentials. MOF put total withdrawals at about RM19.87 billion by 31 May 2026.
-```
-**2/7** _(fact)_ · 269 chars
-```
-Post-pandemic EPF withdrawal facilities have reduced the compound growth base for millions of retirement accounts unless replenished. MOF put the i-Lestari, i-Sinar and i-Citra special withdrawals at RM101 billion. Akaun Fleksibel added RM14.79 billion by 30 June 2025.
-```
-**3/7** _(fact)_ · 225 chars
-```
-Akaun Fleksibel was framed as help for short-term needs, but its design allows withdrawal at any time, for any reason, with no eligibility test. Members earning below RM3,000 made up 51.1% of withdrawers, per EPF's own study.
-```
-**4/7** _(fact)_ · 154 chars
-```
-Around 36% of active formal EPF members met the RM240,000 basic-savings benchmark in 2024. The new RIA framework targets RM390,000 as the new basic floor.
-```
-**5/7** _(reframe)_ · 141 chars
-```
-Calling it 'flexible savings' does not change the math. Ringgit withdrawn today and not replenished compound into a larger gap at retirement.
-```
-**6/7** _(analogy)_ · 186 chars
-```
-Like eating your seed corn in a drought. It solves today's hunger but cuts into next year's harvest. Withdrawn ringgit, unless replenished, no longer earn EPF dividends until retirement.
-```
-**7/7** _(view — ONLY post with the link)_ · 218 chars
-```
-Akaun Fleksibel helps short-term liquidity; EPF data show most use was for essentials. Its scale also signals household-finance pressure that policy should address upstream.
-
-https://thefourthangle.pages.dev/issue/1190
 ```
 
 ### Issue 1102 — Subsidy Rationalisation Savings Cited at ~RM15.5B by Budget 2026; Delivery Audit Still Limited
@@ -1755,39 +1713,6 @@ MPOB both champions Malaysian palm oil and polices it. The law asks it to accoun
 Four weeks' quiet on a cross-border cargo can pass as routine. When the 'Malaysian' label carries the industry's imprimatur, a word on the file's status costs less than silence.
 
 https://thefourthangle.pages.dev/issue/2024
-```
-
-### Issue 2019 — Malaysia backs the Rohingya genocide case. Its Immigration Act has no word for refugee.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2019-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2019`
-
-**1/6** _(hook — attach image, NO link)_ · 152 chars
-```
-Malaysia backs The Gambia's genocide case against Myanmar, its foreign minister told an OIC meeting on 24 Sep. The World Court is due to rule on 19 Nov.
-```
-**2/6** _(fact)_ · 171 chars
-```
-The Immigration Act has no refugee category. Rohingya with UNHCR cards remain PATI, the official term for illegal immigrants, the National Security Council said on 10 Sep.
-```
-**3/6** _(fact)_ · 169 chars
-```
-Malaysia's own refugee registration began on 1 Jan with 4,010 detainees in Peninsular depots. By June, 78 Rohingya had been approved as refugees, the Home Minister said.
-```
-**4/6** _(fact)_ · 167 chars
-```
-A return programme for 5,000 Myanmar nationals began on 29 Sep. Records traced so far show no Rohingya sent; their return was under discussion, the PM told Parliament.
-```
-**5/6** _(reframe)_ · 127 chars
-```
-Abroad, Malaysia backs the genocide case for the Rohingya. At home, a Rohingya it recognises as a refugee holds a Special Pass.
-```
-**6/6** _(view — ONLY post with the link)_ · 197 chars
-```
-Whatever the World Court rules on 19 Nov, Malaysia's Immigration Act has no word for refugee. Malaysia chose a time-limited pass over a category in law.
-
-https://thefourthangle.pages.dev/issue/2019
 ```
 
 ### Issue 2017 — 'Malaysian' crude: China logged 206 times what Malaysia recorded sending in 2025
@@ -2972,37 +2897,74 @@ A law permitting 28-day pre-charge detention warrants substantive review at ever
 https://thefourthangle.pages.dev/issue/1298
 ```
 
-### Issue 1265 — Article 15A Citizenship Applications: No Published Success Criteria, Documented Multi-Year Waits
+### Issue 1267 — Malaysia Hosts 2.13 Million Registered Migrant Workers, Three Years at Tier 2 on Trafficking
 
 - **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1265-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1265`
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1267-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1267`
 
-**1/6** _(hook — attach image, NO link)_ · 150 chars
+**1/7** _(hook — attach image, NO link)_ · 270 chars
 ```
-Article 15A is a discretionary citizenship route used by stateless children. JPN publishes application conditions but no substantive success criteria.
+Malaysia hosts 2.13 million registered migrant workers. The US TIP Report keeps flagging the same forced-labour patterns. The 2026 TIP Report kept Malaysia at Tier 2. The 2025 report found no labour-trafficking prosecutions in palm oil or disposable-glove manufacturing.
 ```
-**2/6** _(fact)_ · 135 chars
+**2/7** _(fact)_ · 140 chars
 ```
-Article 15A grants federal-government discretion to register minors as citizens. The transparency question is the substantive criteria.
+Since 1 September 2022 the Employment Act 1955 has covered anyone on a contract of service in Peninsular Malaysia, foreign workers included.
 ```
-**3/6** _(fact)_ · 157 chars
+**3/7** _(fact)_ · 266 chars
 ```
-The 2024 Constitution (Amendment) Bill fixes the maternal-citizenship gap and lowers Article 15A's age limit from 21 to 18, but leaves the discretion intact.
+The US TIP Report's Tier 2 status reflects increasing efforts but unmet minimum standards in several key areas. Convictions fell to 26 from 54 in the 2025 report, then rose to 36 in the 2026 report, which found no employment agency prosecuted for recruitment abuses.
 ```
-**4/6** _(fact)_ · 261 chars
+**4/7** _(fact)_ · 211 chars
 ```
-SUHAKAM reports that stateless children face lack of identity documents, school-admission delays or denial, and high medical costs or denial of care. Malay Mail reported in 2019 that one Article 15A applicant won citizenship after more than a decade of waiting.
+Foreign workers are officially allowed in manufacturing, construction, agriculture, plantations and services. MOF end-August 2024: Bangladesh 37.8%, Indonesia 23.7% and Nepal 16.7% were the top source countries.
 ```
-**5/6** _(reframe)_ · 158 chars
+**5/7** _(reframe)_ · 138 chars
 ```
-Citizenship granted by undocumented substantive discretion is not citizenship. It is favour. The fix is publishing success criteria, not amending the article.
+Tier 2 is not a passing grade. Malaysia sat at Tier 3 in 2014 and again in 2021 and 2022, and still falls short of TVPA minimum standards.
 ```
-**6/6** _(view — ONLY post with the link)_ · 220 chars
+**6/7** _(analogy)_ · 200 chars
 ```
-After the 2024 maternal-citizenship amendment, transparency on Article 15A discretion remains the next reform: published criteria, statutory deadlines, disaggregated outcomes.
+Like a factory that treats its workers' welfare as a compliance line item: essential to hire, not to protect. Documentation buys access to labour but not enforcement of the protections already in law.
+```
+**7/7** _(view — ONLY post with the link)_ · 213 chars
+```
+Wider Employment Act coverage is necessary but not sufficient. The 2025 TIP asks Malaysia to identify victims in palm oil and gloves and to prosecute trafficking cases.
 
-https://thefourthangle.pages.dev/issue/1265
+https://thefourthangle.pages.dev/issue/1267
+```
+
+### Issue 1247 — Sabah Statelessness: 500,000 to 1 Million People by a 2022 Estimate; No Official Count
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1247-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1247`
+
+**1/6** _(hook — attach image, NO link)_ · 118 chars
+```
+A 2022 report on SUHAKAM's Sabah visit put Sabah's stateless people at 500,000 to 1 million. No official count exists.
+```
+**2/6** _(fact)_ · 257 chars
+```
+Federal Constitution Article 14 grants citizenship by birth under specific conditions. Stateless children fall through gaps in jus soli and jus sanguinis. The conditions assume parental documentation many lack, perpetuating statelessness across generations.
+```
+**3/6** _(fact)_ · 154 chars
+```
+Malaysia is not bound by the 1961 Statelessness Convention. It is a party to the CRC with reservations affecting Article 7 (right to acquire nationality).
+```
+**4/6** _(fact)_ · 156 chars
+```
+Two peer-reviewed studies describe Sabah's Bajau Laut as stateless. In February 2026 the UN Committee on the Rights of the Child singled out their children.
+```
+**5/6** _(reframe)_ · 146 chars
+```
+The missing number is the story: UNICEF found 18,781 'invisible' children, and a 2022 report puts stateless people of all ages at up to 1 million.
+```
+**6/6** _(view — ONLY post with the link)_ · 189 chars
+```
+Statelessness in Sabah is structural exclusion. It needs citizenship-pathway legislation and the will to count the affected population honestly.
+
+https://thefourthangle.pages.dev/issue/1247
 ```
 
 ### Issue 1241 — SOSMA: 6,892 Detained 2012–2025 by Official Count; Suaram Says 20–28% Freed Without Charge
@@ -3077,6 +3039,43 @@ Like a historic neighbourhood where the heirs and the city disagree on renovatio
 The path forward is not a bigger plan. It is structured smaller-block consolidation with heritage and Malay-ownership protections built into each phase.
 
 https://thefourthangle.pages.dev/issue/1229
+```
+
+### Issue 1190 — EPF Flexible Account Withdrawals Reach RM14.79B by 30 June 2025
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1190-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1190`
+
+**1/7** _(hook — attach image, NO link)_ · 234 chars
+```
+RM14.79 billion withdrawn from EPF Akaun Fleksibel by 30 June 2025. 4.63 million members had made at least one withdrawal. EPF later found most use was for essentials. MOF put total withdrawals at about RM19.87 billion by 31 May 2026.
+```
+**2/7** _(fact)_ · 269 chars
+```
+Post-pandemic EPF withdrawal facilities have reduced the compound growth base for millions of retirement accounts unless replenished. MOF put the i-Lestari, i-Sinar and i-Citra special withdrawals at RM101 billion. Akaun Fleksibel added RM14.79 billion by 30 June 2025.
+```
+**3/7** _(fact)_ · 225 chars
+```
+Akaun Fleksibel was framed as help for short-term needs, but its design allows withdrawal at any time, for any reason, with no eligibility test. Members earning below RM3,000 made up 51.1% of withdrawers, per EPF's own study.
+```
+**4/7** _(fact)_ · 154 chars
+```
+Around 36% of active formal EPF members met the RM240,000 basic-savings benchmark in 2024. The new RIA framework targets RM390,000 as the new basic floor.
+```
+**5/7** _(reframe)_ · 141 chars
+```
+Calling it 'flexible savings' does not change the math. Ringgit withdrawn today and not replenished compound into a larger gap at retirement.
+```
+**6/7** _(analogy)_ · 186 chars
+```
+Like eating your seed corn in a drought. It solves today's hunger but cuts into next year's harvest. Withdrawn ringgit, unless replenished, no longer earn EPF dividends until retirement.
+```
+**7/7** _(view — ONLY post with the link)_ · 218 chars
+```
+Akaun Fleksibel helps short-term liquidity; EPF data show most use was for essentials. Its scale also signals household-finance pressure that policy should address upstream.
+
+https://thefourthangle.pages.dev/issue/1190
 ```
 
 ### Issue 1146 — 18.4 billion e-payment transactions in 2025, but 48 e-money issuers face very different economics
