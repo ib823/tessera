@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-07T08:16:39.714Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-07T10:12:26.068Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -446,44 +446,6 @@ The bill fell. The bill was ten times larger four years ago. The flood warning p
 https://thefourthangle.pages.dev/issue/1998
 ```
 
-### Issue 1997 — The AG-prosecutor split returns after eight years. Who confirms the new prosecutor stays unsettled.
-
-> ⚡ **Reactive: topic is live in the radar** (pac urges phb to fix or sell rm7bil in troubled assets. the parliamentary watchdog makes 1). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1997-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1997`
-
-**1/7** _(hook — attach image, NO link)_ · 250 chars
-```
-Malaysia will split the Attorney-General and Public Prosecutor for the first time since 1957. The 2018 manifesto promised it 'immediately'. Eight years and four AGs later, splitting the office is the easy part. Who confirms the new prosecutor is not.
-```
-**2/7** _(fact)_ · 151 chars
-```
-Article 145 has placed prosecution and the government's legal advice in one executive-appointed officer since 1957. The bill finally separates the two.
-```
-**3/7** _(fact)_ · 159 chars
-```
-Ten government MPs led by Rafizi Ramli demanded a Dewan Rakyat vote to confirm the new prosecutor. None were named to the committee that shaped the compromise.
-```
-**4/7** _(fact)_ · 173 chars
-```
-The new prosecutor would be recommended by the Judicial and Legal Service Commission, the body the Attorney-General sits on. As tabled, the bill added no parliamentary vote.
-```
-**5/7** _(reframe)_ · 168 chars
-```
-Separation is not independence. The office split has consensus; the vote to let Parliament confirm the prosecutor does not, and its backers were kept off the committee.
-```
-**6/7** _(analogy)_ · 263 chars
-```
-Picture giving the umpire his own office, then still choosing him through a panel the team captain sits on, with no open vote on the pick. The bill creates a standalone prosecutor. The commission that recommends the prosecutor still includes the Attorney-General.
-```
-**7/7** _(view — ONLY post with the link)_ · 193 chars
-```
-Eight years to agree on splitting the office. Deciding who confirms the new prosecutor fell to a committee that left out the MPs who demanded a say.
-
-https://thefourthangle.pages.dev/issue/1997
-```
-
 ### Issue 1996 — MATRADE briefed +9.3% trade and a 30.4% West Asia drop in one room. Press filed two stories.
 
 > ⚡ **Reactive: topic is live in the radar** (anwar: google’s us$15b investment reflects confidence in tnb’s ability to ensure reliable ). Post now, don't wait for a slot.
@@ -706,44 +668,6 @@ Like a referee whose call and non-call both stand, with no replay rule on either
 1979 Privy Council: reviewable. 1981 Parliament: ousted. 2018 Federal Court: ouster invalid. 2026 Court of Appeal: emergencies excluded. Only political checks remain.
 
 https://thefourthangle.pages.dev/issue/1988
-```
-
-### Issue 1987 — Median MP is 52; Malaysia's median age is 31. A PM term limit fell two votes short.
-
-> ⚡ **Reactive: topic is live in the radar** (pac urges phb to fix or sell rm7bil in troubled assets. the parliamentary watchdog makes 1). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1987-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1987`
-
-**1/7** _(hook — attach image, NO link)_ · 139 chars
-```
-The median Malaysian MP is 52; Malaysia's median age, 31. Only 5% of MPs are 35 or younger, and the constitution does not stand in the way.
-```
-**2/7** _(fact)_ · 143 chars
-```
-Same cast since the 1970s. Lim Kit Siang won his first seat in 1969 and retired only in 2022. Anwar, who founded ABIM in 1971, became PM at 75.
-```
-**3/7** _(fact)_ · 146 chars
-```
-Ministers may qualify for gratuities reported up to RM2 million. Stacked pensions across MP, ADUN, and cabinet roles can exceed RM100,000 a month.
-```
-**4/7** _(fact)_ · 167 chars
-```
-France's 34-year-old PM in 2024 was replaced eight months later by Michel Barnier, 73. Anwar's Dec 2025 'reset' made the Speaker's son Youth and Sports Minister at 29.
-```
-**5/7** _(reframe)_ · 143 chars
-```
-The candidacy age was cut to 18 in 2019. In March 2026 a 10-year PM term limit fell two votes short. The machinery refuses to constrain itself.
-```
-**6/7** _(analogy)_ · 228 chars
-```
-Imagine a relay race that pays each runner more the longer they hold the baton, and the baton tends to pass to the runner's son. Up to RM2 million gratuity on leaving the cabinet. Stacked pensions that can top RM100,000 a month.
-```
-**7/7** _(view — ONLY post with the link)_ · 182 chars
-```
-The bottleneck is not age. It is the machinery that picks candidates, rewards long tenure and leaves just 11 of 222 MPs aged 35 or under.
-
-https://thefourthangle.pages.dev/issue/1987
 ```
 
 ### Issue 1985 — Malaysia chose exemption. Singapore subsidises. Thailand built an email lane.
@@ -1050,6 +974,40 @@ The fix exists: open tendering, employer-pays enforcement, cooperation with Bang
 https://thefourthangle.pages.dev/issue/1973
 ```
 
+### Issue 1972 — RM82 billion in local currency trade sounds like de-dollarization; 76% of it is with one country
+
+> ⚡ **Reactive: topic is live in the radar** (israel’s parliament takes key step to overturn netanyahu’s judicial reforms. lawmakers vot). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1972-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1972`
+
+**1/6** _(hook — attach image, NO link)_ · 126 chars
+```
+RM82.1B in local currency trade over 16 years: real growth, but 76% is with China and the hedging infrastructure barely exists
+```
+**2/6** _(fact)_ · 118 chars
+```
+The 16-year total equals about 10 days of 2024 trade, but within the China corridor, a quarter now bypasses the dollar
+```
+**3/6** _(fact)_ · 124 chars
+```
+76% concentration in China isn't diversification, and BRICS partner status carries tariff risk without decision making power
+```
+**4/6** _(fact)_ · 187 chars
+```
+The 1998 capital controls barred licensed offshore banks from trading ringgit instruments. In April 2024 BNM said it was not considering controls like those of the Asian financial crisis.
+```
+**5/6** _(reframe)_ · 138 chars
+```
+The question isn't whether to reduce dollar dependency. It's whether Malaysia is building yuan dependency instead, and who bears the cost.
+```
+**6/6** _(view — ONLY post with the link)_ · 197 chars
+```
+Publish annual volumes by country, build the hedging infrastructure exporters need, and stop conflating transaction savings with structural independence
+
+https://thefourthangle.pages.dev/issue/1972
+```
+
 ### Issue 1971 — Shah Alam's forest corridor fell to a backdated gazette; courts never asked if it was lawful
 
 > ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
@@ -1084,38 +1042,38 @@ Tie standing rules to gazette publication date, require replacement forest land,
 https://thefourthangle.pages.dev/issue/1971
 ```
 
-### Issue 1970 — Penang's 520% tourism surge: who counts the arrivals and who pays the rent
+### Issue 1967 — Vernacular school choices: the quality crisis nobody wants to name
 
-> ⚡ **Reactive: topic is live in the radar** (pac urges phb to fix or sell rm7bil in troubled assets. the parliamentary watchdog makes 1). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (israel’s parliament takes key step to overturn netanyahu’s judicial reforms. lawmakers vot). Post now, don't wait for a slot.
 - **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1970-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1970`
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1967-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1967`
 
-**1/6** _(hook — attach image, NO link)_ · 188 chars
+**1/6** _(hook — attach image, NO link)_ · 134 chars
 ```
-520% more Chinese tourists landed in Penang, but the success story has a rent bill attached The 520% surge uses a low 2023 base of 26,056. George Town's historic core has long depopulated.
+The vernacular school fight is stuck on unity vs culture. The courts settled the law, but the debate skips why parents choose schools.
 ```
-**2/6** _(fact)_ · 137 chars
+**2/6** _(fact)_ · 113 chars
 ```
-Visitors from China spent RM20.87B in Malaysia in 2024, second only to Singapore. The 'low-value tourist' claim doesn't survive the data.
+69% of middle-class Malay parents preferred SJKC for academic quality, a reputation ISEAS describes as perceived.
 ```
-**3/6** _(fact)_ · 220 chars
+**3/6** _(fact)_ · 145 chars
 ```
-A 2017 study dates George Town's gentrification to the 1997 end of rent control, and says the 2008 UNESCO listing sped it up. Its authors warn that gentrification can displace long-term residents and erode local culture.
+135 of 528 Tamil schools are so short of pupils that they teach several grades in one class, the Education Ministry told Parliament in June 2026.
 ```
-**4/6** _(fact)_ · 225 chars
+**4/6** _(fact)_ · 224 chars
 ```
-Penang is building for more arrivals: its airport expansion lifts capacity from 6.5 million to 12 million passengers a year by June 2028. Malaysia Airports' group managing director confirmed the June 2028 target in July 2025.
+Citizen enrolment in international schools rose 34% from 2019 to 2024. Class is reshaping school choice. International schools held 88,951 pupils on 31 May 2024; 67.1% were citizens, about 59,700 children, the ministry said.
 ```
-**5/6** _(reframe)_ · 104 chars
+**5/6** _(reframe)_ · 128 chars
 ```
-This isn't about Chinese tourists versus heritage. It's about who profits from growth and who pays rent.
+The real question: what specifically is driving parents away, governance rigidity, curriculum imbalance, or discipline failures?
 ```
-**6/6** _(view — ONLY post with the link)_ · 142 chars
+**6/6** _(view — ONLY post with the link)_ · 175 chars
 ```
-Penang needs a public dashboard tracking residents, rents, and local retention, not just arrivals
+Stop debating whether vernacular schools should exist. Start asking why more families now choose other schools over national ones.
 
-https://thefourthangle.pages.dev/issue/1970
+https://thefourthangle.pages.dev/issue/1967
 ```
 
 ### Issue 1965 — US tariff reset after Supreme Court ruling leaves Malaysia worse off
@@ -1390,44 +1348,6 @@ Reducing the headline target does not eliminate cost-overrun risk. The test is w
 https://thefourthangle.pages.dev/issue/1751
 ```
 
-### Issue 1625 — Bumiputera Property Discount: A Cross-Subsidy Industry Calls Out, Not a Budget Line
-
-> ⚡ **Reactive: topic is live in the radar** (pac urges phb to fix or sell rm7bil in troubled assets. the parliamentary watchdog makes 1). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1625-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1625`
-
-**1/7** _(hook — attach image, NO link)_ · 125 chars
-```
-Bumiputera property discounts range from 5% to 15% depending on state. The mechanism is industry-funded, not Treasury-funded.
-```
-**2/7** _(fact)_ · 146 chars
-```
-A June 2020 REHDA survey cited in a CIDB-hosted report listed 6,121 Bumiputera quota units unsold; 46% had been on the market more than 36 months.
-```
-**3/7** _(fact)_ · 267 chars
-```
-Industry reports describe open-market Bumiputera discounts as not means-tested: buyers of homes priced RM1 million and above still get 5% to 15%. The mix of discount, quota and release rules varies by property type and state, making national generalisation difficult.
-```
-**4/7** _(fact)_ · 257 chars
-```
-Singapore's Ethnic Integration Policy applies quotas to buyers and sellers alike. Malaysia's discount applies on the buyer side only. Comparisons across systems require care: Singapore's policy targets neighbourhood mix; Malaysia's targets ownership access.
-```
-**5/7** _(reframe)_ · 169 chars
-```
-The question is not whether Bumiputera housing access is a national priority. It is whether a developer-administered cross-subsidy is the right instrument to deliver it.
-```
-**6/7** _(analogy)_ · 250 chars
-```
-Like a discount run by a retailer instead of a government voucher: the same household receives it, but the cost is collected from other shoppers, not from tax revenue. The instrument changes who pays, what is measured, and what can be debated openly.
-```
-**7/7** _(view — ONLY post with the link)_ · 201 chars
-```
-If the discount is a national priority, the fairer debate is whether to fund it from revenue. Industry-run cross-subsidies hide costs and complicate reform.
-
-https://thefourthangle.pages.dev/issue/1625
-```
-
 ### Issue 1445 — Medical Tourism Hit RM2.72B in 2024; 2030 Target RM12B, Public Specialist Shortages Persist
 
 > ⚡ **Reactive: topic is live in the radar** (rm30mil surplus forecast in sabah’s 2027 budget. the budget estimates of rm7.106 billion i). Post now, don't wait for a slot.
@@ -1606,44 +1526,6 @@ After the 2024 maternal-citizenship amendment, transparency on Article 15A discr
 https://thefourthangle.pages.dev/issue/1265
 ```
 
-### Issue 1201 — Malaysia's 2024 Deficit 4.1%, 2025 Came In at 3.7%; PFFRA Targets Frame the Glide Path
-
-> ⚡ **Reactive: topic is live in the radar** (pac urges phb to fix or sell rm7bil in troubled assets. the parliamentary watchdog makes 1). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1201-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1201`
-
-**1/7** _(hook — attach image, NO link)_ · 135 chars
-```
-Malaysia narrowed its deficit to 4.1% in 2024 and 3.7% in 2025, beating the 3.8% projection. The PFFRA medium-term target is 3% of GDP.
-```
-**2/7** _(fact)_ · 221 chars
-```
-Every 1 percentage point of deficit adds tens of billions to annual borrowing. Long-term sustainability requires revenue mobilisation (broader SST, CGT) or sustained spending discipline. Both involve political trade-offs.
-```
-**3/7** _(fact)_ · 222 chars
-```
-Credit rating outlooks track consistent target performance. Downgrades are associated with higher yields and risk premia across the sovereign curve. Fitch affirmed Malaysia at BBB+ with a stable outlook on 9 December 2025.
-```
-**4/7** _(fact)_ · 266 chars
-```
-The Public Finance and Fiscal Responsibility Act 2023 (Act 850) provides statutory fiscal objectives and a 3-to-5-year MTFF. It sets a 3%-of-GDP medium-term deficit target and requires the Finance Minister to lay an annual fiscal-outlook statement before Parliament.
-```
-**5/7** _(reframe)_ · 133 chars
-```
-The 2025 target was met. The open question is whether the glide path holds to the 3% PFFRA target without revenue or spending action.
-```
-**6/7** _(analogy)_ · 222 chars
-```
-Like a household that hit its annual savings target. The trend is right; the question is whether next year stays on it. Hitting one target does not establish a glide path. Markets price the trajectory, not the single year.
-```
-**7/7** _(view — ONLY post with the link)_ · 183 chars
-```
-PFFRA provides the statutory frame. The test is enforcement: whether its fiscal-adjustment mechanism is triggered if the glide path slips.
-
-https://thefourthangle.pages.dev/issue/1201
-```
-
 ### Issue 1102 — Subsidy Rationalisation Savings Cited at ~RM15.5B by Budget 2026; Delivery Audit Still Limited
 
 > ⚡ **Reactive: topic is live in the radar** (anwar: google’s us$15b investment reflects confidence in tnb’s ability to ensure reliable ). Post now, don't wait for a slot.
@@ -1680,6 +1562,82 @@ Like fixing a leaky pipe and announcing the savings before anyone independent ha
 A reform proposal: stand up an independent audit publishing per-cohort delivery accuracy, separate from the implementing ministries' self-reporting.
 
 https://thefourthangle.pages.dev/issue/1102
+```
+
+### Issue 1043 — When states override environmental law, the environment has no government
+
+> ⚡ **Reactive: topic is live in the radar** (israel’s parliament takes key step to overturn netanyahu’s judicial reforms. lawmakers vot). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1043-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1043`
+
+**1/7** _(hook — attach image, NO link)_ · 151 chars
+```
+Penang's city council approved a Tanjung Bungah tower the DOE had objected to. In October 2017, a landslide on the site killed 11 construction workers.
+```
+**2/7** _(fact)_ · 113 chars
+```
+The word 'environment' is absent from the Federal Constitution. DOE can object but states can proceed regardless.
+```
+**3/7** _(fact)_ · 269 chars
+```
+Satellite forest-loss estimates far exceed official figures, and Johor's largest excision was carried out secretly 15,011 ha excised in 2014; state forestry couldn't justify it to auditors. Kedah logs Ulu Muda despite the federal ban; it supplies 80% of Penang's water.
+```
+**4/7** _(fact)_ · 145 chars
+```
+Land-related revenue makes up 50% to 90% of state revenue, ISIS Malaysia found, and federal conservation transfers hardly match what forests earn
+```
+**5/7** _(reframe)_ · 149 chars
+```
+This isn't development versus environment. It's a system where states profit from conversion and the people who die are never the people who approve.
+```
+**6/7** _(analogy)_ · 223 chars
+```
+Like a building code that only applies in the lobby. Each floor sets its own rules, and nobody checks the wiring. Federal environmental standards without state enforcement create a protection gap where disasters concentrate
+```
+**7/7** _(view — ONLY post with the link)_ · 183 chars
+```
+Either amend the Constitution to give DOE enforcement power, or make conservation more profitable than conversion through fiscal transfers
+
+https://thefourthangle.pages.dev/issue/1043
+```
+
+### Issue 0154 — LCS Programme: RM8.3B Spent by Jan 2026, First Ship in Sea Trials, Schedule 7 Years Late
+
+> ⚡ **Reactive: topic is live in the radar** (rosmah mohon batal rayuan pendakwaan di mahkamah persekutuan. mahkamah persekutuan menetap). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-0154-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 0154`
+
+**1/7** _(hook — attach image, NO link)_ · 263 chars
+```
+About RM8.3 billion spent. Zero ships delivered to the Royal Malaysian Navy. The first vessel is in sea trials. LCS programme: awarded 2011, contract signed July 2014, first delivery due 2019. Original contract RM9.13B for 6 ships, revised to RM11.2B for 5 ships.
+```
+**2/7** _(fact)_ · 98 chars
+```
+PAC identified RM1.4B in cost overruns and allocations used for purposes other than the LCS works.
+```
+**3/7** _(fact)_ · 128 chars
+```
+MACC sent investigation papers to the AGC in August 2022. The former BNS managing director was charged with CBT involving RM21M.
+```
+**4/7** _(fact)_ · 260 chars
+```
+PAC and audit findings carry serious defence and maritime-enforcement implications. Patrol relies on MMEA, RMN assets and Op Naga. AG reporting cited 89 Chinese-vessel incursions from 2016-2019. The LCS shortfall is one input into a broader capability picture.
+```
+**5/7** _(reframe)_ · 159 chars
+```
+The question is no longer whether RM8.3B bought ships. It is whether the revised contract, new payment terms and trial timeline will close the gap they opened.
+```
+**6/7** _(analogy)_ · 252 chars
+```
+Like paying a builder RM6B against a RM9B contract, finding partial hulls instead of a delivered fleet, and renegotiating with the same builder. Independent oversight came from PAC, the National Audit Department, MACC and auditors, not from BNS itself.
+```
+**7/7** _(view — ONLY post with the link)_ · 209 chars
+```
+Oversight did happen: PAC reports, declassification, a CBT charge that ended in a DNAA, a contract restructure. The unresolved test is delivery, now due April 2027.
+
+https://thefourthangle.pages.dev/issue/0154
 ```
 
 ### Issue 2024 — Malaysia lets bulk palm oil blends out only on three conditions. A Port Klang complaint tests them
@@ -1999,6 +1957,43 @@ The Sultan-in-Council route is constitutional. The Akta would borrow from a law 
 https://thefourthangle.pages.dev/issue/1999
 ```
 
+### Issue 1997 — The AG-prosecutor split returns after eight years. Who confirms the new prosecutor stays unsettled.
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1997-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1997`
+
+**1/7** _(hook — attach image, NO link)_ · 250 chars
+```
+Malaysia will split the Attorney-General and Public Prosecutor for the first time since 1957. The 2018 manifesto promised it 'immediately'. Eight years and four AGs later, splitting the office is the easy part. Who confirms the new prosecutor is not.
+```
+**2/7** _(fact)_ · 151 chars
+```
+Article 145 has placed prosecution and the government's legal advice in one executive-appointed officer since 1957. The bill finally separates the two.
+```
+**3/7** _(fact)_ · 159 chars
+```
+Ten government MPs led by Rafizi Ramli demanded a Dewan Rakyat vote to confirm the new prosecutor. None were named to the committee that shaped the compromise.
+```
+**4/7** _(fact)_ · 173 chars
+```
+The new prosecutor would be recommended by the Judicial and Legal Service Commission, the body the Attorney-General sits on. As tabled, the bill added no parliamentary vote.
+```
+**5/7** _(reframe)_ · 168 chars
+```
+Separation is not independence. The office split has consensus; the vote to let Parliament confirm the prosecutor does not, and its backers were kept off the committee.
+```
+**6/7** _(analogy)_ · 263 chars
+```
+Picture giving the umpire his own office, then still choosing him through a panel the team captain sits on, with no open vote on the pick. The bill creates a standalone prosecutor. The commission that recommends the prosecutor still includes the Attorney-General.
+```
+**7/7** _(view — ONLY post with the link)_ · 193 chars
+```
+Eight years to agree on splitting the office. Deciding who confirms the new prosecutor fell to a committee that left out the MPs who demanded a say.
+
+https://thefourthangle.pages.dev/issue/1997
+```
+
 ### Issue 1994 — Malaysia's six licensed exchanges list no dollar stablecoin. Malaysians hold them anyway.
 
 - **Status:** PENDING
@@ -2104,6 +2099,43 @@ After four attempts in 14 years, the Harmony Bill is back in draft. The Sedition
 Singapore's Act issued no restraining order in its first 27 years. Zimbabwe delivered no Gukurahundi outcome. The 2026 Malaysian announcement does not address Sedition Act repeal.
 
 https://thefourthangle.pages.dev/issue/1991
+```
+
+### Issue 1987 — Median MP is 52; Malaysia's median age is 31. A PM term limit fell two votes short.
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1987-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1987`
+
+**1/7** _(hook — attach image, NO link)_ · 139 chars
+```
+The median Malaysian MP is 52; Malaysia's median age, 31. Only 5% of MPs are 35 or younger, and the constitution does not stand in the way.
+```
+**2/7** _(fact)_ · 143 chars
+```
+Same cast since the 1970s. Lim Kit Siang won his first seat in 1969 and retired only in 2022. Anwar, who founded ABIM in 1971, became PM at 75.
+```
+**3/7** _(fact)_ · 146 chars
+```
+Ministers may qualify for gratuities reported up to RM2 million. Stacked pensions across MP, ADUN, and cabinet roles can exceed RM100,000 a month.
+```
+**4/7** _(fact)_ · 167 chars
+```
+France's 34-year-old PM in 2024 was replaced eight months later by Michel Barnier, 73. Anwar's Dec 2025 'reset' made the Speaker's son Youth and Sports Minister at 29.
+```
+**5/7** _(reframe)_ · 143 chars
+```
+The candidacy age was cut to 18 in 2019. In March 2026 a 10-year PM term limit fell two votes short. The machinery refuses to constrain itself.
+```
+**6/7** _(analogy)_ · 228 chars
+```
+Imagine a relay race that pays each runner more the longer they hold the baton, and the baton tends to pass to the runner's son. Up to RM2 million gratuity on leaving the cabinet. Stacked pensions that can top RM100,000 a month.
+```
+**7/7** _(view — ONLY post with the link)_ · 182 chars
+```
+The bottleneck is not age. It is the machinery that picks candidates, rewards long tenure and leaves just 11 of 222 MPs aged 35 or under.
+
+https://thefourthangle.pages.dev/issue/1987
 ```
 
 ### Issue 1984 — E-invoice mandate softened four times in nine months after Sabah loss
@@ -2283,70 +2315,37 @@ The DKU and the AGC call the 19 April move invalid; its backers say it stands. N
 https://thefourthangle.pages.dev/issue/1976
 ```
 
-### Issue 1972 — RM82 billion in local currency trade sounds like de-dollarization; 76% of it is with one country
+### Issue 1970 — Penang's 520% tourism surge: who counts the arrivals and who pays the rent
 
 - **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1972-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1972`
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1970-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1970`
 
-**1/6** _(hook — attach image, NO link)_ · 126 chars
+**1/6** _(hook — attach image, NO link)_ · 188 chars
 ```
-RM82.1B in local currency trade over 16 years: real growth, but 76% is with China and the hedging infrastructure barely exists
+520% more Chinese tourists landed in Penang, but the success story has a rent bill attached The 520% surge uses a low 2023 base of 26,056. George Town's historic core has long depopulated.
 ```
-**2/6** _(fact)_ · 118 chars
+**2/6** _(fact)_ · 137 chars
 ```
-The 16-year total equals about 10 days of 2024 trade, but within the China corridor, a quarter now bypasses the dollar
+Visitors from China spent RM20.87B in Malaysia in 2024, second only to Singapore. The 'low-value tourist' claim doesn't survive the data.
 ```
-**3/6** _(fact)_ · 124 chars
+**3/6** _(fact)_ · 220 chars
 ```
-76% concentration in China isn't diversification, and BRICS partner status carries tariff risk without decision making power
+A 2017 study dates George Town's gentrification to the 1997 end of rent control, and says the 2008 UNESCO listing sped it up. Its authors warn that gentrification can displace long-term residents and erode local culture.
 ```
-**4/6** _(fact)_ · 187 chars
+**4/6** _(fact)_ · 225 chars
 ```
-The 1998 capital controls barred licensed offshore banks from trading ringgit instruments. In April 2024 BNM said it was not considering controls like those of the Asian financial crisis.
+Penang is building for more arrivals: its airport expansion lifts capacity from 6.5 million to 12 million passengers a year by June 2028. Malaysia Airports' group managing director confirmed the June 2028 target in July 2025.
 ```
-**5/6** _(reframe)_ · 138 chars
+**5/6** _(reframe)_ · 104 chars
 ```
-The question isn't whether to reduce dollar dependency. It's whether Malaysia is building yuan dependency instead, and who bears the cost.
+This isn't about Chinese tourists versus heritage. It's about who profits from growth and who pays rent.
 ```
-**6/6** _(view — ONLY post with the link)_ · 197 chars
+**6/6** _(view — ONLY post with the link)_ · 142 chars
 ```
-Publish annual volumes by country, build the hedging infrastructure exporters need, and stop conflating transaction savings with structural independence
+Penang needs a public dashboard tracking residents, rents, and local retention, not just arrivals
 
-https://thefourthangle.pages.dev/issue/1972
-```
-
-### Issue 1967 — Vernacular school choices: the quality crisis nobody wants to name
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1967-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1967`
-
-**1/6** _(hook — attach image, NO link)_ · 134 chars
-```
-The vernacular school fight is stuck on unity vs culture. The courts settled the law, but the debate skips why parents choose schools.
-```
-**2/6** _(fact)_ · 113 chars
-```
-69% of middle-class Malay parents preferred SJKC for academic quality, a reputation ISEAS describes as perceived.
-```
-**3/6** _(fact)_ · 145 chars
-```
-135 of 528 Tamil schools are so short of pupils that they teach several grades in one class, the Education Ministry told Parliament in June 2026.
-```
-**4/6** _(fact)_ · 224 chars
-```
-Citizen enrolment in international schools rose 34% from 2019 to 2024. Class is reshaping school choice. International schools held 88,951 pupils on 31 May 2024; 67.1% were citizens, about 59,700 children, the ministry said.
-```
-**5/6** _(reframe)_ · 128 chars
-```
-The real question: what specifically is driving parents away, governance rigidity, curriculum imbalance, or discipline failures?
-```
-**6/6** _(view — ONLY post with the link)_ · 175 chars
-```
-Stop debating whether vernacular schools should exist. Start asking why more families now choose other schools over national ones.
-
-https://thefourthangle.pages.dev/issue/1967
+https://thefourthangle.pages.dev/issue/1970
 ```
 
 ### Issue 1966 — Refugee registration system launched but work permits remain unissued
@@ -2823,6 +2822,43 @@ Malaysia has had this conversation in fragments. A more honest framing is which 
 https://thefourthangle.pages.dev/issue/1626
 ```
 
+### Issue 1625 — Bumiputera Property Discount: A Cross-Subsidy Industry Calls Out, Not a Budget Line
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1625-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1625`
+
+**1/7** _(hook — attach image, NO link)_ · 125 chars
+```
+Bumiputera property discounts range from 5% to 15% depending on state. The mechanism is industry-funded, not Treasury-funded.
+```
+**2/7** _(fact)_ · 146 chars
+```
+A June 2020 REHDA survey cited in a CIDB-hosted report listed 6,121 Bumiputera quota units unsold; 46% had been on the market more than 36 months.
+```
+**3/7** _(fact)_ · 267 chars
+```
+Industry reports describe open-market Bumiputera discounts as not means-tested: buyers of homes priced RM1 million and above still get 5% to 15%. The mix of discount, quota and release rules varies by property type and state, making national generalisation difficult.
+```
+**4/7** _(fact)_ · 257 chars
+```
+Singapore's Ethnic Integration Policy applies quotas to buyers and sellers alike. Malaysia's discount applies on the buyer side only. Comparisons across systems require care: Singapore's policy targets neighbourhood mix; Malaysia's targets ownership access.
+```
+**5/7** _(reframe)_ · 169 chars
+```
+The question is not whether Bumiputera housing access is a national priority. It is whether a developer-administered cross-subsidy is the right instrument to deliver it.
+```
+**6/7** _(analogy)_ · 250 chars
+```
+Like a discount run by a retailer instead of a government voucher: the same household receives it, but the cost is collected from other shoppers, not from tax revenue. The instrument changes who pays, what is measured, and what can be debated openly.
+```
+**7/7** _(view — ONLY post with the link)_ · 201 chars
+```
+If the discount is a national priority, the fairer debate is whether to fund it from revenue. Industry-run cross-subsidies hide costs and complicate reform.
+
+https://thefourthangle.pages.dev/issue/1625
+```
+
 ### Issue 1618 — Islamic-State Debate Returns as PAS Anchors PN State Governments in Northern Malaysia
 
 - **Status:** PENDING
@@ -3041,6 +3077,43 @@ The path forward is not a bigger plan. It is structured smaller-block consolidat
 https://thefourthangle.pages.dev/issue/1229
 ```
 
+### Issue 1201 — Malaysia's 2024 Deficit 4.1%, 2025 Came In at 3.7%; PFFRA Targets Frame the Glide Path
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1201-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1201`
+
+**1/7** _(hook — attach image, NO link)_ · 135 chars
+```
+Malaysia narrowed its deficit to 4.1% in 2024 and 3.7% in 2025, beating the 3.8% projection. The PFFRA medium-term target is 3% of GDP.
+```
+**2/7** _(fact)_ · 221 chars
+```
+Every 1 percentage point of deficit adds tens of billions to annual borrowing. Long-term sustainability requires revenue mobilisation (broader SST, CGT) or sustained spending discipline. Both involve political trade-offs.
+```
+**3/7** _(fact)_ · 222 chars
+```
+Credit rating outlooks track consistent target performance. Downgrades are associated with higher yields and risk premia across the sovereign curve. Fitch affirmed Malaysia at BBB+ with a stable outlook on 9 December 2025.
+```
+**4/7** _(fact)_ · 266 chars
+```
+The Public Finance and Fiscal Responsibility Act 2023 (Act 850) provides statutory fiscal objectives and a 3-to-5-year MTFF. It sets a 3%-of-GDP medium-term deficit target and requires the Finance Minister to lay an annual fiscal-outlook statement before Parliament.
+```
+**5/7** _(reframe)_ · 133 chars
+```
+The 2025 target was met. The open question is whether the glide path holds to the 3% PFFRA target without revenue or spending action.
+```
+**6/7** _(analogy)_ · 222 chars
+```
+Like a household that hit its annual savings target. The trend is right; the question is whether next year stays on it. Hitting one target does not establish a glide path. Markets price the trajectory, not the single year.
+```
+**7/7** _(view — ONLY post with the link)_ · 183 chars
+```
+PFFRA provides the statutory frame. The test is enforcement: whether its fiscal-adjustment mechanism is triggered if the glide path slips.
+
+https://thefourthangle.pages.dev/issue/1201
+```
+
 ### Issue 1190 — EPF Flexible Account Withdrawals Reach RM14.79B by 30 June 2025
 
 - **Status:** PENDING
@@ -3146,80 +3219,6 @@ Like adding seatbelts but skipping the crumple zone. The cheapest accident prote
 Phase 1 made platforms collect SOCSO deductions. Budget 2027 answered retirement only with voluntary EPF matching for drivers; mandatory coverage remains the open question.
 
 https://thefourthangle.pages.dev/issue/1128
-```
-
-### Issue 1043 — When states override environmental law, the environment has no government
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1043-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1043`
-
-**1/7** _(hook — attach image, NO link)_ · 151 chars
-```
-Penang's city council approved a Tanjung Bungah tower the DOE had objected to. In October 2017, a landslide on the site killed 11 construction workers.
-```
-**2/7** _(fact)_ · 113 chars
-```
-The word 'environment' is absent from the Federal Constitution. DOE can object but states can proceed regardless.
-```
-**3/7** _(fact)_ · 269 chars
-```
-Satellite forest-loss estimates far exceed official figures, and Johor's largest excision was carried out secretly 15,011 ha excised in 2014; state forestry couldn't justify it to auditors. Kedah logs Ulu Muda despite the federal ban; it supplies 80% of Penang's water.
-```
-**4/7** _(fact)_ · 145 chars
-```
-Land-related revenue makes up 50% to 90% of state revenue, ISIS Malaysia found, and federal conservation transfers hardly match what forests earn
-```
-**5/7** _(reframe)_ · 149 chars
-```
-This isn't development versus environment. It's a system where states profit from conversion and the people who die are never the people who approve.
-```
-**6/7** _(analogy)_ · 223 chars
-```
-Like a building code that only applies in the lobby. Each floor sets its own rules, and nobody checks the wiring. Federal environmental standards without state enforcement create a protection gap where disasters concentrate
-```
-**7/7** _(view — ONLY post with the link)_ · 183 chars
-```
-Either amend the Constitution to give DOE enforcement power, or make conservation more profitable than conversion through fiscal transfers
-
-https://thefourthangle.pages.dev/issue/1043
-```
-
-### Issue 0154 — LCS Programme: RM8.3B Spent by Jan 2026, First Ship in Sea Trials, Schedule 7 Years Late
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-0154-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 0154`
-
-**1/7** _(hook — attach image, NO link)_ · 263 chars
-```
-About RM8.3 billion spent. Zero ships delivered to the Royal Malaysian Navy. The first vessel is in sea trials. LCS programme: awarded 2011, contract signed July 2014, first delivery due 2019. Original contract RM9.13B for 6 ships, revised to RM11.2B for 5 ships.
-```
-**2/7** _(fact)_ · 98 chars
-```
-PAC identified RM1.4B in cost overruns and allocations used for purposes other than the LCS works.
-```
-**3/7** _(fact)_ · 128 chars
-```
-MACC sent investigation papers to the AGC in August 2022. The former BNS managing director was charged with CBT involving RM21M.
-```
-**4/7** _(fact)_ · 260 chars
-```
-PAC and audit findings carry serious defence and maritime-enforcement implications. Patrol relies on MMEA, RMN assets and Op Naga. AG reporting cited 89 Chinese-vessel incursions from 2016-2019. The LCS shortfall is one input into a broader capability picture.
-```
-**5/7** _(reframe)_ · 159 chars
-```
-The question is no longer whether RM8.3B bought ships. It is whether the revised contract, new payment terms and trial timeline will close the gap they opened.
-```
-**6/7** _(analogy)_ · 252 chars
-```
-Like paying a builder RM6B against a RM9B contract, finding partial hulls instead of a delivered fleet, and renegotiating with the same builder. Independent oversight came from PAC, the National Audit Department, MACC and auditors, not from BNS itself.
-```
-**7/7** _(view — ONLY post with the link)_ · 209 chars
-```
-Oversight did happen: PAC reports, declassification, a CBT charge that ended in a DNAA, a contract restructure. The unresolved test is delivery, now due April 2027.
-
-https://thefourthangle.pages.dev/issue/0154
 ```
 
 ### Issue 0146 — Gig Workers Act 2025: Mandatory SOCSO Registration; EPF Retirement Still Outside
