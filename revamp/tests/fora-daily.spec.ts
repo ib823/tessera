@@ -68,7 +68,7 @@ test('the homepage deck reads the newest set in place on a phone', async ({ page
   // It resumes at the first unread check, and a swipe moves one check on.
   const count = deck.locator('[data-deck-count]');
   await expect(count).toHaveText(`2 of ${total}`);
-  const track = deck.getByRole('region');
+  const track = deck.getByRole('region', { name: /FORA Daily/ });
   await track.evaluate((el) => el.scrollBy({ left: el.clientWidth * 0.9, behavior: 'instant' as ScrollBehavior }));
   await expect(count).toHaveText(`3 of ${total}`);
 

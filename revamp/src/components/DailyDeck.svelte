@@ -420,7 +420,7 @@
         </div>
       {/each}
       <div class="deck-slide" role="group" aria-roledescription="slide" aria-label={`End of ${day.weekday}'s set`} data-deck-slide>
-        <section class="dcard dcard--end" aria-labelledby={`${idPrefix}-daily-end`} data-deck-end>
+        <div class="dcard dcard--end" data-deck-end>
           <svg class="dcard-end-mark" aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m8 12.5 2.75 2.75L16.5 9.5"></path></svg>
           <h3 class="dcard-title" id={`${idPrefix}-daily-end`}>That's {day.weekday}'s {COUNT_WORDS[count] ?? count}.</h3>
           <p class="dcard-body">{late ? "Today's set is on its way." : 'The next set arrives tomorrow from 6:30am, Malaysia time.'} Daily checks never send notifications.</p>
@@ -428,7 +428,7 @@
             <a class="dcard-end-link" href="/daily/archive">Past daily checks <span aria-hidden="true">→</span></a>
             {#if mounted}<button type="button" class="dcard-end-again" onclick={restart}>Back to the first check</button>{/if}
           </div>
-        </section>
+        </div>
       </div>
     </div>
   </div>
