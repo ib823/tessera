@@ -40,6 +40,9 @@ test('a daily set passes axe and counts cards as read', async ({ page, request }
   test.skip(!date, 'No FORA Daily set is published yet.');
   await page.goto(`/daily/${date}`);
   await expect(page.locator('[data-daily-progress]')).toBeVisible();
+  // A card counts once most of it is on screen; on a short phone the first
+  // card starts below the fold, so bring it into view as a reader would.
+  await page.locator('[data-daily-card="0"]').scrollIntoViewIfNeeded();
   await expect(page.locator('[data-daily-read]')).not.toHaveText('0');
   const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
   expect(results.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`)).toEqual([]);
