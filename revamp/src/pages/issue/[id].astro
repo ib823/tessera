@@ -12,6 +12,7 @@ import { CARD_TYPES, opinionLabel } from '../../data/issue-types';
 import { issueDocumentTitle, issueSeoTitle } from '../../lib/seo';
 import { primaryLens, topicHref } from '../../lib/topics';
 import { cardAnchor } from '../../lib/card-anchor';
+import { DAILY_SETS, dailySummary } from '../../data/daily-sets';
 
 export function getStaticPaths() {
   // Published issues, plus withdrawn ones: issues that were published and then
@@ -281,7 +282,7 @@ const articleJsonLdText = JSON.stringify(articleJsonLd).replace(/[<>&]/g, (c) =>
     {/* sourceList rides along so a deep-linked reader shows the per-card and
         end-of-issue sources, as the per-issue JSON does on in-app navigation. */}
     {/* A withdrawn issue is the static article alone: no reader, feed or prompts. */}
-    {!withdrawn && <App client:load initialIssueId={issue.id} initialIssue={sourceList ? { ...issue, sourceList } : issue} />}
+    {!withdrawn && <App client:load initialIssueId={issue.id} initialIssue={sourceList ? { ...issue, sourceList } : issue} daily={dailySummary(DAILY_SETS[0])} />}
   </div>
   <style is:global>
     /*
