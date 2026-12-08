@@ -6,14 +6,18 @@ interface Props {
   description?: string;
   noindex?: boolean;
   image?: string;
+  /** Site path of the page's canonical copy, when it differs from its own URL (/daily shows /daily/{date}). */
+  canonical?: string;
+  /** An extra feed for this page, listed after the site feed. */
+  feed?: { title: string; href: string };
 }
 
-const { title = 'FORA — Bite-Sized Malaysian Issues Analysis', description = 'Bite-size clarity for smarter thinking and better questions. The strongest check on power is a public that reads.', noindex = false, image } = Astro.props;
+const { title = 'FORA — Bite-Sized Malaysian Issues Analysis', description = 'Bite-size clarity for smarter thinking and better questions. The strongest check on power is a public that reads.', noindex = false, image, canonical, feed } = Astro.props;
 const siteUrl = Astro.site?.origin || 'https://thefourthangle.pages.dev';
 const canonicalPath = Astro.url.pathname
   .replace(/index\.html$/, '')
   .replace(/\.html$/, '') || '/';
-const canonicalUrl = `${siteUrl}${canonicalPath === '/' ? '/' : canonicalPath}`;
+const canonicalUrl = canonical ? `${siteUrl}${canonical}` : `${siteUrl}${canonicalPath === '/' ? '/' : canonicalPath}`;
 const buildId = typeof __BUILD_ID__ !== 'undefined' ? __BUILD_ID__ : new Date().toISOString();
 // Per-page OG image override (1200×630 cards); falls back to the site card.
 const ogImage = image ? `${siteUrl}${image}` : `${siteUrl}/og-image.png?v=${encodeURIComponent(buildId)}`;
@@ -83,6 +87,7 @@ const websiteJsonLd = canonicalPath === '/'
   <link rel="canonical" href={canonicalUrl} />
   {websiteJsonLd && <script type="application/ld+json" is:inline set:html={websiteJsonLd}></script>}
   <link rel="alternate" type="application/rss+xml" title="FORA" href="/rss.xml" />
+  {feed && <link rel="alternate" type="application/rss+xml" title={feed.title} href={feed.href} />}
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />

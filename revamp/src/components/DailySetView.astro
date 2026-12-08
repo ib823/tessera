@@ -1,0 +1,331 @@
+---
+/*
+ * One FORA Daily set: /daily/{date} and its copy at /daily.
+ *
+ * Static HTML that reads completely without JavaScript. The one bundled
+ * script adds reading progress (tfa:v1:daily-read, on this device only; the
+ * privacy notice's "reading progress" covers it and Clear on this device
+ * removes it) and the Share buttons.
+ */
+import UtilityHeader from './UtilityHeader.astro';
+import { ISSUES } from '../data/issues';
+import { buildTopicClusters, topicHref } from '../lib/topics';
+import {
+  DAILY_SETS, DAILY_TYPE_LABEL, VERDICT_LABEL, cardAnchor, dailyHref, liveCards,
+  longDailyDate, malaysiaTime, readingTime, shortDailyDate, type DailySet,
+} from '../data/daily-sets';
+
+interface Props {
+  set: DailySet;
+}
+const { set } = Astro.props;
+
+const published = ISSUES.filter((issue) => issue.published === true && issue.retired !== true);
+const issueById = new Map(published.map((issue) => [issue.id, issue]));
+const topics = new Set(buildTopicClusters(published).map((cluster) => cluster.topic));
+const latestIssue = [...published].sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''))[0];
+
+const index = DAILY_SETS.findIndex((entry) => entry.date === set.date);
+const newer = index > 0 ? DAILY_SETS[index - 1] : null;
+const older = index >= 0 ? DAILY_SETS[index + 1] ?? null : null;
+const isLatest = index === 0;
+const live = liveCards(set);
+const countWord = ['no', 'one', 'two', 'three', 'four', 'five'][live.length] ?? String(live.length);
+const weekday = longDailyDate(set.date).split(' ')[0];
+const recent = DAILY_SETS.slice(0, 7);
+const evidenceBars = { strong: 3, moderate: 2, limited: 1 } as const;
+const verdictTone = (verdict: string) => (verdict === 'holds' ? 'holds' : verdict === 'does not hold' ? 'fails' : 'mixed');
+const sourceLine = (source: { publisher: string; title: string; date?: string }) =>
+  `${source.publisher}, ${source.title}${source.date ? ` (${source.date.slice(0, 4)})` : ''}`;
+---
+<UtilityHeader />
+<div class="daily-shell">
+<main class="daily-page" data-daily-page={set.date} data-daily-count={live.length}>
+  <header class="daily-head">
+    <a class="daily-back" href="/"><span aria-hidden="true">←</span> Top stories</a>
+    <p class="daily-kicker">FORA Daily</p>
+    <h1 class="daily-title">{longDailyDate(set.date).replace(/ \d{4}$/, '')}</h1>
+    <p class="daily-meta">
+      {live.length} checks · {readingTime(live.length)} · published <time datetime={set.publishedAt}>{malaysiaTime(set.publishedAt)}</time>
+      {set.modifiedAt !== set.publishedAt && <> · updated <time datetime={set.modifiedAt}>{shortDailyDate(set.modifiedAt.slice(0, 10))}</time></>}
+    </p>
+    <p class="daily-trust">Each check is traced to a primary source before it goes up. Issues get more: four independent review stages. <a href="/daily/archive#how">How daily checks work</a></p>
+    <div class="daily-progress" data-daily-progress hidden>
+      <span class="daily-progress-bars" aria-hidden="true">{live.map(() => <span class="daily-progress-bar"></span>)}</span>
+      <span class="daily-progress-text" role="status"><span data-daily-read>0</span> of {live.length} read</span>
+    </div>
+  </header>
+
+  <ol class="daily-cards">
+    {set.cards.map((card, i) => (
+      <li id={cardAnchor(i)} class="daily-card-slot">
+        {card.withdrawn ? (
+          <article class="daily-card daily-card--withdrawn" aria-labelledby={`${cardAnchor(i)}-title`}>
+            <p class="daily-card-kicker">{DAILY_TYPE_LABEL[card.type]}</p>
+            <h2 id={`${cardAnchor(i)}-title`} class="daily-card-title">Withdrawn</h2>
+            <p class="daily-body">We withdrew this check on <time datetime={card.withdrawn.date}>{shortDailyDate(card.withdrawn.date)}</time>. {card.withdrawn.reason}</p>
+          </article>
+        ) : (
+          <article class={`daily-card daily-card--${card.type}`} data-daily-card={live.indexOf(card)} aria-labelledby={`${cardAnchor(i)}-title`}>
+            <p class="daily-card-kicker">
+              <span class="daily-card-type">{DAILY_TYPE_LABEL[card.type]}</span>
+              <span class="daily-card-where">
+                <span aria-hidden="true">· </span>{topics.has(card.lens) ? <a href={topicHref(card.lens)}>{card.lens}</a> : card.lens} · {card.place}
+              </span>
+            </p>
+            {card.type === 'number' && <p class="daily-figure">{card.figure}</p>}
+            <h2 id={`${cardAnchor(i)}-title`} class="daily-card-title">{card.type === 'claim' ? `“${card.headline}”` : card.headline}</h2>
+            {card.type === 'number' && <p class="daily-trend">{card.trend}</p>}
+            {card.type === 'claim' && card.verdict && card.evidence && (
+              <p class="daily-verdict-row">
+                <span class={`daily-verdict daily-verdict--${verdictTone(card.verdict)}`}>Verdict: {VERDICT_LABEL[card.verdict]}</span>
+                <span class="daily-evidence">
+                  Evidence: {card.evidence[0].toUpperCase() + card.evidence.slice(1)}
+                  <span class="daily-evidence-bars" aria-hidden="true">{[1, 2, 3].map((n) => <span class:list={['daily-evidence-bar', { on: n <= evidenceBars[card.evidence!] }]}></span>)}</span>
+                </span>
+              </p>
+            )}
+            {card.type === 'claim' ? (
+              <div class="daily-columns">
+                <section><h3 class="daily-label">What the evidence shows</h3><p class="daily-body">{card.body}</p></section>
+                <section><h3 class="daily-label">But consider</h3><p class="daily-body">{card.counterpoint}</p></section>
+              </div>
+            ) : (
+              <p class="daily-body">{card.body}</p>
+            )}
+            {card.type === 'number' && card.reasons && card.reasons.length > 0 && (
+              <section class="daily-reasons">
+                <h3 class="daily-label">Possible reasons, not proven</h3>
+                <ol>{card.reasons.map((reason) => <li>{reason}</li>)}</ol>
+              </section>
+            )}
+            {card.angle && (
+              <div class="daily-angle"><p class="daily-label">Your angle</p><p>{card.angle}</p></div>
+            )}
+            {(card.related ?? []).filter((id) => issueById.has(id)).map((id) => (
+              <a class="daily-related" href={`/issue/${id}`}>
+                <span class="daily-label">Go deeper · related issue</span>
+                <span class="daily-related-title">{issueById.get(id)!.headline}</span>
+              </a>
+            ))}
+            <div class="daily-card-foot">
+              <ul class="daily-sources" aria-label="Sources">
+                {card.sources.map((source) => (
+                  <li><span class="daily-source-tag">{source.primary ? 'Source' : 'See also'}</span> <a href={source.url} rel="noopener noreferrer">{sourceLine(source)}</a></li>
+                ))}
+              </ul>
+              <button class="daily-share" type="button" data-daily-share={cardAnchor(i)} data-share-title={card.headline} hidden>Share</button>
+            </div>
+          </article>
+        )}
+      </li>
+    ))}
+  </ol>
+
+  {set.changes && set.changes.length > 0 && (
+    <section class="daily-changes" aria-labelledby="daily-changes-heading">
+      <h2 id="daily-changes-heading" class="daily-label">What changed</h2>
+      <ul>{set.changes.map((change) => <li><time datetime={change.date}>{shortDailyDate(change.date)}</time>: {change.summary}</li>)}</ul>
+    </section>
+  )}
+
+  <section class="daily-end" aria-labelledby="daily-end-heading">
+    <h2 id="daily-end-heading" class="daily-end-title">That's {weekday}'s {countWord}.</h2>
+    {isLatest ? (
+      <p class="daily-end-copy">The next set arrives tomorrow from 6:30am, Malaysia time. Daily checks never send notifications.</p>
+    ) : newer && (
+      <p class="daily-end-copy">A newer set is up: <a href={dailyHref(newer.date)}>{shortDailyDate(newer.date)}</a>.</p>
+    )}
+    <div class="daily-end-actions">
+      {latestIssue && <a class="daily-button daily-button--primary" href={`/issue/${latestIssue.id}`}>Read the latest issue</a>}
+      {older && <a class="daily-button" href={dailyHref(older.date)}>{longDailyDate(older.date).split(' ')[0]}'s set</a>}
+    </div>
+    <p class="daily-end-links"><a href="/daily/archive">All daily checks <span aria-hidden="true">→</span></a></p>
+    <p class="daily-end-small">Spotted a mistake? <a href="/corrections">Corrections</a></p>
+  </section>
+</main>
+
+<aside class="daily-aside" aria-label="FORA Daily">
+  <h2 class="daily-label">Recent sets</h2>
+  <ol class="daily-days">
+    {recent.map((entry) => (
+      <li><a href={dailyHref(entry.date)} aria-current={entry.date === set.date ? 'page' : undefined} data-daily-day={entry.date}>{shortDailyDate(entry.date)}</a></li>
+    ))}
+  </ol>
+  <p><a href="/daily/archive">All daily checks <span aria-hidden="true">→</span></a></p>
+  <h2 class="daily-label daily-aside-heading">On this page</h2>
+  <ol class="daily-toc">
+    {set.cards.map((card, i) => !card.withdrawn && (
+      <li><a href={`#${cardAnchor(i)}`} data-daily-toc={live.indexOf(card)}><span class="daily-toc-type">{DAILY_TYPE_LABEL[card.type]}</span> {card.type === 'claim' ? `“${card.headline}”` : card.headline}</a></li>
+    ))}
+  </ol>
+  <p class="daily-feed"><a href="/daily/rss.xml" type="application/rss+xml">Daily RSS feed</a></p>
+</aside>
+</div>
+
+<script>
+  // Reading progress: a card counts as read once most of it has been on
+  // screen. Stored per set on this device only, newest 14 sets kept.
+  const page = document.querySelector<HTMLElement>('[data-daily-page]');
+  const KEY = 'tfa:v1:daily-read';
+  function load(): Record<string, number[]> {
+    try {
+      const value = JSON.parse(localStorage.getItem(KEY) ?? '{}');
+      return value && typeof value === 'object' && !Array.isArray(value) ? value : {};
+    } catch {
+      return {};
+    }
+  }
+  if (page) {
+    const date = page.dataset.dailyPage!;
+    const total = Number(page.dataset.dailyCount);
+    const progress = page.querySelector<HTMLElement>('[data-daily-progress]');
+    const count = page.querySelector<HTMLElement>('[data-daily-read]');
+    const bars = [...page.querySelectorAll<HTMLElement>('.daily-progress-bar')];
+    const read = new Set((load()[date] ?? []).filter((n) => Number.isInteger(n) && n >= 0 && n < total));
+    const render = () => {
+      if (count) count.textContent = String(read.size);
+      bars.forEach((bar, n) => bar.classList.toggle('on', n < read.size));
+      document.querySelectorAll<HTMLElement>('[data-daily-toc]').forEach((link) => {
+        link.classList.toggle('read', read.has(Number(link.dataset.dailyToc)));
+      });
+    };
+    const save = () => {
+      try {
+        const all = load();
+        all[date] = [...read].sort((a, b) => a - b);
+        const keep = Object.keys(all).sort().reverse().slice(0, 14);
+        localStorage.setItem(KEY, JSON.stringify(Object.fromEntries(keep.map((key) => [key, all[key]]))));
+      } catch {
+        // Storage unavailable (private mode): progress shows for this visit only.
+      }
+    };
+    if (progress) progress.hidden = false;
+    render();
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const n = Number((entry.target as HTMLElement).dataset.dailyCard);
+          observer.unobserve(entry.target);
+          if (!read.has(n)) {
+            read.add(n);
+            save();
+            render();
+          }
+        }
+      }, { threshold: 0.6 });
+      page.querySelectorAll('[data-daily-card]').forEach((card) => observer.observe(card));
+    }
+
+    // Share: the system share sheet where there is one, else copy the link.
+    for (const button of page.querySelectorAll<HTMLButtonElement>('[data-daily-share]')) {
+      const url = `${location.origin}/daily/${date}#${button.dataset.dailyShare}`;
+      const canShare = typeof navigator.share === 'function';
+      if (!canShare && !navigator.clipboard) continue;
+      button.hidden = false;
+      button.addEventListener('click', async () => {
+        try {
+          if (canShare) await navigator.share({ title: button.dataset.shareTitle, url });
+          else {
+            await navigator.clipboard.writeText(url);
+            button.textContent = 'Link copied';
+            setTimeout(() => { button.textContent = 'Share'; }, 2000);
+          }
+        } catch {
+          // The reader closed the share sheet.
+        }
+      });
+    }
+  }
+</script>
+
+<style>
+  .daily-shell { max-width:1160px; margin:0 auto; padding:24px 16px 64px; display:grid; gap:40px; background:var(--fora-paper); }
+  .daily-page { min-width:0; max-width:720px; }
+  .daily-back { display:inline-flex; align-items:center; gap:8px; min-height:44px; font:600 .875rem var(--fora-sans); color:var(--fora-brand); text-decoration:none; }
+  .daily-kicker, .daily-label, .daily-card-kicker { margin:0; font:700 .75rem/1.6 var(--fora-sans); text-transform:uppercase; letter-spacing:.08em; color:var(--fora-brand); }
+  .daily-title { margin:6px 0 8px; font:700 clamp(2rem, 5vw, 2.75rem)/1.05 var(--fora-serif); letter-spacing:-.02em; color:var(--fora-ink); }
+  .daily-meta { margin:0; font:.875rem/1.5 var(--fora-sans); color:var(--fora-muted); }
+  .daily-trust { margin:16px 0 0; padding:12px 16px; border-left:3px solid var(--fora-brand); background:var(--fora-surface); font:.875rem/1.6 var(--fora-sans); color:var(--fora-ink-2); }
+  .daily-trust a, .daily-end a, .daily-aside a, .daily-sources a, .daily-card-where a { color:var(--fora-brand); text-underline-offset:3px; }
+  .daily-progress { display:flex; align-items:center; gap:12px; margin-top:20px; font:600 .8125rem var(--fora-sans); color:var(--fora-muted); }
+  .daily-progress[hidden] { display:none; }
+  .daily-progress-bars { display:flex; gap:4px; }
+  .daily-progress-bar { width:28px; height:4px; border-radius:2px; background:var(--fora-rule); }
+  .daily-progress-bar.on { background:var(--fora-brand); }
+  .daily-cards { list-style:none; margin:24px 0 0; padding:0; display:grid; gap:16px; }
+  .daily-card-slot { scroll-margin-top:24px; }
+  .daily-card { padding:20px; border:1px solid var(--fora-rule); border-radius:var(--fora-radius-card); background:var(--fora-surface); }
+  .daily-card-kicker { display:flex; flex-wrap:wrap; gap:4px 8px; }
+  .daily-card-where { color:var(--fora-muted); font-weight:600; }
+  .daily-figure { margin:12px 0 0; font:700 clamp(2.25rem, 8vw, 3rem)/1 var(--fora-serif); color:var(--fora-brand); letter-spacing:-.02em; overflow-wrap:anywhere; }
+  .daily-card-title { margin:10px 0 0; font:700 clamp(1.25rem, 3.6vw, 1.625rem)/1.2 var(--fora-serif); color:var(--fora-ink); letter-spacing:-.01em; }
+  .daily-trend { margin:6px 0 0; font:.8125rem/1.5 var(--fora-sans); color:var(--fora-muted); }
+  .daily-body { margin:12px 0 0; font:1rem/1.6 var(--fora-sans); color:var(--fora-ink-2); max-width:var(--fora-measure); }
+  .daily-columns { display:grid; gap:4px 24px; margin-top:16px; }
+  .daily-columns .daily-body { margin-top:4px; }
+  .daily-columns section + section { margin-top:12px; }
+  .daily-verdict-row { display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; margin:14px 0 0; font:600 .8125rem/1.4 var(--fora-sans); }
+  .daily-verdict { padding:4px 10px; border-radius:999px; }
+  .daily-verdict--fails { background:var(--fora-signal-tint); color:var(--fora-signal); }
+  .daily-verdict--holds { background:var(--fora-brand-tint); color:var(--fora-brand-strong); }
+  .daily-verdict--mixed { background:var(--fora-sponsored); color:var(--fora-ink); }
+  .daily-evidence { display:inline-flex; align-items:center; gap:8px; color:var(--fora-ink-2); }
+  .daily-evidence-bars { display:inline-flex; gap:3px; }
+  .daily-evidence-bar { width:6px; height:14px; border-radius:1px; background:var(--fora-rule); }
+  .daily-evidence-bar.on { background:var(--fora-ink-2); }
+  .daily-reasons { margin-top:16px; }
+  .daily-reasons ol { list-style:upper-alpha; margin:6px 0 0; padding-left:1.5rem; font:.9375rem/1.55 var(--fora-sans); color:var(--fora-ink-2); }
+  .daily-reasons li + li { margin-top:4px; }
+  .daily-angle { margin-top:16px; padding:12px 16px; border-radius:8px; background:var(--fora-brand-tint); }
+  .daily-angle p:last-child { margin:4px 0 0; font:400 1.0625rem/1.45 var(--fora-serif); color:var(--fora-ink); }
+  .daily-related { display:grid; gap:4px; margin-top:16px; padding:12px 0 0; border-top:1px solid var(--fora-rule); text-decoration:none; color:inherit; }
+  .daily-related-title { font:700 1.0625rem/1.3 var(--fora-serif); color:var(--fora-ink); }
+  .daily-related:hover .daily-related-title { text-decoration:underline; text-underline-offset:3px; }
+  .daily-card-foot { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:8px 16px; margin-top:16px; padding-top:12px; border-top:1px solid var(--fora-rule); }
+  .daily-sources { list-style:none; margin:0; padding:0; flex:1 1 280px; font:.8125rem/1.5 var(--fora-sans); color:var(--fora-muted); }
+  .daily-sources li + li { margin-top:4px; }
+  .daily-source-tag { font-weight:700; color:var(--fora-ink-2); }
+  .daily-share { min-height:44px; padding:0 16px; border:1px solid var(--fora-control-edge); border-radius:999px; background:transparent; color:var(--fora-ink); font:600 .8125rem var(--fora-sans); cursor:pointer; }
+  .daily-share[hidden] { display:none; }
+  .daily-card--withdrawn { background:var(--fora-paper); border-style:dashed; }
+  .daily-changes { margin-top:24px; font:.875rem/1.6 var(--fora-sans); color:var(--fora-ink-2); }
+  .daily-changes ul { margin:6px 0 0; padding-left:1.25rem; }
+  .daily-end { margin-top:40px; padding-top:24px; border-top:1px solid var(--fora-ink); }
+  .daily-end-title { margin:0; font:700 1.75rem/1.15 var(--fora-serif); color:var(--fora-ink); }
+  .daily-end-copy { margin:8px 0 0; font:1rem/1.6 var(--fora-sans); color:var(--fora-ink-2); }
+  .daily-end-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
+  .daily-button { display:inline-flex; align-items:center; min-height:44px; padding:0 20px; border:1px solid var(--fora-control-edge); border-radius:999px; font:600 .875rem var(--fora-sans); color:var(--fora-ink) !important; text-decoration:none; }
+  .daily-button--primary { background:var(--fora-brand); border-color:var(--fora-brand); color:var(--fora-surface) !important; }
+  .daily-end-links { margin:20px 0 0; font:600 .875rem var(--fora-sans); }
+  .daily-end-links a, .daily-aside p a { display:inline-flex; align-items:center; gap:6px; min-height:44px; }
+  .daily-card-where a { color:inherit; }
+  .daily-trust a, .daily-sources a, .daily-card-where a, .daily-end-copy a, .daily-end-small a, .daily-changes a { text-decoration:underline; text-decoration-thickness:1px; }
+  .daily-end-small { margin:4px 0 0; font:.8125rem var(--fora-sans); color:var(--fora-muted); }
+  .daily-aside { font:.875rem/1.5 var(--fora-sans); color:var(--fora-ink-2); border-top:1px solid var(--fora-rule); padding-top:20px; }
+  .daily-aside p { margin:4px 0 0; }
+  .daily-aside-heading { margin-top:24px; }
+  .daily-days, .daily-toc { list-style:none; margin:8px 0 0; padding:0; }
+  .daily-days a, .daily-toc a { display:flex; align-items:center; min-height:44px; text-decoration:none; color:var(--fora-ink-2) !important; border-bottom:1px solid var(--fora-rule); }
+  .daily-days a[aria-current='page'] { color:var(--fora-brand) !important; font-weight:700; }
+  .daily-toc a { display:block; padding:10px 0; min-height:0; line-height:1.4; }
+  .daily-toc a.read { color:var(--fora-muted) !important; }
+  .daily-toc-type { display:block; font:700 .75rem/1.6 var(--fora-sans); text-transform:uppercase; letter-spacing:.08em; color:var(--fora-brand); }
+  .daily-feed { margin-top:16px !important; }
+  @media (min-width:1024px) {
+    .daily-shell { grid-template-columns:240px minmax(0, 720px); justify-content:center; padding:32px 24px 80px; }
+    .daily-aside { grid-column:1; grid-row:1; position:sticky; top:24px; align-self:start; border-top:0; padding-top:56px; }
+    .daily-page { grid-column:2; }
+    .daily-card { padding:28px 32px; }
+    .daily-columns { grid-template-columns:1fr 1fr; }
+    .daily-columns section + section { margin-top:0; }
+  }
+  @media (max-width:1023px) {
+    .daily-toc, .daily-aside-heading { display:none; }
+  }
+  @media (forced-colors:active) {
+    .daily-progress-bar.on, .daily-evidence-bar.on { background:Highlight; }
+    .daily-verdict { border:1px solid CanvasText; }
+  }
+</style>

@@ -53,6 +53,13 @@ node revamp/scripts/check-first-load.mjs --local
 node revamp/scripts/check-hosted.mjs https://HEX.thefourthangle.pages.dev
 ```
 
+The production deploy runs the same checks twice. It checks the immutable
+deployment URL first, with no wait. It then checks `https://thefourthangle.pages.dev`
+with `FORA_HOSTED_SETTLE_SECONDS=300`. The production alias switches route by
+route, so each route that still serves the previous build is fetched again every
+10 s, until one shared five-minute deadline. The assertions themselves are
+unchanged.
+
 ## Release order
 
 1. Push the feature branch. Check the exact head's Actions run, signed build,

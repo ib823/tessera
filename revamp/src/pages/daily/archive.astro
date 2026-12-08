@@ -1,0 +1,86 @@
+---
+/*
+ * /daily/archive: every FORA Daily set, newest first, grouped by month, and
+ * the method readers are pointed to from each set ("How daily checks work").
+ */
+import Base from '../../layouts/Base.astro';
+import UtilityHeader from '../../components/UtilityHeader.astro';
+import { DAILY_SETS, DAILY_TYPE_LABEL, dailyHref, liveCards, longDailyDate } from '../../data/daily-sets';
+
+const months = new Map<string, typeof DAILY_SETS>();
+for (const set of DAILY_SETS) {
+  const key = set.date.slice(0, 7);
+  months.set(key, [...(months.get(key) ?? []), set]);
+}
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const monthLabel = (key: string) => `${MONTHS[Number(key.slice(5, 7)) - 1]} ${key.slice(0, 4)}`;
+const description = 'Every FORA Daily set: short checks on Malaysia, each traced to a primary source, and how we make them.';
+---
+<Base title="All daily checks | FORA" description={description} feed={{ title: 'FORA Daily', href: '/daily/rss.xml' }}>
+  <UtilityHeader />
+  <main class="archive">
+    <a class="archive-back" href="/"><span aria-hidden="true">←</span> Top stories</a>
+    <p class="archive-kicker">FORA Daily</p>
+    <h1>All daily checks</h1>
+    <p class="archive-intro">{DAILY_SETS.length === 0 ? 'The first set is on its way.' : `${DAILY_SETS.length} ${DAILY_SETS.length === 1 ? 'set' : 'sets'}, newest first.`} <a href="/daily/rss.xml" type="application/rss+xml">RSS feed</a></p>
+
+    {[...months].map(([key, sets]) => (
+      <section class="archive-month" aria-labelledby={`month-${key}`}>
+        <h2 id={`month-${key}`}>{monthLabel(key)}</h2>
+        <ol>
+          {sets.map((set) => (
+            <li>
+              <a class="archive-set" href={dailyHref(set.date)} data-daily-set={set.date}>
+                <span class="archive-date">{longDailyDate(set.date).replace(/ \d{4}$/, '')}</span>
+                <span class="archive-lines">
+                  {liveCards(set).map((card) => (
+                    <span class="archive-line"><span class="archive-type">{DAILY_TYPE_LABEL[card.type]}</span> {card.type === 'claim' ? `“${card.headline}”` : card.headline}</span>
+                  ))}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+
+    <section id="how" class="archive-how" aria-labelledby="how-heading">
+      <h2 id="how-heading">How daily checks work</h2>
+      <p>Every morning, FORA Daily publishes up to five short checks on Malaysia: a fact, a number with its trend, or a public claim tested against the record.</p>
+      <ul>
+        <li><strong>Primary sources.</strong> Each check is traced to a primary source: a government department, regulator, court, statistics office or peer-reviewed study. We do not cite encyclopaedias, forums or social media.</li>
+        <li><strong>Lighter than an issue.</strong> A daily check is traced and checked once. An issue goes through four independent review stages, and carries an Opinion Shift score. Daily checks carry no score.</li>
+        <li><strong>Reasons are labelled.</strong> When a number changes, any explanation we offer is marked "Possible reasons, not proven".</li>
+        <li><strong>Claim checks.</strong> The verdict says whether the claim holds. The evidence rating says how strong the record behind that verdict is. They are separate on purpose.</li>
+        <li><strong>What we leave out.</strong> Daily checks never deal with race, religion or royalty, and never name a person. Those subjects get the full issue process, or none.</li>
+        <li><strong>No notifications.</strong> Daily checks never send a notification. Issue alerts stay at three a week at most.</li>
+        <li><strong>Corrections.</strong> We correct a check in place, list the change under its set, and withdraw a check that cannot be fixed. See <a href="/corrections">Corrections</a>.</li>
+      </ul>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .archive { max-width:760px; margin:0 auto; padding:24px 16px 80px; font-family:var(--fora-sans); color:var(--fora-ink-2); }
+  .archive a { color:var(--fora-brand); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
+  .archive .archive-back, .archive .archive-set { text-decoration:none; }
+  .archive-back { display:inline-flex; align-items:center; gap:8px; min-height:44px; font-weight:600; font-size:.875rem; text-decoration:none; }
+  .archive-kicker, .archive-type { margin:0; font:700 .75rem/1.6 var(--fora-sans); text-transform:uppercase; letter-spacing:.08em; color:var(--fora-brand); }
+  .archive h1 { margin:6px 0 8px; font:700 clamp(2rem, 5vw, 2.75rem)/1.05 var(--fora-serif); color:var(--fora-ink); letter-spacing:-.02em; }
+  .archive-intro { margin:0; font-size:.9375rem; }
+  .archive-intro a { display:inline-flex; align-items:center; min-height:44px; }
+  .archive-month { margin-top:32px; }
+  .archive-month h2, .archive-how h2 { margin:0; padding:12px 0; border-top:1px solid var(--fora-ink); font:700 .8125rem var(--fora-sans); text-transform:uppercase; letter-spacing:.04em; color:var(--fora-brand); }
+  .archive-month ol { list-style:none; margin:0; padding:0; }
+  .archive-month li { border-top:1px solid var(--fora-rule); }
+  .archive-set { display:grid; gap:8px; padding:16px 0; text-decoration:none; color:inherit !important; }
+  .archive-date { font:700 1.375rem/1.2 var(--fora-serif); color:var(--fora-ink); }
+  .archive-set:hover .archive-date { text-decoration:underline; text-underline-offset:3px; }
+  .archive-lines { display:grid; gap:4px; font-size:.9375rem; line-height:1.45; }
+  .archive-type { margin-right:4px; }
+  .archive-how { margin-top:48px; }
+  .archive-how p, .archive-how li { font-size:1rem; line-height:1.6; }
+  .archive-how ul { padding-left:1.25rem; }
+  .archive-how li + li { margin-top:8px; }
+  .archive-how strong { color:var(--fora-ink); }
+</style>

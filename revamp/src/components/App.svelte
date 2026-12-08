@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import type { Issue } from '../data/issue-types';
+  import type { DailySummary } from '../data/daily-sets';
   import { issueCategory, CARD_TYPES } from '../data/issue-types';
   import { addNotification } from '../stores/notifications';
   import { loadFeedIssues, loadFullIssue, primeFullIssue, loadFactGraph, getConnections, getConnectionCount, isFactGraphLoaded } from '../lib/issues-loader';
@@ -58,8 +59,10 @@
      */
     initialIssue?: Issue;
     feedData?: FeedIssue[];
+    /** FORA Daily: the newest set's headlines, from the homepage only. */
+    daily?: DailySummary | null;
   }
-  let { initialIssueId, initialIssue, feedData = [] }: Props = $props();
+  let { initialIssueId, initialIssue, feedData = [], daily = null }: Props = $props();
   if (initialIssue) primeFullIssue(initialIssue);
   // See the {#if shellReady} gate at the top of the markup.
   let shellReady = $state(!initialIssue);
@@ -1281,7 +1284,7 @@
     {/if}
     {#if surfaceMode === 'today' && !isSearching}
       <div class="mobile-today-panel">
-        <TodayView loading={!feedLoaded} issueCount={issues.length} topIssue={topUnreadIssue} issues={sortedIssues} sections={feedSections} {readMap} {readingCount} highlightCount={highlightCount} mode={todayMode} onModeChange={setTodayMode} idPrefix="mobile" headingLevel={mobilePageHeadingLevel} showWelcome={activePrompt === 'welcome'} onDismissWelcome={dismissWelcome} onOpenIssue={openIssue} onOpenLibraryReading={openReadingLibrary} onOpenLibraryHighlights={openHighlightsLibrary} onOpenLibraryArchive={openArchiveLibrary} {issueHasConnections} />
+        <TodayView loading={!feedLoaded} issueCount={issues.length} topIssue={topUnreadIssue} issues={sortedIssues} sections={feedSections} {readMap} {readingCount} highlightCount={highlightCount} mode={todayMode} onModeChange={setTodayMode} idPrefix="mobile" {daily} headingLevel={mobilePageHeadingLevel} showWelcome={activePrompt === 'welcome'} onDismissWelcome={dismissWelcome} onOpenIssue={openIssue} onOpenLibraryReading={openReadingLibrary} onOpenLibraryHighlights={openHighlightsLibrary} onOpenLibraryArchive={openArchiveLibrary} {issueHasConnections} />
       </div>
     {:else if isSearching && sortedIssues.length === 0}
       <div class="mobile-search-empty">
@@ -1520,7 +1523,7 @@
           {#if activePrompt === 'sync' && viewportWidth >= 1024}
             <div class="fora-sync-prompt" data-prompt="sync"><AngleCodeBanner onTap={openSyncPanel}/><button onclick={dismissSyncPrompt} aria-label="Dismiss sync prompt">×</button></div>
           {/if}
-          <TodayView loading={!feedLoaded} issueCount={issues.length} topIssue={topUnreadIssue} issues={sortedIssues} sections={feedSections} {readMap} {readingCount} highlightCount={highlightCount} mode={todayMode} onModeChange={setTodayMode} idPrefix="desktop" showWelcome={activePrompt === 'welcome'} onDismissWelcome={dismissWelcome} onOpenIssue={openIssue} onOpenLibraryReading={openReadingLibrary} onOpenLibraryHighlights={openHighlightsLibrary} onOpenLibraryArchive={openArchiveLibrary} {issueHasConnections} />
+          <TodayView loading={!feedLoaded} issueCount={issues.length} topIssue={topUnreadIssue} issues={sortedIssues} sections={feedSections} {readMap} {readingCount} highlightCount={highlightCount} mode={todayMode} onModeChange={setTodayMode} idPrefix="desktop" {daily} showWelcome={activePrompt === 'welcome'} onDismissWelcome={dismissWelcome} onOpenIssue={openIssue} onOpenLibraryReading={openReadingLibrary} onOpenLibraryHighlights={openHighlightsLibrary} onOpenLibraryArchive={openArchiveLibrary} {issueHasConnections} />
         {/if}
       </main>
     </div>

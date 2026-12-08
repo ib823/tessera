@@ -53,7 +53,26 @@ const topicRoutes = [...new Set(issues.map((issue) => primaryLens(issue.cards)).
   .sort()
   .map((slug) => ({ loc: `/topic/${slug}`, priority: '0.6' }));
 
-const routes = [...staticRoutes, ...dossierRoutes, ...topicRoutes, ...issueRoutes];
+// FORA Daily (docs/daily.md): each published set at /daily/{date}, plus the
+// archive. /daily itself shows the newest set and names /daily/{date} as its
+// canonical copy, so it is not listed separately.
+const dailyDir = join(process.cwd(), 'src', 'data', 'daily');
+let dailySets = [];
+try {
+  dailySets = readdirSync(dailyDir)
+    .filter((name) => /^\d{4}-\d{2}-\d{2}\.json$/.test(name))
+    .map((name) => JSON.parse(readFileSync(join(dailyDir, name), 'utf8')))
+    .filter((set) => set?.published === true)
+    .sort((a, b) => b.date.localeCompare(a.date));
+} catch (error) {
+  if (error.code !== 'ENOENT') throw error;
+}
+const dailyRoutes = dailySets.length === 0 ? [] : [
+  { loc: '/daily/archive', lastmod: dailySets[0].modifiedAt, priority: '0.5' },
+  ...dailySets.map((set) => ({ loc: `/daily/${set.date}`, lastmod: set.modifiedAt, priority: '0.5' })),
+];
+
+const routes = [...staticRoutes, ...dossierRoutes, ...topicRoutes, ...issueRoutes, ...dailyRoutes];
 const urls = routes
   .map(({ loc, lastmod, priority }) => {
     const lastmodTag = lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : '';
