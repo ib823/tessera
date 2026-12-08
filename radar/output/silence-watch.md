@@ -1,6 +1,6 @@
 # Radar — Silence Watch
 
-Scan: 2026-12-08 04:14 UTC. Queue size: 434. Accumulated picks: 25. Fresh picks: 15.
+Scan: 2026-12-08 06:19 UTC. Queue size: 434. Accumulated picks: 25. Fresh picks: 15.
 
 Structurally important events sitting in the radar queue with
 unexpectedly low coverage. Already-published topics and in-flight
@@ -31,7 +31,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.662 (silence=0.99 × importance=0.67, no age weighting)
 
-- **Age in queue:** 3.8 days (source date: 2026-12-04, first seen: 2026-12-04)
+- **Age in queue:** 3.9 days (source date: 2026-12-04, first seen: 2026-12-04)
 
 - **Coverage:** 9 news, 3 social — pattern: _below-expected coverage_
 
@@ -42,7 +42,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.661 (silence=0.99 × importance=0.67, no age weighting)
 
-- **Age in queue:** 3.7 days (source date: 2026-12-04, first seen: 2026-12-04)
+- **Age in queue:** 3.8 days (source date: 2026-12-04, first seen: 2026-12-04)
 
 - **Coverage:** 10 news, 5 social — pattern: _below-expected coverage_
 
@@ -53,7 +53,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.659 (silence=0.99 × importance=0.67, no age weighting)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 5.0 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 18 news, 3 social — pattern: _below-expected coverage_
 
@@ -64,7 +64,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.648 (silence=0.97 × importance=0.67, no age weighting)
 
-- **Age in queue:** 0.1 days (source date: 2026-12-08, first seen: 2026-12-08)
+- **Age in queue:** 0.2 days (source date: 2026-12-08, first seen: 2026-12-08)
 
 - **Coverage:** 48 news, 12 social — pattern: _below-expected coverage_
 
@@ -75,7 +75,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.646 (silence=0.97 × importance=0.67, no age weighting)
 
-- **Age in queue:** 6.7 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 6.8 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 47 news, 18 social — pattern: _below-expected coverage_
 
@@ -86,7 +86,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.626 (silence=0.99 × importance=0.63, no age weighting)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 5.0 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 4 news, 7 social — pattern: _below-expected coverage_
 
@@ -97,14 +97,25 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.621 (silence=0.98 × importance=0.63, no age weighting)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 5.0 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 17 news, 7 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** institutional, political
 
 
-### F8. kenapa tak bangkang perjanjian helikopter rm16.6 bilion dalam kabinet, yii soal gps. ahli parlimen dap itu ...
+### F8. federal court to expedite naimah’s constitutional challenge. bench wants an early hearing of questions on m...
+
+- **Fresh score:** 0.611 (silence=0.99 × importance=0.61, no age weighting)
+
+- **Age in queue:** 0.1 days (source date: 2026-12-08, first seen: 2026-12-08)
+
+- **Coverage:** 5 news, 3 social — pattern: _below-expected coverage_
+
+- **Dimensions at risk:** institutional, legal
+
+
+### F9. kenapa tak bangkang perjanjian helikopter rm16.6 bilion dalam kabinet, yii soal gps. ahli parlimen dap itu ...
 
 - **Fresh score:** 0.610 (silence=0.99 × importance=0.61, no age weighting)
 
@@ -115,77 +126,66 @@ developed, and the develop list drifts into old news.
 - **Dimensions at risk:** political
 
 
-### F9. hajiji: just four of sabah’s 10 priority development projects get federal nod. kota kinabalu, dec 7 — only ...
+### F10. hajiji: just four of sabah’s 10 priority development projects get federal nod. kota kinabalu, dec 7 — only ...
 
 - **Fresh score:** 0.609 (silence=0.99 × importance=0.61, no age weighting)
 
-- **Age in queue:** 1.0 days (source date: 2026-12-07, first seen: 2026-12-07)
+- **Age in queue:** 1.1 days (source date: 2026-12-07, first seen: 2026-12-07)
 
 - **Coverage:** 11 news, 2 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** political
 
 
-### F10. rm56.84 juta dilulus naik taraf 2 depoh biodiesel di lembah klang. menurut kpk, projek akan bermula pada 20...
+### F11. rm56.84 juta dilulus naik taraf 2 depoh biodiesel di lembah klang. menurut kpk, projek akan bermula pada 20...
 
 - **Fresh score:** 0.597 (silence=1.00 × importance=0.60, no age weighting)
 
-- **Age in queue:** 4.5 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 4.6 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 2 news, 1 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** general
 
 
-### F11. federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent threshold for revie...
+### F12. federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent threshold for revie...
 
 - **Fresh score:** 0.589 (silence=0.96 × importance=0.61, no age weighting)
 
-- **Age in queue:** 6.6 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 6.7 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 45 news, 9 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** economic, legal
 
 
-### F12. bersatu pj lulus usul pemilihan segera, jajaran politik baharu. usul itu bagi mengisi kekosongan jawatan ti...
+### F13. mahkamah persekutuan percepat cabaran undang-undang naimah. hakim tidak mahu mahkamah dituduh melengahkan k...
 
-- **Fresh score:** 0.563 (silence=1.00 × importance=0.56, no age weighting)
+- **Fresh score:** 0.562 (silence=1.00 × importance=0.56, no age weighting)
 
-- **Age in queue:** 7.0 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 0.1 days (source date: 2026-12-08, first seen: 2026-12-08)
 
-- **Coverage:** 2 news, 1 social — pattern: _below-expected coverage_
+- **Coverage:** 2 news, 2 social — pattern: _below-expected coverage_
 
-- **Dimensions at risk:** political
+- **Dimensions at risk:** legal
 
 
-### F13. rosmah mohon batal rayuan pendakwaan di mahkamah persekutuan. mahkamah persekutuan menetapkan 9 april 2027 ...
+### F14. rosmah mohon batal rayuan pendakwaan di mahkamah persekutuan. mahkamah persekutuan menetapkan 9 april 2027 ...
 
 - **Fresh score:** 0.561 (silence=0.99 × importance=0.56, no age weighting)
 
-- **Age in queue:** 4.7 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 4.8 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 3 news, 3 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal
 
 
-### F14. wakil rakyat pembangkang kritik pembentangan saat akhir ruu pendidikan. abdul khalib abdullah persoal tinda...
+### F15. wakil rakyat pembangkang kritik pembentangan saat akhir ruu pendidikan. abdul khalib abdullah persoal tinda...
 
 - **Fresh score:** 0.561 (silence=0.99 × importance=0.56, no age weighting)
 
-- **Age in queue:** 0.8 days (source date: 2026-12-07, first seen: 2026-12-07)
-
-- **Coverage:** 4 news, 2 social — pattern: _below-expected coverage_
-
-- **Dimensions at risk:** political
-
-
-### F15. pindaan akta pendidikan bagi kemasukan kohort 6 tahun ke tahun 1 dilulus. ruu libat penambahan subseksyen b...
-
-- **Fresh score:** 0.561 (silence=0.99 × importance=0.56, no age weighting)
-
-- **Age in queue:** 0.6 days (source date: 2026-12-07, first seen: 2026-12-07)
+- **Age in queue:** 0.9 days (source date: 2026-12-07, first seen: 2026-12-07)
 
 - **Coverage:** 4 news, 2 social — pattern: _below-expected coverage_
 
@@ -200,9 +200,9 @@ developed, and the develop list drifts into old news.
 
 ### S1. anwar: google’s us$15b investment reflects confidence in tnb’s ability to ensure reliable power supply. kua...
 
-- **Rank score:** 0.792 (silence=0.97 × importance=0.67 × age_factor)
+- **Rank score:** 0.793 (silence=0.97 × importance=0.67 × age_factor)
 
-- **Age in queue:** 6.7 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 6.8 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 47 news, 18 social — pattern: _below-expected coverage_
 
@@ -211,9 +211,9 @@ developed, and the develop list drifts into old news.
 
 ### S2. perak assembly approves state’s largest-ever budget at rm1.69b. ipoh, december 3 — the perak state legislat...
 
-- **Rank score:** 0.766 (silence=0.99 × importance=0.67 × age_factor)
+- **Rank score:** 0.768 (silence=0.99 × importance=0.67 × age_factor)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 5.0 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 18 news, 3 social — pattern: _below-expected coverage_
 
@@ -222,9 +222,9 @@ developed, and the develop list drifts into old news.
 
 ### S3. sabah tables record rm7.1b budget for 2027, projects rm30m surplus. kota kinabalu, dec 4 — sabah has tabled...
 
-- **Rank score:** 0.745 (silence=0.99 × importance=0.67 × age_factor)
+- **Rank score:** 0.747 (silence=0.99 × importance=0.67 × age_factor)
 
-- **Age in queue:** 3.8 days (source date: 2026-12-04, first seen: 2026-12-04)
+- **Age in queue:** 3.9 days (source date: 2026-12-04, first seen: 2026-12-04)
 
 - **Coverage:** 9 news, 3 social — pattern: _below-expected coverage_
 
@@ -233,9 +233,9 @@ developed, and the develop list drifts into old news.
 
 ### S4. rm30mil surplus forecast in sabah’s 2027 budget. the budget estimates of rm7.106 billion in expenditure are...
 
-- **Rank score:** 0.742 (silence=0.99 × importance=0.67 × age_factor)
+- **Rank score:** 0.744 (silence=0.99 × importance=0.67 × age_factor)
 
-- **Age in queue:** 3.7 days (source date: 2026-12-04, first seen: 2026-12-04)
+- **Age in queue:** 3.8 days (source date: 2026-12-04, first seen: 2026-12-04)
 
 - **Coverage:** 10 news, 5 social — pattern: _below-expected coverage_
 
@@ -244,9 +244,9 @@ developed, and the develop list drifts into old news.
 
 ### S5. chong serah dokumen pajakan rm300 juta pesawat pada sprm. ketua dap sarawak persoal mengapa hornbill skyway...
 
-- **Rank score:** 0.728 (silence=0.99 × importance=0.63 × age_factor)
+- **Rank score:** 0.729 (silence=0.99 × importance=0.63 × age_factor)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 5.0 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 4 news, 7 social — pattern: _below-expected coverage_
 
@@ -255,7 +255,7 @@ developed, and the develop list drifts into old news.
 
 ### S6. kenapa tak bangkang perjanjian helikopter rm16.6 bilion dalam kabinet, yii soal gps. ahli parlimen dap itu ...
 
-- **Rank score:** 0.727 (silence=0.99 × importance=0.61 × age_factor)
+- **Rank score:** 0.729 (silence=0.99 × importance=0.61 × age_factor)
 
 - **Age in queue:** 5.8 days (source date: 2026-12-02, first seen: 2026-12-02)
 
@@ -266,9 +266,9 @@ developed, and the develop list drifts into old news.
 
 ### S7. chong submits documents to macc over rm300mil jet deal. the sarawak dap chief has questioned why hornbill s...
 
-- **Rank score:** 0.722 (silence=0.98 × importance=0.63 × age_factor)
+- **Rank score:** 0.724 (silence=0.98 × importance=0.63 × age_factor)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 5.0 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 17 news, 7 social — pattern: _below-expected coverage_
 
@@ -277,95 +277,84 @@ developed, and the develop list drifts into old news.
 
 ### S8. federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent threshold for revie...
 
-- **Rank score:** 0.719 (silence=0.96 × importance=0.61 × age_factor)
+- **Rank score:** 0.721 (silence=0.96 × importance=0.61 × age_factor)
 
-- **Age in queue:** 6.6 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 6.7 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 45 news, 9 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** economic, legal
 
 
-### S9. bersatu pj lulus usul pemilihan segera, jajaran politik baharu. usul itu bagi mengisi kekosongan jawatan ti...
+### S9. rm56.84 juta dilulus naik taraf 2 depoh biodiesel di lembah klang. menurut kpk, projek akan bermula pada 20...
 
-- **Rank score:** 0.694 (silence=1.00 × importance=0.56 × age_factor)
+- **Rank score:** 0.688 (silence=1.00 × importance=0.60 × age_factor)
 
-- **Age in queue:** 7.0 days (source date: 2026-12-01, first seen: 2026-12-01)
-
-- **Coverage:** 2 news, 1 social — pattern: _below-expected coverage_
-
-- **Dimensions at risk:** political
-
-
-### S10. rm56.84 juta dilulus naik taraf 2 depoh biodiesel di lembah klang. menurut kpk, projek akan bermula pada 20...
-
-- **Rank score:** 0.687 (silence=1.00 × importance=0.60 × age_factor)
-
-- **Age in queue:** 4.5 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 4.6 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 2 news, 1 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** general
 
 
-### S11. ex-arbitration centre head fails in bid to revive appeal against publisher. federal court dismisses ex-asia...
+### S10. ex-arbitration centre head fails in bid to revive appeal against publisher. federal court dismisses ex-asia...
 
-- **Rank score:** 0.674 (silence=0.97 × importance=0.56 × age_factor)
+- **Rank score:** 0.675 (silence=0.97 × importance=0.56 × age_factor)
 
-- **Age in queue:** 6.7 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 6.8 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 20 news, 3 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal
 
 
-### S12. public bank gagal rayuan kekalkan skop luas cap dagangan ‘wise’. mahkamah persekutuan mengehadkan perlindun...
+### S11. public bank gagal rayuan kekalkan skop luas cap dagangan ‘wise’. mahkamah persekutuan mengehadkan perlindun...
 
-- **Rank score:** 0.651 (silence=0.99 × importance=0.56 × age_factor)
+- **Rank score:** 0.653 (silence=0.99 × importance=0.56 × age_factor)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 5.0 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 6 news, 3 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal
 
 
-### S13. miti: rm368.39b in data centre investments approved for 60 projects in peninsular malaysia. kuala lumpur, d...
+### S12. miti: rm368.39b in data centre investments approved for 60 projects in peninsular malaysia. kuala lumpur, d...
 
-- **Rank score:** 0.650 (silence=0.97 × importance=0.67 × age_factor)
+- **Rank score:** 0.652 (silence=0.97 × importance=0.67 × age_factor)
 
-- **Age in queue:** 0.1 days (source date: 2026-12-08, first seen: 2026-12-08)
+- **Age in queue:** 0.2 days (source date: 2026-12-08, first seen: 2026-12-08)
 
 - **Coverage:** 48 news, 12 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** ethnic, political
 
 
-### S14. rosmah mohon batal rayuan pendakwaan di mahkamah persekutuan. mahkamah persekutuan menetapkan 9 april 2027 ...
+### S13. rosmah mohon batal rayuan pendakwaan di mahkamah persekutuan. mahkamah persekutuan menetapkan 9 april 2027 ...
 
-- **Rank score:** 0.649 (silence=0.99 × importance=0.56 × age_factor)
+- **Rank score:** 0.650 (silence=0.99 × importance=0.56 × age_factor)
 
-- **Age in queue:** 4.7 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 4.8 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 3 news, 3 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal
 
 
-### S15. cadangan tambah kerusi parlimen sabah, sarawak mungkin dibentang awal 2027. timbalan perdana menteri fadill...
+### S14. cadangan tambah kerusi parlimen sabah, sarawak mungkin dibentang awal 2027. timbalan perdana menteri fadill...
 
-- **Rank score:** 0.648 (silence=0.99 × importance=0.56 × age_factor)
+- **Rank score:** 0.649 (silence=0.99 × importance=0.56 × age_factor)
 
-- **Age in queue:** 4.8 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 4.9 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 8 news, 3 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** political
 
 
-### S16. malaysia perlu pertimbang undang-undang berkait algoritma media sosial. menteri komunikasi berkata australi...
+### S15. malaysia perlu pertimbang undang-undang berkait algoritma media sosial. menteri komunikasi berkata australi...
 
-- **Rank score:** 0.645 (silence=0.98 × importance=0.56 × age_factor)
+- **Rank score:** 0.647 (silence=0.98 × importance=0.56 × age_factor)
 
 - **Age in queue:** 4.9 days (source date: 2026-12-03, first seen: 2026-12-03)
 
@@ -374,31 +363,42 @@ developed, and the develop list drifts into old news.
 - **Dimensions at risk:** ethnic, political
 
 
-### S17. rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes april 9, 2027, to hea...
+### S16. rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes april 9, 2027, to hea...
 
-- **Rank score:** 0.638 (silence=0.98 × importance=0.56 × age_factor)
+- **Rank score:** 0.639 (silence=0.98 × importance=0.56 × age_factor)
 
-- **Age in queue:** 4.7 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 4.8 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 13 news, 8 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal
 
 
-### S18. us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers appealed to the sup...
+### S17. us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers appealed to the sup...
 
-- **Rank score:** 0.633 (silence=0.97 × importance=0.56 × age_factor)
+- **Rank score:** 0.635 (silence=0.97 × importance=0.56 × age_factor)
 
-- **Age in queue:** 4.5 days (source date: 2026-12-03, first seen: 2026-12-03)
+- **Age in queue:** 4.6 days (source date: 2026-12-03, first seen: 2026-12-03)
 
 - **Coverage:** 15 news, 7 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal
 
 
+### S18. hajiji: just four of sabah’s 10 priority development projects get federal nod. kota kinabalu, dec 7 — only ...
+
+- **Rank score:** 0.630 (silence=0.99 × importance=0.61 × age_factor)
+
+- **Age in queue:** 1.1 days (source date: 2026-12-07, first seen: 2026-12-07)
+
+- **Coverage:** 11 news, 2 social — pattern: _below-expected coverage_
+
+- **Dimensions at risk:** political
+
+
 ### S19. ahli parlimen ph cabar bn debat cadangan gst. ahli parlimen kampar chong zhemin berkata debat itu akan memb...
 
-- **Rank score:** 0.629 (silence=0.99 × importance=0.52 × age_factor)
+- **Rank score:** 0.630 (silence=0.99 × importance=0.52 × age_factor)
 
 - **Age in queue:** 6.9 days (source date: 2026-12-01, first seen: 2026-12-01)
 
@@ -407,44 +407,44 @@ developed, and the develop list drifts into old news.
 - **Dimensions at risk:** economic, political
 
 
-### S20. hajiji: just four of sabah’s 10 priority development projects get federal nod. kota kinabalu, dec 7 — only ...
+### S20. s’wak cops summon dap worker over billboard on rm295.7mil private jet lease. state dap chief chong chieng j...
 
-- **Rank score:** 0.629 (silence=0.99 × importance=0.61 × age_factor)
+- **Rank score:** 0.621 (silence=0.87 × importance=0.58 × age_factor)
 
-- **Age in queue:** 1.0 days (source date: 2026-12-07, first seen: 2026-12-07)
-
-- **Coverage:** 11 news, 2 social — pattern: _below-expected coverage_
-
-- **Dimensions at risk:** political
-
-
-### S21. s’wak cops summon dap worker over billboard on rm295.7mil private jet lease. state dap chief chong chieng j...
-
-- **Rank score:** 0.620 (silence=0.87 × importance=0.58 × age_factor)
-
-- **Age in queue:** 6.7 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 6.8 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 106 news, 10 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** political
 
 
-### S22. us army prepares to execute fort hood shooter nidal hasan. the us army is preparing to execute nidal hasan,...
+### S21. us army prepares to execute fort hood shooter nidal hasan. the us army is preparing to execute nidal hasan,...
 
-- **Rank score:** 0.612 (silence=0.99 × importance=0.56 × age_factor)
+- **Rank score:** 0.614 (silence=0.99 × importance=0.56 × age_factor)
 
-- **Age in queue:** 2.9 days (source date: 2026-12-05, first seen: 2026-12-05)
+- **Age in queue:** 3.0 days (source date: 2026-12-05, first seen: 2026-12-05)
 
 - **Coverage:** 7 news, 2 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal
 
 
+### S22. federal court to expedite naimah’s constitutional challenge. bench wants an early hearing of questions on m...
+
+- **Rank score:** 0.614 (silence=0.99 × importance=0.61 × age_factor)
+
+- **Age in queue:** 0.1 days (source date: 2026-12-08, first seen: 2026-12-08)
+
+- **Coverage:** 5 news, 3 social — pattern: _below-expected coverage_
+
+- **Dimensions at risk:** institutional, legal
+
+
 ### S23. mahkamah rayuan kekal keputusan lelaki hindu tak pernah beragama islam. dalam penghakiman sebulat suara pan...
 
-- **Rank score:** 0.610 (silence=0.98 × importance=0.51 × age_factor)
+- **Rank score:** 0.612 (silence=0.98 × importance=0.51 × age_factor)
 
-- **Age in queue:** 6.9 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 7.0 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 7 news, 4 social — pattern: _below-expected coverage_
 
@@ -453,9 +453,9 @@ developed, and the develop list drifts into old news.
 
 ### S24. megaspeed records uncover us$13bil in nvidia deals involving chinese firms. the records cover 110 internal ...
 
-- **Rank score:** 0.606 (silence=0.96 × importance=0.52 × age_factor)
+- **Rank score:** 0.607 (silence=0.96 × importance=0.52 × age_factor)
 
-- **Age in queue:** 6.8 days (source date: 2026-12-01, first seen: 2026-12-01)
+- **Age in queue:** 6.9 days (source date: 2026-12-01, first seen: 2026-12-01)
 
 - **Coverage:** 25 news, 2 social — pattern: _below-expected coverage_
 
@@ -464,9 +464,9 @@ developed, and the develop list drifts into old news.
 
 ### S25. zaid gesa ph, pas kembali bekerjasama. bekas ahli parlimen kota bharu itu berkata orang melayu dan cina sal...
 
-- **Rank score:** 0.602 (silence=0.98 × importance=0.52 × age_factor)
+- **Rank score:** 0.604 (silence=0.98 × importance=0.52 × age_factor)
 
-- **Age in queue:** 5.8 days (source date: 2026-12-02, first seen: 2026-12-02)
+- **Age in queue:** 5.9 days (source date: 2026-12-02, first seen: 2026-12-02)
 
 - **Coverage:** 8 news, 5 social — pattern: _below-expected coverage_
 
