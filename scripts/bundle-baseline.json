@@ -1,5 +1,5 @@
 {
-  "total": 202781,
-  "establishedAt": "2026-11-09T02:00:00.000Z",
-  "establishedBy": "UX audit integration (homepage/navigation, policy pages, reader/sharing/SEO/performance batches plus follow-ups). Measured with astro build + stealth at each step: main at 31e7be6b8 was already 194,280 B (+5,467 B pre-existing drift over the 188,813 B baseline); homepage, navigation, layout, prompts and accessibility batch +4,521 B; policy pages batch +72 B; reader, sharing, SEO and performance batch +3,225 B; follow-ups +683 B. Total +13,968 B (+7.40%), within ADR-0001's +30 KB per-refactor ceiling. The reader batch moved MiniSearch (5,679 B) out of the main chunk into a chunk loaded on first search; this gate sums every chunk, so that cut first-load JS without lowering the total (split overhead about 150 B). No duplicate helpers across the batches were found that would trim it."
+  "total": 215282,
+  "establishedAt": "2026-12-08T00:00:00.000Z",
+  "establishedBy": "FORA Daily (docs/daily.md). Measured with astro build + stealth: main at 6ff7d8b23 was already 211,258 B (+8,477 B, 4.18%, drift over the 202,781 B baseline from batches merged since it was set). FORA Daily adds 4,024 B: the homepage strip and side panel in the shared app chunk (+1,883 B JS, +414 B CSS) and the daily set page stylesheet (1,726 B, loaded only on /daily pages). Daily sets themselves travel as page props, never in the client bundle. Total +12,501 B (+6.16%) over the previous baseline, within ADR-0001's +30 KB per-refactor ceiling."
 }

@@ -1,0 +1,20 @@
+---
+/*
+ * /daily/{date}: one FORA Daily set, the canonical copy (docs/daily.md).
+ */
+import Base from '../../layouts/Base.astro';
+import DailySetView from '../../components/DailySetView.astro';
+import { DAILY_SETS, liveCards, longDailyDate } from '../../data/daily-sets';
+
+export function getStaticPaths() {
+  return DAILY_SETS.map((set) => ({ params: { date: set.date }, props: { set } }));
+}
+
+const { set } = Astro.props;
+const first = liveCards(set)[0];
+const title = `FORA Daily, ${longDailyDate(set.date)} | FORA`;
+const description = `${liveCards(set).length} checks on Malaysia, each traced to a primary source.${first ? ` First: ${first.headline}` : ''}`;
+---
+<Base title={title} description={description} feed={{ title: 'FORA Daily', href: '/daily/rss.xml' }}>
+  <DailySetView set={set} />
+</Base>

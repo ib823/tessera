@@ -100,6 +100,9 @@ Legal, Rights, Economic, Governance, Technology, Social, Political, Health, Envi
 3. Change `"status": "updated"`, increment `edition`, set `modifiedAt` to now, and append a `changes[]` entry saying what changed
 4. Commit and push
 
+## FORA Daily
+Up to five short checks on Malaysia a day (fact, number, claim check), one file per day at `src/data/daily/YYYY-MM-DD.json`, published by a scheduled task without review. Rules, schema and workflow: [`docs/daily.md`](docs/daily.md); the task's prompt: [`engine/templates/daily-prompt.md`](engine/templates/daily-prompt.md). The Accuracy Standard applies in full: every card cites a primary source, and `node scripts/validate-daily.mjs` rejects Wikipedia and similar sources, em dashes and naming us. Daily checks never touch race, religion or royalty, never name a person, carry no Opinion Shift and never send notifications.
+
 ## Length Budget — Bite-Size Standard
 
 Issues must be **scannable in 60–90 seconds on a phone**. That window is when a new visitor decides whether to subscribe. Drift toward longer copy is the single most common quality regression — every published issue must fit the budget below.

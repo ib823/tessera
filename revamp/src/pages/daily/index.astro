@@ -1,0 +1,37 @@
+---
+/*
+ * /daily: the newest FORA Daily set. Its canonical copy is /daily/{date}, so
+ * search engines index each set once; this address always shows the newest.
+ */
+import Base from '../../layouts/Base.astro';
+import UtilityHeader from '../../components/UtilityHeader.astro';
+import DailySetView from '../../components/DailySetView.astro';
+import { DAILY_SETS, dailyHref, liveCards, longDailyDate } from '../../data/daily-sets';
+
+const set = DAILY_SETS[0];
+const title = set ? `FORA Daily, ${longDailyDate(set.date)} | FORA` : 'FORA Daily | FORA';
+const description = set
+  ? `${liveCards(set).length} checks on Malaysia, each traced to a primary source. A new set every morning.`
+  : 'Five checks on Malaysia every morning, each traced to a primary source.';
+---
+<Base title={title} description={description} canonical={set ? dailyHref(set.date) : undefined} noindex={!set} feed={{ title: 'FORA Daily', href: '/daily/rss.xml' }}>
+  {set ? (
+    <DailySetView set={set} />
+  ) : (
+    <>
+      <UtilityHeader />
+      <main class="daily-empty">
+        <p class="daily-empty-kicker">FORA Daily</p>
+        <h1>The first set is on its way.</h1>
+        <p>Five checks on Malaysia every morning, each traced to a primary source. Until then, read <a href="/">today's top stories</a>.</p>
+      </main>
+    </>
+  )}
+</Base>
+
+<style>
+  .daily-empty { max-width:720px; margin:0 auto; padding:48px 16px 80px; font:1rem/1.6 var(--fora-sans); color:var(--fora-ink-2); }
+  .daily-empty-kicker { margin:0; font:700 .75rem/1.6 var(--fora-sans); text-transform:uppercase; letter-spacing:.08em; color:var(--fora-brand); }
+  .daily-empty h1 { margin:8px 0 12px; font:700 2.25rem/1.1 var(--fora-serif); color:var(--fora-ink); }
+  .daily-empty a { color:var(--fora-brand); text-underline-offset:3px; }
+</style>

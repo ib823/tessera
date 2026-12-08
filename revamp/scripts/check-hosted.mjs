@@ -17,23 +17,52 @@ async function get(path) {
   return response;
 }
 
+// The production alias does not switch every route at the same moment:
+// run 44318546210 (18 Nov 2026) saw this build's home page, then the previous
+// /corrections 3 s later, and the new one about a minute on. With
+// FORA_HOSTED_SETTLE_SECONDS set, a route that still serves another build
+// (different bytes, or a 404 for a page the previous build lacked) is fetched
+// again every 10 s until that shared deadline. Every assertion still applies
+// to the final response, so a route that never serves this build fails as
+// before. The immutable hexadecimal deployment URL needs no wait; leave the
+// variable unset for it.
+const settleSeconds = Number(process.env.FORA_HOSTED_SETTLE_SECONDS ?? 0);
+assert.ok(Number.isFinite(settleSeconds) && settleSeconds >= 0 && settleSeconds <= 900, 'FORA_HOSTED_SETTLE_SECONDS is 0 to 900');
+const deadline = Date.now() + settleSeconds * 1000;
+async function getRelease(path, localFile, label) {
+  const expected = hash(await readFile(new URL(localFile, dist)));
+  for (let attempt = 1; ; attempt += 1) {
+    const response = await fetch(`${origin}${path}`, { redirect: 'manual', signal: AbortSignal.timeout(30_000) });
+    const body = response.status === 200 ? await response.arrayBuffer() : null;
+    const matches = body !== null && hash(body) === expected;
+    if (matches || Date.now() >= deadline) {
+      assert.equal(response.status, 200, `${path}: expected 200, received ${response.status}`);
+      assert.equal(hash(body), expected, `${path}: ${label}`);
+      if (attempt > 1) console.log(`${path}: serves this build (check ${attempt}).`);
+      return response;
+    }
+    console.log(`${path}: not yet this build (check ${attempt}, status ${response.status}); retrying in 10 s.`);
+    await new Promise(resolveWait => setTimeout(resolveWait, 10_000));
+  }
+}
+
 const routes = ['/', '/issue/1976', '/topic/legal', '/dossier/D001', '/infographics',
-  '/about', '/disclaimer', '/verify', '/privacy', '/privasi', '/corrections', '/contact', '/accessibility'];
+  '/about', '/disclaimer', '/verify', '/privacy', '/privasi', '/corrections', '/contact', '/accessibility',
+  '/daily', '/daily/archive'];
 const issueInputs = new URL('../../src/data/issues/', import.meta.url);
 const issues = await Promise.all((await readdir(issueInputs)).filter(name => name.endsWith('.json'))
   .map(async name => JSON.parse(await readFile(new URL(name, issueInputs), 'utf8'))));
 for (const issue of issues.filter(issue => !issue.published && issue.publishedAt)) routes.push(`/issue/${issue.id}`);
 
 for (const path of routes) {
-  const response = await get(path);
+  const localPath = path === '/' ? 'index.html' : `${path.slice(1)}.html`;
+  const response = await getRelease(path, localPath, 'exact release HTML');
   assert.match(response.headers.get('content-type') ?? '', /text\/html/, `${path}: HTML content type`);
   const csp = response.headers.get('content-security-policy') ?? '';
   assert.match(csp, /default-src 'self'/, `${path}: CSP applied`);
   assert.match(csp, /'sha256-/, `${path}: inline hashes applied`);
   assert.ok(!csp.includes('CSP_SCRIPT_HASHES'), `${path}: no unresolved CSP placeholder`);
   assert.match(response.headers.get('strict-transport-security') ?? '', /max-age=/, `${path}: HSTS applied`);
-  const localPath = path === '/' ? 'index.html' : `${path.slice(1)}.html`;
-  assert.equal(hash(await response.arrayBuffer()), hash(await readFile(new URL(localPath, dist))), `${path}: exact release HTML`);
 }
 
 const files = ['issues-feed.json', 'search-index.json', 'social-card-index.json', 'signatures.json', 'pubkey.pem',
@@ -45,8 +74,7 @@ assert.ok(socialPath, 'Social card index contains a PNG URL');
 files.push(socialPath.slice(1));
 for (const issue of issues.filter(issue => issue.published)) files.push(`issues/${issue.id}.json`);
 for (const file of files) {
-  const response = await get(`/${file}`);
-  assert.equal(hash(await response.arrayBuffer()), hash(await readFile(new URL(file, dist))), `${file}: exact release artifact`);
+  const response = await getRelease(`/${file}`, file, 'exact release artifact');
   if (['sw.js', 'issues-feed.json', 'search-index.json', 'signatures.json'].includes(file)) {
     assert.match(response.headers.get('cache-control') ?? '', /no-store/, `${file}: mutable artifact is not cached`);
   }
