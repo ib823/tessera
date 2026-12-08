@@ -13,10 +13,10 @@ Daily checks are lighter than issues. They get no Opinion Shift and no quality s
 | `scripts/validate-daily.mjs` | The validator. It runs in the build, before any page is generated. |
 | `scripts/__tests__/validate-daily.test.mjs` | Tests for the rules, run in CI. |
 | `engine/templates/daily-prompt.md` | The scheduled task's prompt. |
-| `revamp/src/data/daily-sets.ts` | Build-time loader. Pages pass a small summary to the client, never the sets. |
+| `revamp/src/data/daily-sets.ts` | Build-time loader. Pages pass the client the newest set's live cards (`dailySummary`), never the archive. |
 | `revamp/src/components/DailySetView.astro` | The page for one set. |
 | `revamp/src/pages/daily/` | Four routes: `/daily` (the newest set; canonical `/daily/{date}`), `/daily/{date}`, `/daily/archive` (all sets and the method) and `/daily/rss.xml`. |
-| `revamp/src/components/TodayView.svelte` | Homepage. Phones and narrower desktops get a strip under the tabs; wide desktops get a column above "Latest". |
+| `revamp/src/components/DailyDeck.svelte` | The newest set on the homepage, read in place as a deck of cards: swipe, drag, arrow keys or the arrow buttons. Full width above the stories up to 1100px, the right-hand column above "Latest" on wider screens. `TodayView.svelte` places it and hides a set more than two days old. |
 
 ## A set
 
@@ -113,4 +113,4 @@ A set is live about 15 minutes after the push. Any other changed file runs the f
 
 ## Reading progress
 
-The daily page marks a card as read once most of it has been on screen, and stores that per set in `tfa:v1:daily-read` on the reader's device. It keeps the newest 14 sets. The homepage strip reads the same key. This is reading progress under the privacy notice, and "Clear on this device" removes it with every other `tfa:v1:` key.
+The daily page marks a card as read once most of it has been on screen, and stores that per set in `tfa:v1:daily-read` on the reader's device. It keeps the newest 14 sets. The homepage deck reads and writes the same key, through `getDailyRead` and `markDailyRead` in `src/lib/reading-state.ts`, and resumes at the first unread check. This is reading progress under the privacy notice, and "Clear on this device" removes it with every other `tfa:v1:` key.
