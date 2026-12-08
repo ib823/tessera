@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-08T12:15:34.492Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-08T14:12:31.422Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -42,40 +42,6 @@ Think of a landlord who takes back a sealed storeroom only after the tenant has 
 Malaysia has written who watches a closed reservoir, and when. Before the first import permit, publish the levy rate and the Japan terms so Malaysians see who pays.
 
 https://thefourthangle.pages.dev/issue/2023
-```
-
-### Issue 2018 — Scam compensation: the law says courts 'shall' order it, if prosecutors ask
-
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2018-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2018`
-
-**1/6** _(hook — attach image, NO link)_ · 157 chars
-```
-Since 2012, Malaysian courts must order convicts to compensate victims when prosecutors ask. We found no published count of how often they ask in scam cases.
-```
-**2/6** _(fact)_ · 156 chars
-```
-Attorney General Dusuki Mokhtar ordered prosecutors to seek compensation orders for crime victims 'in the appropriate cases', FMT reported on 15 April 2026.
-```
-**3/6** _(fact)_ · 149 chars
-```
-The scam response centre returned RM6.65m to victims in 2025, the home minister said in March. Bank Negara put 2025's reported scam losses at RM2.8b.
-```
-**4/6** _(fact)_ · 131 chars
-```
-Bank Negara reported 969 convictions of mule account holders in 2025. We found no count of compensation orders against any of them.
-```
-**5/6** _(reframe)_ · 76 chars
-```
-The 2012 law binds the judge once a prosecutor asks. It binds no one to ask.
-```
-**6/6** _(view — ONLY post with the link)_ · 222 chars
-```
-If compensation hinges on prosecutorial discretion, the Attorney General's Chambers should publish the ledger: requests made, orders granted, and what victims are actually paid.
-
-https://thefourthangle.pages.dev/issue/2018
 ```
 
 ### Issue 2016 — Peninsular data centres got their own water tariff in 2025. Still no EIA category
@@ -152,7 +118,7 @@ https://thefourthangle.pages.dev/issue/2010
 
 ### Issue 2009 — Malaysia names Mossad suspects, but no court has convicted one of spying
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (miti: rm368.39b in data centre investments approved for 60 projects in peninsular malaysia). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2009-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2009`
@@ -190,7 +156,7 @@ https://thefourthangle.pages.dev/issue/2009
 
 ### Issue 2008 — Malaysia's new rules make firms vet their algorithms. The state's own are exempt.
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (miti: rm368.39b in data centre investments approved for 60 projects in peninsular malaysia). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2008-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2008`
@@ -228,7 +194,7 @@ https://thefourthangle.pages.dev/issue/2008
 
 ### Issue 2007 — High Court refused MACC's bid to freeze RM548m linked to Na'imah in Singapore
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2007-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2007`
@@ -262,44 +228,6 @@ Think of it as tracing money you suspect is tainted, then being told you have no
 Asset recovery turns on proving provenance to the law's threshold, not the size of the number announced. The appeal decides whether the money can be frozen, not who keeps it.
 
 https://thefourthangle.pages.dev/issue/2007
-```
-
-### Issue 2006 — Graft charges over Sabah mining licences; the 1999 law to overhaul that system is still not in force
-
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2006-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2006`
-
-**1/7** _(hook — attach image, NO link)_ · 269 chars
-```
-A former senior political secretary to the Prime Minister faces five graft charges over alleged payments tied to Sabah mineral-licence approvals. He pleaded not guilty in December 2025. The law meant to overhaul that licensing passed in 1999, and was never switched on.
-```
-**2/7** _(fact)_ · 129 chars
-```
-Shamsul Iskandar pleaded not guilty in December 2025 to five counts under MACC Act section 17(a). The case has not gone to trial.
-```
-**3/7** _(fact)_ · 160 chars
-```
-Sabah still licenses mining under a 1960 ordinance. The Director grants prospecting licences with the Minister's approval; mining leases need the State Cabinet.
-```
-**4/7** _(fact)_ · 145 chars
-```
-The alleged giver, businessman Albert Tei, was charged in June 2025 in a separate RM350,000 mineral-licence case alongside two Sabah assemblymen.
-```
-**5/7** _(reframe)_ · 132 chars
-```
-A courtroom can weigh what a person did. It cannot enact the law Sabah wrote in 1999 to replace the framework these licences run on.
-```
-**6/7** _(analogy)_ · 235 chars
-```
-Sabah passed a new rulebook in 1999, then kept running the 1960 one because the new one's start date was never appointed. The replacement law exists on paper. Until a minister gazettes its commencement, the old ordinance still governs.
-```
-**7/7** _(view — ONLY post with the link)_ · 222 chars
-```
-The charges will be settled in court. The 1999 law that would overhaul Sabah's mineral licensing will not be, and until a minister gazettes it, the 1960 ordinance still governs.
-
-https://thefourthangle.pages.dev/issue/2006
 ```
 
 ### Issue 2005 — MACC says a CEO took bribes to release payment, not to win the contract
@@ -338,7 +266,7 @@ https://thefourthangle.pages.dev/issue/2005
 
 ### Issue 2000 — Article 49A's expulsion carve-out, blocked from court by the Societies Act
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2000-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2000`
@@ -452,7 +380,7 @@ https://thefourthangle.pages.dev/issue/1996
 
 ### Issue 1995 — Singapore's chip case: four people and four firms charged. No Malaysian operator publicly charged.
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (miti: rm368.39b in data centre investments approved for 60 projects in peninsular malaysia). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1995-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1995`
@@ -528,7 +456,7 @@ https://thefourthangle.pages.dev/issue/1994
 
 ### Issue 1992 — Apex court releases courtroom audio after a dispute over what its bench said.
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1992-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1992`
@@ -638,7 +566,7 @@ https://thefourthangle.pages.dev/issue/1989
 
 ### Issue 1988 — Court of Appeal: no court can review an emergency call, issuance or refusal
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1988-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1988`
@@ -712,38 +640,38 @@ The bottleneck is not age. It is the machinery that picks candidates, rewards lo
 https://thefourthangle.pages.dev/issue/1987
 ```
 
-### Issue 1985 — Malaysia chose exemption. Singapore subsidises. Thailand built an email lane.
+### Issue 1984 — E-invoice mandate softened four times in nine months after Sabah loss
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (hajiji: just four of sabah’s 10 priority development projects get federal nod. kota kinaba). Post now, don't wait for a slot.
 - **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1985-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1985`
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1984-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1984`
 
-**1/6** _(hook — attach image, NO link)_ · 158 chars
+**1/6** _(hook — attach image, NO link)_ · 265 chars
 ```
-Malaysia keeps small firms out of mandatory e-invoicing by exemption: under RM1m from January 2026, under RM3m since September. Three peers took other routes.
+On 6 December 2025, a week after Pakatan Harapan's Sabah election loss, PM Anwar raised the e-invoice exemption to RM1m turnover. SAMENTA welcomed the move as relief for about 200,000 SMEs. The announcement came at a Sabah-Madani engagement days after the election.
 ```
-**2/6** _(fact)_ · 173 chars
+**2/6** _(fact)_ · 267 chars
 ```
-India moved the other way: in August 2023 it cut its e-invoice threshold from INR 10 crore to INR 5 crore of turnover. Malaysia has raised its bar twice since December 2025.
+A 2023 government estimate put Malaysia's shadow economy near 21% of GDP, around RM330 billion. Other estimates run from 4% to 24.5%. Khazanah Research Institute: informal sector 4.0-7.8% of GDP (2019). World Economics now shows 24.5%. Definitions and methods differ.
 ```
-**3/6** _(fact)_ · 248 chars
+**3/6** _(fact)_ · 134 chars
 ```
-Singapore is phasing in GST InvoiceNow from November 2025 to April 2031, with a S$1,000 transition grant for SMEs and free solution packages until March 2031. Larger firms get S$5,000. Malaysia's MSME Digital Grant offers a 50% match up to RM5,000.
+By 22 December 2025 LHDN had logged 820.5 million e-invoices from 111,600 taxpayers: Phase 1-2 compliance over 90%, Phase 3 above 80%.
 ```
-**4/6** _(fact)_ · 154 chars
+**4/6** _(fact)_ · 155 chars
 ```
-Thailand lets firms with income up to THB 30m issue e-tax invoices as time-stamped PDFs by email. Any firm can use the XML route with a digital signature.
+The RM1m-5m transition was extended on 5 January 2026 (to end-2026) and 20 April (to end-2027). From 1 September 2026 the exemption threshold rose to RM3m.
 ```
-**5/6** _(reframe)_ · 101 chars
+**5/6** _(reframe)_ · 174 chars
 ```
-The choice was never just 'mandate or exempt.' Three peers built middle paths Malaysia did not adopt.
+Phase 1-2 compliance is over 90%. Four softenings in nine months, first one week after a state election. The system scales when enforced; the rule moves on a political clock.
 ```
-**6/6** _(view — ONLY post with the link)_ · 203 chars
+**6/6** _(view — ONLY post with the link)_ · 216 chars
 ```
-Exemption is the cheapest political answer. Capacity-building is the expensive structural one. The peer models cost more, and produce more lasting compliance.
+E-invoicing works where enforced: 820m invoices, over 90% Phase 1-2 compliance. Cost-relief has a stated rationale; four softenings in nine months set a different pattern.
 
-https://thefourthangle.pages.dev/issue/1985
+https://thefourthangle.pages.dev/issue/1984
 ```
 
 ### Issue 1983 — Norway scrapped Malaysia's missile deal. The RM6 billion LCS scandal it buries is bigger.
@@ -828,7 +756,7 @@ https://thefourthangle.pages.dev/issue/1981
 
 ### Issue 1978 — Court Filings Rose 63% in Four Years. The Chief Justice Has Named the Crisis.
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1978-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1978`
@@ -1018,7 +946,7 @@ https://thefourthangle.pages.dev/issue/1973
 
 ### Issue 1971 — Shah Alam's forest corridor fell to a backdated gazette; courts never asked if it was lawful
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1971-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1971`
@@ -1506,7 +1434,7 @@ https://thefourthangle.pages.dev/issue/1445
 
 ### Issue 1325 — Maternal Citizenship Amendment Passed 2024; March 2025 Court Settlement Covered Pre-Amendment Cases
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1325-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1325`
@@ -1540,7 +1468,7 @@ https://thefourthangle.pages.dev/issue/1325
 
 ### Issue 1294 — Six States and Federal Territories Named in Legal Challenge Over Post-Indira Conversion Laws
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1294-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1294`
@@ -1574,7 +1502,7 @@ https://thefourthangle.pages.dev/issue/1294
 
 ### Issue 1292 — POCA Allows 2-Year Renewable Detention; Federal Court Voided Its Review Ban in 2022
 
-> ⚡ **Reactive: topic is live in the radar** (federal court dismisses hong leong yamaha’s tax exemption appeal. it says the stringent th). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1292-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1292`
@@ -1758,6 +1686,44 @@ A reform proposal: stand up an independent audit publishing per-cohort delivery 
 https://thefourthangle.pages.dev/issue/1102
 ```
 
+### Issue 1043 — When states override environmental law, the environment has no government
+
+> ⚡ **Reactive: topic is live in the radar** (hajiji: just four of sabah’s 10 priority development projects get federal nod. kota kinaba). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1043-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1043`
+
+**1/7** _(hook — attach image, NO link)_ · 151 chars
+```
+Penang's city council approved a Tanjung Bungah tower the DOE had objected to. In October 2017, a landslide on the site killed 11 construction workers.
+```
+**2/7** _(fact)_ · 113 chars
+```
+The word 'environment' is absent from the Federal Constitution. DOE can object but states can proceed regardless.
+```
+**3/7** _(fact)_ · 269 chars
+```
+Satellite forest-loss estimates far exceed official figures, and Johor's largest excision was carried out secretly 15,011 ha excised in 2014; state forestry couldn't justify it to auditors. Kedah logs Ulu Muda despite the federal ban; it supplies 80% of Penang's water.
+```
+**4/7** _(fact)_ · 145 chars
+```
+Land-related revenue makes up 50% to 90% of state revenue, ISIS Malaysia found, and federal conservation transfers hardly match what forests earn
+```
+**5/7** _(reframe)_ · 149 chars
+```
+This isn't development versus environment. It's a system where states profit from conversion and the people who die are never the people who approve.
+```
+**6/7** _(analogy)_ · 223 chars
+```
+Like a building code that only applies in the lobby. Each floor sets its own rules, and nobody checks the wiring. Federal environmental standards without state enforcement create a protection gap where disasters concentrate
+```
+**7/7** _(view — ONLY post with the link)_ · 183 chars
+```
+Either amend the Constitution to give DOE enforcement power, or make conservation more profitable than conversion through fiscal transfers
+
+https://thefourthangle.pages.dev/issue/1043
+```
+
 ### Issue 0154 — LCS Programme: RM8.3B Spent by Jan 2026, First Ship in Sea Trials, Schedule 7 Years Late
 
 > ⚡ **Reactive: topic is live in the radar** (rosmah mohon batal rayuan pendakwaan di mahkamah persekutuan. mahkamah persekutuan menetap). Post now, don't wait for a slot.
@@ -1860,6 +1826,39 @@ Abroad, Malaysia backs the genocide case for the Rohingya. At home, a Rohingya i
 Whatever the World Court rules on 19 Nov, Malaysia's Immigration Act has no word for refugee. Malaysia chose a time-limited pass over a category in law.
 
 https://thefourthangle.pages.dev/issue/2019
+```
+
+### Issue 2018 — Scam compensation: the law says courts 'shall' order it, if prosecutors ask
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2018-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2018`
+
+**1/6** _(hook — attach image, NO link)_ · 157 chars
+```
+Since 2012, Malaysian courts must order convicts to compensate victims when prosecutors ask. We found no published count of how often they ask in scam cases.
+```
+**2/6** _(fact)_ · 156 chars
+```
+Attorney General Dusuki Mokhtar ordered prosecutors to seek compensation orders for crime victims 'in the appropriate cases', FMT reported on 15 April 2026.
+```
+**3/6** _(fact)_ · 149 chars
+```
+The scam response centre returned RM6.65m to victims in 2025, the home minister said in March. Bank Negara put 2025's reported scam losses at RM2.8b.
+```
+**4/6** _(fact)_ · 131 chars
+```
+Bank Negara reported 969 convictions of mule account holders in 2025. We found no count of compensation orders against any of them.
+```
+**5/6** _(reframe)_ · 76 chars
+```
+The 2012 law binds the judge once a prosecutor asks. It binds no one to ask.
+```
+**6/6** _(view — ONLY post with the link)_ · 222 chars
+```
+If compensation hinges on prosecutorial discretion, the Attorney General's Chambers should publish the ledger: requests made, orders granted, and what victims are actually paid.
+
+https://thefourthangle.pages.dev/issue/2018
 ```
 
 ### Issue 2017 — 'Malaysian' crude: China logged 206 times what Malaysia recorded sending in 2025
@@ -2037,6 +2036,43 @@ It is like a town that keeps drafting a fire code, files it away when the neighb
 A haze law would not put out the fires; Putrajaya said so in 2023. Its point was to tell Malaysian planters abroad the smoke follows them home. Two governments declined to say it.
 
 https://thefourthangle.pages.dev/issue/2011
+```
+
+### Issue 2006 — Graft charges over Sabah mining licences; the 1999 law to overhaul that system is still not in force
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2006-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2006`
+
+**1/7** _(hook — attach image, NO link)_ · 269 chars
+```
+A former senior political secretary to the Prime Minister faces five graft charges over alleged payments tied to Sabah mineral-licence approvals. He pleaded not guilty in December 2025. The law meant to overhaul that licensing passed in 1999, and was never switched on.
+```
+**2/7** _(fact)_ · 129 chars
+```
+Shamsul Iskandar pleaded not guilty in December 2025 to five counts under MACC Act section 17(a). The case has not gone to trial.
+```
+**3/7** _(fact)_ · 160 chars
+```
+Sabah still licenses mining under a 1960 ordinance. The Director grants prospecting licences with the Minister's approval; mining leases need the State Cabinet.
+```
+**4/7** _(fact)_ · 145 chars
+```
+The alleged giver, businessman Albert Tei, was charged in June 2025 in a separate RM350,000 mineral-licence case alongside two Sabah assemblymen.
+```
+**5/7** _(reframe)_ · 132 chars
+```
+A courtroom can weigh what a person did. It cannot enact the law Sabah wrote in 1999 to replace the framework these licences run on.
+```
+**6/7** _(analogy)_ · 235 chars
+```
+Sabah passed a new rulebook in 1999, then kept running the 1960 one because the new one's start date was never appointed. The replacement law exists on paper. Until a minister gazettes its commencement, the old ordinance still governs.
+```
+**7/7** _(view — ONLY post with the link)_ · 222 chars
+```
+The charges will be settled in court. The 1999 law that would overhaul Sabah's mineral licensing will not be, and until a minister gazettes it, the 1960 ordinance still governs.
+
+https://thefourthangle.pages.dev/issue/2006
 ```
 
 ### Issue 2003 — Malaysia Targets 80% Rice Self-Sufficiency by 2030; the Rate Fell to 53% in 2024
@@ -2253,37 +2289,37 @@ Singapore's Act issued no restraining order in its first 27 years. Zimbabwe deli
 https://thefourthangle.pages.dev/issue/1991
 ```
 
-### Issue 1984 — E-invoice mandate softened four times in nine months after Sabah loss
+### Issue 1985 — Malaysia chose exemption. Singapore subsidises. Thailand built an email lane.
 
 - **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1984-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1984`
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1985-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1985`
 
-**1/6** _(hook — attach image, NO link)_ · 265 chars
+**1/6** _(hook — attach image, NO link)_ · 158 chars
 ```
-On 6 December 2025, a week after Pakatan Harapan's Sabah election loss, PM Anwar raised the e-invoice exemption to RM1m turnover. SAMENTA welcomed the move as relief for about 200,000 SMEs. The announcement came at a Sabah-Madani engagement days after the election.
+Malaysia keeps small firms out of mandatory e-invoicing by exemption: under RM1m from January 2026, under RM3m since September. Three peers took other routes.
 ```
-**2/6** _(fact)_ · 267 chars
+**2/6** _(fact)_ · 173 chars
 ```
-A 2023 government estimate put Malaysia's shadow economy near 21% of GDP, around RM330 billion. Other estimates run from 4% to 24.5%. Khazanah Research Institute: informal sector 4.0-7.8% of GDP (2019). World Economics now shows 24.5%. Definitions and methods differ.
+India moved the other way: in August 2023 it cut its e-invoice threshold from INR 10 crore to INR 5 crore of turnover. Malaysia has raised its bar twice since December 2025.
 ```
-**3/6** _(fact)_ · 134 chars
+**3/6** _(fact)_ · 248 chars
 ```
-By 22 December 2025 LHDN had logged 820.5 million e-invoices from 111,600 taxpayers: Phase 1-2 compliance over 90%, Phase 3 above 80%.
+Singapore is phasing in GST InvoiceNow from November 2025 to April 2031, with a S$1,000 transition grant for SMEs and free solution packages until March 2031. Larger firms get S$5,000. Malaysia's MSME Digital Grant offers a 50% match up to RM5,000.
 ```
-**4/6** _(fact)_ · 155 chars
+**4/6** _(fact)_ · 154 chars
 ```
-The RM1m-5m transition was extended on 5 January 2026 (to end-2026) and 20 April (to end-2027). From 1 September 2026 the exemption threshold rose to RM3m.
+Thailand lets firms with income up to THB 30m issue e-tax invoices as time-stamped PDFs by email. Any firm can use the XML route with a digital signature.
 ```
-**5/6** _(reframe)_ · 174 chars
+**5/6** _(reframe)_ · 101 chars
 ```
-Phase 1-2 compliance is over 90%. Four softenings in nine months, first one week after a state election. The system scales when enforced; the rule moves on a political clock.
+The choice was never just 'mandate or exempt.' Three peers built middle paths Malaysia did not adopt.
 ```
-**6/6** _(view — ONLY post with the link)_ · 216 chars
+**6/6** _(view — ONLY post with the link)_ · 203 chars
 ```
-E-invoicing works where enforced: 820m invoices, over 90% Phase 1-2 compliance. Cost-relief has a stated rationale; four softenings in nine months set a different pattern.
+Exemption is the cheapest political answer. Capacity-building is the expensive structural one. The peer models cost more, and produce more lasting compliance.
 
-https://thefourthangle.pages.dev/issue/1984
+https://thefourthangle.pages.dev/issue/1985
 ```
 
 ### Issue 1982 — Three Investigations on Chinese Platforms, and What They Don't Prove
@@ -3186,43 +3222,6 @@ Like adding seatbelts but skipping the crumple zone. The cheapest accident prote
 Phase 1 made platforms collect SOCSO deductions. Budget 2027 answered retirement only with voluntary EPF matching for drivers; mandatory coverage remains the open question.
 
 https://thefourthangle.pages.dev/issue/1128
-```
-
-### Issue 1043 — When states override environmental law, the environment has no government
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1043-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1043`
-
-**1/7** _(hook — attach image, NO link)_ · 151 chars
-```
-Penang's city council approved a Tanjung Bungah tower the DOE had objected to. In October 2017, a landslide on the site killed 11 construction workers.
-```
-**2/7** _(fact)_ · 113 chars
-```
-The word 'environment' is absent from the Federal Constitution. DOE can object but states can proceed regardless.
-```
-**3/7** _(fact)_ · 269 chars
-```
-Satellite forest-loss estimates far exceed official figures, and Johor's largest excision was carried out secretly 15,011 ha excised in 2014; state forestry couldn't justify it to auditors. Kedah logs Ulu Muda despite the federal ban; it supplies 80% of Penang's water.
-```
-**4/7** _(fact)_ · 145 chars
-```
-Land-related revenue makes up 50% to 90% of state revenue, ISIS Malaysia found, and federal conservation transfers hardly match what forests earn
-```
-**5/7** _(reframe)_ · 149 chars
-```
-This isn't development versus environment. It's a system where states profit from conversion and the people who die are never the people who approve.
-```
-**6/7** _(analogy)_ · 223 chars
-```
-Like a building code that only applies in the lobby. Each floor sets its own rules, and nobody checks the wiring. Federal environmental standards without state enforcement create a protection gap where disasters concentrate
-```
-**7/7** _(view — ONLY post with the link)_ · 183 chars
-```
-Either amend the Constitution to give DOE enforcement power, or make conservation more profitable than conversion through fiscal transfers
-
-https://thefourthangle.pages.dev/issue/1043
 ```
 
 ### Issue 0146 — Gig Workers Act 2025: Mandatory SOCSO Registration; EPF Retirement Still Outside
