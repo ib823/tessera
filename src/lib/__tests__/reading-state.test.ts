@@ -21,6 +21,9 @@ import {
   clearAll,
   isStorageAvailable,
   subscribe,
+  DAILY_READ_KEY,
+  getDailyRead,
+  markDailyRead,
   __setBackendForTesting,
   __resetForTesting,
   type StorageBackend,
@@ -386,5 +389,47 @@ describe('clearAll', () => {
     expect(b.getItem('tfa:v1:read:0001')).toBeNull();
     expect(b.getItem('tfa-read:0002')).toBeNull();
     expect(b.getItem('unrelated')).toBe('ok');
+  });
+});
+
+describe('FORA Daily progress', () => {
+  it('records checks per set, sorted and without repeats', () => {
+    const b = new MapBackend();
+    __setBackendForTesting(b);
+    expect(getDailyRead('2026-12-09', 5)).toEqual([]);
+    markDailyRead('2026-12-09', 2);
+    markDailyRead('2026-12-09', 0);
+    expect(markDailyRead('2026-12-09', 2)).toEqual([0, 2]);
+    expect(getDailyRead('2026-12-09', 5)).toEqual([0, 2]);
+    expect(JSON.parse(b.getItem(DAILY_READ_KEY)!)).toEqual({ '2026-12-09': [0, 2] });
+  });
+
+  it('ignores indices outside the set and corrupt values', () => {
+    const b = new MapBackend();
+    __setBackendForTesting(b);
+    b.setItem(DAILY_READ_KEY, JSON.stringify({ '2026-12-09': [4, 9, -1, 1.5, 'x', 1] }));
+    expect(getDailyRead('2026-12-09', 5)).toEqual([1, 4]);
+    b.setItem(DAILY_READ_KEY, 'not json');
+    expect(getDailyRead('2026-12-09', 5)).toEqual([]);
+    b.setItem(DAILY_READ_KEY, '[1,2]');
+    expect(getDailyRead('2026-12-09', 5)).toEqual([]);
+  });
+
+  it('keeps the newest 14 sets', () => {
+    const b = new MapBackend();
+    __setBackendForTesting(b);
+    for (let d = 1; d <= 16; d += 1) markDailyRead(`2026-12-${String(d).padStart(2, '0')}`, 0);
+    const kept = Object.keys(JSON.parse(b.getItem(DAILY_READ_KEY)!)).sort();
+    expect(kept).toHaveLength(14);
+    expect(kept[0]).toBe('2026-12-03');
+    expect(kept[13]).toBe('2026-12-16');
+  });
+
+  it('is removed by clearAll', () => {
+    const b = new MapBackend();
+    __setBackendForTesting(b);
+    markDailyRead('2026-12-09', 0);
+    clearAll();
+    expect(b.getItem(DAILY_READ_KEY)).toBeNull();
   });
 });

@@ -35,6 +35,12 @@ const weekday = longDailyDate(set.date).split(' ')[0];
 const recent = DAILY_SETS.slice(0, 7);
 const evidenceBars = { strong: 3, moderate: 2, limited: 1 } as const;
 const verdictTone = (verdict: string) => (verdict === 'holds' ? 'holds' : verdict === 'does not hold' ? 'fails' : 'mixed');
+// The same type pills as the homepage deck (DailyDeck.svelte) and the issue reader.
+const TYPE_ICONS: Record<string, string> = {
+  fact: '<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"></circle><path d="m20 20-3.5-3.5"></path></svg>',
+  number: '<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V11"></path><path d="M10 20V5"></path><path d="M16 20v-7"></path><path d="M21 20H3"></path></svg>',
+  claim: '<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>',
+};
 const sourceLine = (source: { publisher: string; title: string; date?: string }) =>
   `${source.publisher}, ${source.title}${source.date ? ` (${source.date.slice(0, 4)})` : ''}`;
 ---
@@ -67,10 +73,10 @@ const sourceLine = (source: { publisher: string; title: string; date?: string })
           </article>
         ) : (
           <article class={`daily-card daily-card--${card.type}`} data-daily-card={live.indexOf(card)} aria-labelledby={`${cardAnchor(i)}-title`}>
-            <p class="daily-card-kicker">
-              <span class="daily-card-type">{DAILY_TYPE_LABEL[card.type]}</span>
+            <p class="daily-card-kicker daily-card-kicker--pill">
+              <span class:list={['daily-pill', `daily-pill--${card.type}`]}><Fragment set:html={TYPE_ICONS[card.type]} />{DAILY_TYPE_LABEL[card.type]}</span>
               <span class="daily-card-where">
-                <span aria-hidden="true">· </span>{topics.has(card.lens) ? <a href={topicHref(card.lens)}>{card.lens}</a> : card.lens} · {card.place}
+                {topics.has(card.lens) ? <a href={topicHref(card.lens)}>{card.lens}</a> : card.lens} · {card.place}
               </span>
             </p>
             {card.type === 'number' && <p class="daily-figure">{card.figure}</p>}
@@ -78,9 +84,9 @@ const sourceLine = (source: { publisher: string; title: string; date?: string })
             {card.type === 'number' && <p class="daily-trend">{card.trend}</p>}
             {card.type === 'claim' && card.verdict && card.evidence && (
               <p class="daily-verdict-row">
-                <span class={`daily-verdict daily-verdict--${verdictTone(card.verdict)}`}>Verdict: {VERDICT_LABEL[card.verdict]}</span>
+                <span class={`daily-verdict daily-verdict--${verdictTone(card.verdict)}`}><span class="sr-only">Verdict: </span>{VERDICT_LABEL[card.verdict]}</span>
                 <span class="daily-evidence">
-                  Evidence: {card.evidence[0].toUpperCase() + card.evidence.slice(1)}
+                  {card.evidence[0].toUpperCase() + card.evidence.slice(1)} evidence
                   <span class="daily-evidence-bars" aria-hidden="true">{[1, 2, 3].map((n) => <span class:list={['daily-evidence-bar', { on: n <= evidenceBars[card.evidence!] }]}></span>)}</span>
                 </span>
               </p>
@@ -165,40 +171,22 @@ const sourceLine = (source: { publisher: string; title: string; date?: string })
 
 <script>
   // Reading progress: a card counts as read once most of it has been on
-  // screen. Stored per set on this device only, newest 14 sets kept.
+  // screen. Stored per set on this device only, shared with the homepage deck.
+  import { getDailyRead, markDailyRead } from '../lib/reading-state';
   const page = document.querySelector<HTMLElement>('[data-daily-page]');
-  const KEY = 'tfa:v1:daily-read';
-  function load(): Record<string, number[]> {
-    try {
-      const value = JSON.parse(localStorage.getItem(KEY) ?? '{}');
-      return value && typeof value === 'object' && !Array.isArray(value) ? value : {};
-    } catch {
-      return {};
-    }
-  }
   if (page) {
     const date = page.dataset.dailyPage!;
     const total = Number(page.dataset.dailyCount);
     const progress = page.querySelector<HTMLElement>('[data-daily-progress]');
     const count = page.querySelector<HTMLElement>('[data-daily-read]');
     const bars = [...page.querySelectorAll<HTMLElement>('.daily-progress-bar')];
-    const read = new Set((load()[date] ?? []).filter((n) => Number.isInteger(n) && n >= 0 && n < total));
+    const read = new Set(getDailyRead(date, total));
     const render = () => {
       if (count) count.textContent = String(read.size);
       bars.forEach((bar, n) => bar.classList.toggle('on', n < read.size));
       document.querySelectorAll<HTMLElement>('[data-daily-toc]').forEach((link) => {
         link.classList.toggle('read', read.has(Number(link.dataset.dailyToc)));
       });
-    };
-    const save = () => {
-      try {
-        const all = load();
-        all[date] = [...read].sort((a, b) => a - b);
-        const keep = Object.keys(all).sort().reverse().slice(0, 14);
-        localStorage.setItem(KEY, JSON.stringify(Object.fromEntries(keep.map((key) => [key, all[key]]))));
-      } catch {
-        // Storage unavailable (private mode): progress shows for this visit only.
-      }
     };
     if (progress) progress.hidden = false;
     render();
@@ -210,7 +198,7 @@ const sourceLine = (source: { publisher: string; title: string; date?: string })
           observer.unobserve(entry.target);
           if (!read.has(n)) {
             read.add(n);
-            save();
+            markDailyRead(date, n);
             render();
           }
         }
@@ -257,8 +245,12 @@ const sourceLine = (source: { publisher: string; title: string; date?: string })
   .daily-cards { list-style:none; margin:24px 0 0; padding:0; display:grid; gap:16px; }
   .daily-card-slot { scroll-margin-top:24px; }
   .daily-card { padding:20px; border:1px solid var(--fora-rule); border-radius:var(--fora-radius-card); background:var(--fora-surface); }
-  .daily-card-kicker { display:flex; flex-wrap:wrap; gap:4px 8px; }
-  .daily-card-where { color:var(--fora-muted); font-weight:600; }
+  .daily-card-kicker--pill { display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; text-transform:none; letter-spacing:0; }
+  .daily-pill { display:inline-flex; align-items:center; gap:6px; padding:4px 10px; border-radius:999px; font:600 .8125rem/1.4 var(--fora-sans); white-space:nowrap; }
+  .daily-pill--fact { background:var(--card-fact-bg, var(--fora-brand-tint)); color:var(--card-fact-color, var(--fora-brand)); }
+  .daily-pill--number { background:var(--fora-brand-tint); color:var(--fora-brand-strong); }
+  .daily-pill--claim { background:var(--card-reframe-bg, var(--fora-sponsored)); color:var(--card-reframe-color, var(--fora-ink)); }
+  .daily-card-where { font:600 .75rem/1.5 var(--fora-sans); color:var(--fora-muted); }
   .daily-figure { margin:12px 0 0; font:700 clamp(2.25rem, 8vw, 3rem)/1 var(--fora-serif); color:var(--fora-brand); letter-spacing:-.02em; overflow-wrap:anywhere; }
   .daily-card-title { margin:10px 0 0; font:700 clamp(1.25rem, 3.6vw, 1.625rem)/1.2 var(--fora-serif); color:var(--fora-ink); letter-spacing:-.01em; }
   .daily-trend { margin:6px 0 0; font:.8125rem/1.5 var(--fora-sans); color:var(--fora-muted); }
@@ -326,6 +318,6 @@ const sourceLine = (source: { publisher: string; title: string; date?: string })
   }
   @media (forced-colors:active) {
     .daily-progress-bar.on, .daily-evidence-bar.on { background:Highlight; }
-    .daily-verdict { border:1px solid CanvasText; }
+    .daily-verdict, .daily-pill { border:1px solid CanvasText; }
   }
 </style>

@@ -392,6 +392,42 @@ export function getLastSync(): number {
   return Number.isFinite(n) ? n : 0;
 }
 
+// FORA Daily progress: date → indices of the live checks read in that set.
+// Shared by the homepage deck and the set's own page; newest 14 sets kept.
+export const DAILY_READ_KEY = 'tfa:v1:daily-read';
+const DAILY_SETS_KEPT = 14;
+
+function isDailyReadMap(v: unknown): v is Record<string, number[]> {
+  return !!v && typeof v === 'object' && !Array.isArray(v);
+}
+
+function loadDailyRead(): Record<string, number[]> {
+  ensureMigrated();
+  return parseJSON(backend.getItem(DAILY_READ_KEY), isDailyReadMap) ?? {};
+}
+
+/** The checks read in one set, sorted, ignoring indices outside 0..total-1. */
+export function getDailyRead(date: string, total: number): number[] {
+  const list = loadDailyRead()[date];
+  if (!Array.isArray(list)) return [];
+  return [...new Set(list.filter((n) => Number.isInteger(n) && n >= 0 && n < total))].sort((a, b) => a - b);
+}
+
+/** Marks one check of a set read; returns that set's updated list. */
+export function markDailyRead(date: string, index: number): number[] {
+  const all = loadDailyRead();
+  const list = Array.isArray(all[date]) ? all[date] : [];
+  all[date] = [...new Set([...list, index])].sort((a, b) => a - b);
+  const keep = Object.keys(all).sort().reverse().slice(0, DAILY_SETS_KEPT);
+  try {
+    backend.setItem(DAILY_READ_KEY, JSON.stringify(Object.fromEntries(keep.map((key) => [key, all[key]]))));
+  } catch {
+    // Quota exceeded: progress shows for this visit only.
+  }
+  notify();
+  return all[date];
+}
+
 // UI-dismissal flags — small and uniform, one accessor per flag.
 function getFlag(key: string): boolean {
   ensureMigrated();

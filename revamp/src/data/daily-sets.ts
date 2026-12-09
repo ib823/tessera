@@ -45,11 +45,36 @@ export interface DailySet {
   changes?: Array<{ date: string; summary: string }>;
 }
 
-/** What the homepage needs: the newest set, without bodies or sources. */
+/**
+ * What the homepage deck needs: the newest set's live cards, complete, so they
+ * read in place (about 5 KB). `index` counts live cards only, as the reading
+ * progress does; `anchor` keeps the card's slot on the set's own page.
+ */
+export interface DailyItem {
+  index: number;
+  anchor: string;
+  type: DailyType;
+  label: string;
+  lens: string;
+  place: string;
+  headline: string;
+  body: string;
+  figure?: string;
+  trend?: string;
+  reasons?: string[];
+  verdict?: DailyVerdict;
+  evidence?: DailyEvidence;
+  counterpoint?: string;
+  angle?: string;
+  related?: string[];
+  sources: DailySource[];
+}
+
 export interface DailySummary {
   date: string;
   href: string;
-  items: Array<{ type: DailyType; label: string; place: string; headline: string; anchor: string }>;
+  publishedAt: string;
+  items: DailyItem[];
 }
 
 export const DAILY_TYPE_LABEL: Record<DailyType, string> = {
@@ -87,14 +112,13 @@ export function liveCards(set: DailySet): DailyCard[] {
 
 export function dailySummary(set: DailySet | undefined): DailySummary | null {
   if (!set) return null;
-  const items = set.cards.flatMap((card, index) => card.withdrawn ? [] : [{
-    type: card.type,
-    label: DAILY_TYPE_LABEL[card.type],
-    place: card.place,
-    headline: card.type === 'claim' ? `“${card.headline}”` : card.headline,
-    anchor: cardAnchor(index),
-  }]);
-  return items.length > 0 ? { date: set.date, href: dailyHref(set.date), items } : null;
+  const items: DailyItem[] = [];
+  set.cards.forEach((card, slot) => {
+    if (card.withdrawn) return;
+    const { withdrawn: _withdrawn, ...content } = card;
+    items.push({ ...content, index: items.length, anchor: cardAnchor(slot), label: DAILY_TYPE_LABEL[card.type] });
+  });
+  return items.length > 0 ? { date: set.date, href: dailyHref(set.date), publishedAt: set.publishedAt, items } : null;
 }
 
 const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
