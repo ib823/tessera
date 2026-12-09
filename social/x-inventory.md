@@ -1,10 +1,44 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-09T06:21:14.317Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-09T08:17:55.747Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
 ## ⏳ TO POST (91)
+
+### Issue 2024 — Malaysia lets bulk palm oil blends out only on three conditions. A Port Klang complaint tests them
+
+> ⚡ **Reactive: topic is live in the radar** (sabah collected rm24.5b in palm oil sales tax since 1999, says assistant finance minister.). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2024-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2024`
+
+**1/6** _(hook — attach image, NO link)_ · 156 chars
+```
+Malaysian rules bar exporting a bulk palm oil blend unless the buyer asked for it in writing, the contract says so, and every shipping paper states the mix.
+```
+**2/6** _(fact)_ · 156 chars
+```
+The agent alleges Indonesian palm olein was mixed aboard the tanker MT Eunice at Port Klang on 30 Sep with about 5,000 tonnes of Malaysian crude palm olein.
+```
+**3/6** _(fact)_ · 148 chars
+```
+For an ordinary Malaysian certificate of origin, one of MITI's three tests is at least 25% local content by value, checked by an authorised chamber.
+```
+**4/6** _(fact)_ · 154 chars
+```
+MPOB must table a yearly activities report in Parliament, but no rule makes it announce single cases, and its Act limits disclosure to the Act's purposes.
+```
+**5/6** _(reframe)_ · 140 chars
+```
+MPOB both champions Malaysian palm oil and polices it. The law asks it to account to Parliament once a year, not to explain any single case.
+```
+**6/6** _(view — ONLY post with the link)_ · 222 chars
+```
+Four weeks' quiet on a cross-border cargo can pass as routine. When the 'Malaysian' label carries the industry's imprimatur, a word on the file's status costs less than silence.
+
+https://thefourthangle.pages.dev/issue/2024
+```
 
 ### Issue 2023 — Japan plans CO2 storage off Malaysia; 10 years or more after closure, the Government takes over
 
@@ -44,6 +78,40 @@ Malaysia has written who watches a closed reservoir, and when. Before the first 
 https://thefourthangle.pages.dev/issue/2023
 ```
 
+### Issue 2017 — 'Malaysian' crude: China logged 206 times what Malaysia recorded sending in 2025
+
+> ⚡ **Reactive: topic is live in the radar** (sabah collected rm24.5b in palm oil sales tax since 1999, says assistant finance minister.). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2017-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2017`
+
+**1/6** _(hook — attach image, NO link)_ · 140 chars
+```
+China's customs logged 64.7 million tonnes of crude 'from Malaysia' in 2025. Malaysia's own trade statistics logged 314,000 tonnes to China.
+```
+**2/6** _(fact)_ · 149 chars
+```
+US Treasury said in November 2025 that Iran's military oil seller, Sepehr Energy Jahan, labelled its oil 'as Malaysian heavy crude, a common tactic'.
+```
+**3/6** _(fact)_ · 226 chars
+```
+China's 2025 'Malaysian' crude works out to 1.30m barrels a day, more than 2.5 times all the crude and condensate Malaysia produced. At 7.33 barrels a tonne. DOSM's preliminary 2025 output: 183.6m barrels, about 503,000 a day.
+```
+**4/6** _(fact)_ · 269 chars
+```
+Traders told Reuters in November 2025 the label was moving to 'Indonesian', after bank scrutiny and Malaysia's July 2025 vow to detain ships. In 2025 China's customs logged 14.5m tonnes of crude 'from Indonesia'. Indonesia's own statistics logged 0.17m tonnes to China.
+```
+**5/6** _(reframe)_ · 131 chars
+```
+The 'Malaysian' label on an oil cargo is a national asset. In 2025 it was stretched over more than 2.5 times Malaysia's own output.
+```
+**6/6** _(view — ONLY post with the link)_ · 202 chars
+```
+Malaysia can stay out of Washington's sanctions and still guard its own label. Provenance is no favour to Washington; honest 'Malaysian' cargoes trade on it.
+
+https://thefourthangle.pages.dev/issue/2017
+```
+
 ### Issue 2016 — Peninsular data centres got their own water tariff in 2025. Still no EIA category
 
 > ⚡ **Reactive: topic is live in the radar** (miti: rm368.39b in data centre investments approved for 60 projects in peninsular malaysia). Post now, don't wait for a slot.
@@ -76,6 +144,44 @@ In the Peninsula, a data centre now has its own water-tariff category. It still 
 The Data Centre Bill, scheduled for Cabinet in 2027, is where Malaysia can write who gets heard, not only who pays.
 
 https://thefourthangle.pages.dev/issue/2016
+```
+
+### Issue 2013 — Umno is collecting Najib's RM50m fine into a party account. No law limits or names the donors.
+
+> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2013-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2013`
+
+**1/7** _(hook — attach image, NO link)_ · 179 chars
+```
+Najib's RM50 million fine became a condition of house arrest on 18 September. By evening Umno was collecting for it in a party account: RM634,562 in three hours, by its own count.
+```
+**2/7** _(fact)_ · 152 chars
+```
+Tabung Solidariti Najib Razak takes gifts into an account in Umno's registered name, supervised by party HQ. Its launch set no cap, donor rule or audit.
+```
+**3/7** _(fact)_ · 159 chars
+```
+Najib announced the committee that first recommended the Act on 14 August 2015, amid the furore over RM2.6 billion in his accounts. The minister now says 2027.
+```
+**4/7** _(fact)_ · 178 chars
+```
+On 8 September the minister drafting the Act said, as a lawyer: without it 'many politicians will be charged with corruption'. Azalina Othman Said is also Umno information chief.
+```
+**5/7** _(reframe)_ · 148 chars
+```
+A fine can be crowdfunded through a party account only members may see. That is not a loophole in the political-financing law. There is no such law.
+```
+**6/7** _(analogy)_ · 148 chars
+```
+It is like a bank that promised a know-your-customer rule in 2015, studied it under four governments, and still takes deposits with no form to fill.
+```
+**7/7** _(view — ONLY post with the link)_ · 218 chars
+```
+The fine is raised in an account only party members may see, under a law that does not exist. Pakatan Harapan promised it in 2018; its government says 2027. One is a choice.
+
+https://thefourthangle.pages.dev/issue/2013
 ```
 
 ### Issue 2010 — Tabung Haji's RM3.4b profit in 2017 was a RM1.4b loss, a Royal Commission found
@@ -156,7 +262,7 @@ https://thefourthangle.pages.dev/issue/2009
 
 ### Issue 2008 — Malaysia's new rules make firms vet their algorithms. The state's own are exempt.
 
-> ⚡ **Reactive: topic is live in the radar** (miti: rm368.39b in data centre investments approved for 60 projects in peninsular malaysia). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2008-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2008`
@@ -194,7 +300,7 @@ https://thefourthangle.pages.dev/issue/2008
 
 ### Issue 2007 — High Court refused MACC's bid to freeze RM548m linked to Na'imah in Singapore
 
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2007-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2007`
@@ -228,6 +334,44 @@ Think of it as tracing money you suspect is tainted, then being told you have no
 Asset recovery turns on proving provenance to the law's threshold, not the size of the number announced. The appeal decides whether the money can be frozen, not who keeps it.
 
 https://thefourthangle.pages.dev/issue/2007
+```
+
+### Issue 2006 — Graft charges over Sabah mining licences; the 1999 law to overhaul that system is still not in force
+
+> ⚡ **Reactive: topic is live in the radar** (sabah collected rm24.5b in palm oil sales tax since 1999, says assistant finance minister.). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2006-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2006`
+
+**1/7** _(hook — attach image, NO link)_ · 269 chars
+```
+A former senior political secretary to the Prime Minister faces five graft charges over alleged payments tied to Sabah mineral-licence approvals. He pleaded not guilty in December 2025. The law meant to overhaul that licensing passed in 1999, and was never switched on.
+```
+**2/7** _(fact)_ · 129 chars
+```
+Shamsul Iskandar pleaded not guilty in December 2025 to five counts under MACC Act section 17(a). The case has not gone to trial.
+```
+**3/7** _(fact)_ · 160 chars
+```
+Sabah still licenses mining under a 1960 ordinance. The Director grants prospecting licences with the Minister's approval; mining leases need the State Cabinet.
+```
+**4/7** _(fact)_ · 145 chars
+```
+The alleged giver, businessman Albert Tei, was charged in June 2025 in a separate RM350,000 mineral-licence case alongside two Sabah assemblymen.
+```
+**5/7** _(reframe)_ · 132 chars
+```
+A courtroom can weigh what a person did. It cannot enact the law Sabah wrote in 1999 to replace the framework these licences run on.
+```
+**6/7** _(analogy)_ · 235 chars
+```
+Sabah passed a new rulebook in 1999, then kept running the 1960 one because the new one's start date was never appointed. The replacement law exists on paper. Until a minister gazettes its commencement, the old ordinance still governs.
+```
+**7/7** _(view — ONLY post with the link)_ · 222 chars
+```
+The charges will be settled in court. The 1999 law that would overhaul Sabah's mineral licensing will not be, and until a minister gazettes it, the 1960 ordinance still governs.
+
+https://thefourthangle.pages.dev/issue/2006
 ```
 
 ### Issue 2005 — MACC says a CEO took bribes to release payment, not to win the contract
@@ -338,6 +482,44 @@ Think of a household whose repair bill drops because the dam meant to protect it
 The bill fell. The bill was ten times larger four years ago. The flood warning programme's first phase cost RM129 million, and Parliament's spending watchdog called it unjustified.
 
 https://thefourthangle.pages.dev/issue/1998
+```
+
+### Issue 1997 — The AG-prosecutor split returns after eight years. Who confirms the new prosecutor stays unsettled.
+
+> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1997-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1997`
+
+**1/7** _(hook — attach image, NO link)_ · 250 chars
+```
+Malaysia will split the Attorney-General and Public Prosecutor for the first time since 1957. The 2018 manifesto promised it 'immediately'. Eight years and four AGs later, splitting the office is the easy part. Who confirms the new prosecutor is not.
+```
+**2/7** _(fact)_ · 151 chars
+```
+Article 145 has placed prosecution and the government's legal advice in one executive-appointed officer since 1957. The bill finally separates the two.
+```
+**3/7** _(fact)_ · 159 chars
+```
+Ten government MPs led by Rafizi Ramli demanded a Dewan Rakyat vote to confirm the new prosecutor. None were named to the committee that shaped the compromise.
+```
+**4/7** _(fact)_ · 173 chars
+```
+The new prosecutor would be recommended by the Judicial and Legal Service Commission, the body the Attorney-General sits on. As tabled, the bill added no parliamentary vote.
+```
+**5/7** _(reframe)_ · 168 chars
+```
+Separation is not independence. The office split has consensus; the vote to let Parliament confirm the prosecutor does not, and its backers were kept off the committee.
+```
+**6/7** _(analogy)_ · 263 chars
+```
+Picture giving the umpire his own office, then still choosing him through a panel the team captain sits on, with no open vote on the pick. The bill creates a standalone prosecutor. The commission that recommends the prosecutor still includes the Attorney-General.
+```
+**7/7** _(view — ONLY post with the link)_ · 193 chars
+```
+Eight years to agree on splitting the office. Deciding who confirms the new prosecutor fell to a committee that left out the MPs who demanded a say.
+
+https://thefourthangle.pages.dev/issue/1997
 ```
 
 ### Issue 1996 — MATRADE briefed +9.3% trade and a 30.4% West Asia drop in one room. Press filed two stories.
@@ -492,6 +674,40 @@ Three courts heard the same nine charges and reached three different conclusions
 https://thefourthangle.pages.dev/issue/1992
 ```
 
+### Issue 1991 — Harmony Bill back to drafting after 14 years, cites Singapore, Australia, Zimbabwe.
+
+> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1991-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1991`
+
+**1/6** _(hook — attach image, NO link)_ · 251 chars
+```
+On 7 April 2026, Putrajaya picked Singapore, Australia and Zimbabwe as models for the new Harmony Bill: 'mediation over punishment'. Three earlier NUCC bills drafted in 2014 were shelved by 2020. The named comparators have track records worth reading.
+```
+**2/6** _(fact)_ · 170 chars
+```
+Najib pledged in 2012 to repeal the Sedition Act. Anwar's coalition pledged repeal in 2018, narrowed it to 'draconian provisions' in 2022, then withdrew in November 2023.
+```
+**3/6** _(fact)_ · 125 chars
+```
+Singapore's Maintenance of Religious Harmony Act took effect in 1992. By 2019, no restraining order had been issued under it.
+```
+**4/6** _(fact)_ · 141 chars
+```
+Zimbabwe's National Peace and Reconciliation Commission closed in 2023 with no Gukurahundi outcome. Its enabling Act took five years to pass.
+```
+**5/6** _(reframe)_ · 99 chars
+```
+After four attempts in 14 years, the Harmony Bill is back in draft. The Sedition Act repeal is not.
+```
+**6/6** _(view — ONLY post with the link)_ · 224 chars
+```
+Singapore's Act issued no restraining order in its first 27 years. Zimbabwe delivered no Gukurahundi outcome. The 2026 Malaysian announcement does not address Sedition Act repeal.
+
+https://thefourthangle.pages.dev/issue/1991
+```
+
 ### Issue 1990 — MACC recommended charges over the RM1.1B ARM chip deal. The deal continues.
 
 > ⚡ **Reactive: topic is live in the radar** (chong submits documents to macc over rm300mil jet deal. the sarawak dap chief has question). Post now, don't wait for a slot.
@@ -528,7 +744,7 @@ https://thefourthangle.pages.dev/issue/1990
 
 ### Issue 1989 — Malaysian Palm Oil to China Dropped 39% Before Trump Met Xi
 
-> ⚡ **Reactive: topic is live in the radar** (miti: rm368.39b in data centre investments approved for 60 projects in peninsular malaysia). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1989-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1989`
@@ -638,40 +854,6 @@ Imagine a relay race that pays each runner more the longer they hold the baton, 
 The bottleneck is not age. It is the machinery that picks candidates, rewards long tenure and leaves just 11 of 222 MPs aged 35 or under.
 
 https://thefourthangle.pages.dev/issue/1987
-```
-
-### Issue 1984 — E-invoice mandate softened four times in nine months after Sabah loss
-
-> ⚡ **Reactive: topic is live in the radar** (hajiji: just four of sabah’s 10 priority development projects get federal nod. kota kinaba). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1984-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1984`
-
-**1/6** _(hook — attach image, NO link)_ · 265 chars
-```
-On 6 December 2025, a week after Pakatan Harapan's Sabah election loss, PM Anwar raised the e-invoice exemption to RM1m turnover. SAMENTA welcomed the move as relief for about 200,000 SMEs. The announcement came at a Sabah-Madani engagement days after the election.
-```
-**2/6** _(fact)_ · 267 chars
-```
-A 2023 government estimate put Malaysia's shadow economy near 21% of GDP, around RM330 billion. Other estimates run from 4% to 24.5%. Khazanah Research Institute: informal sector 4.0-7.8% of GDP (2019). World Economics now shows 24.5%. Definitions and methods differ.
-```
-**3/6** _(fact)_ · 134 chars
-```
-By 22 December 2025 LHDN had logged 820.5 million e-invoices from 111,600 taxpayers: Phase 1-2 compliance over 90%, Phase 3 above 80%.
-```
-**4/6** _(fact)_ · 155 chars
-```
-The RM1m-5m transition was extended on 5 January 2026 (to end-2026) and 20 April (to end-2027). From 1 September 2026 the exemption threshold rose to RM3m.
-```
-**5/6** _(reframe)_ · 174 chars
-```
-Phase 1-2 compliance is over 90%. Four softenings in nine months, first one week after a state election. The system scales when enforced; the rule moves on a political clock.
-```
-**6/6** _(view — ONLY post with the link)_ · 216 chars
-```
-E-invoicing works where enforced: 820m invoices, over 90% Phase 1-2 compliance. Cost-relief has a stated rationale; four softenings in nine months set a different pattern.
-
-https://thefourthangle.pages.dev/issue/1984
 ```
 
 ### Issue 1983 — Norway scrapped Malaysia's missile deal. The RM6 billion LCS scandal it buries is bigger.
@@ -978,40 +1160,6 @@ Tie standing rules to gazette publication date, require replacement forest land,
 https://thefourthangle.pages.dev/issue/1971
 ```
 
-### Issue 1965 — US tariff reset after Supreme Court ruling leaves Malaysia worse off
-
-> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1965-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1965`
-
-**1/6** _(hook — attach image, NO link)_ · 142 chars
-```
-The US Supreme Court struck down Trump's IEEPA tariffs on 20 February. Within a month, Malaysia faced a new surcharge and a Section 301 probe.
-```
-**2/6** _(fact)_ · 153 chars
-```
-The Court ruled IEEPA does not authorise tariffs. Section 301 does: USTR may impose duties 'for such time as' it deems appropriate, with no maximum rate.
-```
-**3/6** _(fact)_ · 168 chars
-```
-Chips make up 68% of Malaysia's E&E exports to the US, and American firms operating here ship 65% of those chips, then-trade minister Tengku Zafrul said in August 2025.
-```
-**4/6** _(fact)_ · 92 chars
-```
-A forced-labour probe across 60 economies, Malaysia among them, hands the US a second front.
-```
-**5/6** _(reframe)_ · 124 chars
-```
-The court victory was a trap. IEEPA tariffs fell, and Section 301 duties, if imposed, carry no fixed time limit or rate cap.
-```
-**6/6** _(view — ONLY post with the link)_ · 207 chars
-```
-The vulnerability is real but leverage is underestimated. Malaysia lacks not options but political will to convert CPTPP, RCEP, and the NSSP into actual strategy.
-
-https://thefourthangle.pages.dev/issue/1965
-```
-
 ### Issue 1963 — Data centres vs Johor's water: the curbs cite water, then spare AI centres
 
 > ⚡ **Reactive: topic is live in the radar** (miti: rm368.39b in data centre investments approved for 60 projects in peninsular malaysia). Post now, don't wait for a slot.
@@ -1290,6 +1438,40 @@ The conviction closes a case. It does not change the financing rules that produc
 Connected elites across the political spectrum benefit from the absence of donor-disclosure law. Vulnerable households carry the longer-term fiscal cost.
 
 https://thefourthangle.pages.dev/issue/1944
+```
+
+### Issue 1887 — 18.4 billion e-payments in 2025, yet 63% of non-urban Malaysians used cash daily in a 2021 survey
+
+> ⚡ **Reactive: topic is live in the radar** (sabah collected rm24.5b in palm oil sales tax since 1999, says assistant finance minister.). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1887-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1887`
+
+**1/6** _(hook — attach image, NO link)_ · 132 chars
+```
+18.4 billion e-payment transactions in 2025, about 538 per Malaysian. The headline growth is real. The framing of the divide is not.
+```
+**2/6** _(fact)_ · 267 chars
+```
+DuitNow QR doubled to 3 billion transactions in 2025 with nearly 3 million touchpoints. Average e-money transaction size rose to RM43 from RM33. BNM AR 2024: DuitNow QR merchant payments worth RM31.1 billion over 2024. ReDI signed up 22,368 small traders by May 2025.
+```
+**3/6** _(fact)_ · 164 chars
+```
+PayNet's late-2021 survey found 36.2% of urban and 63.5% of non-urban Malaysians used cash daily. BNM's Basic Banking policy keeps cash services for basic accounts.
+```
+**4/6** _(fact)_ · 126 chars
+```
+RM2.8B is the 2025 scam impact across all channels, not e-wallet fraud. Banks blocked about RM1.2B of fraudulent transactions.
+```
+**5/6** _(reframe)_ · 135 chars
+```
+The real question is not how fast we reach 100% cashless. It is who gets left without working alternatives when the cash window closes.
+```
+**6/6** _(view — ONLY post with the link)_ · 212 chars
+```
+Malaysia has the rails. The next decade is about whether consumer protection catches up before more vulnerable users are pushed onto a system that cannot protect them.
+
+https://thefourthangle.pages.dev/issue/1887
 ```
 
 ### Issue 1867 — MACC: 1MDB Recovery Reaches RM31.3 Billion, 74.5% of RM42B Losses
@@ -1572,6 +1754,44 @@ After the 2024 maternal-citizenship amendment, transparency on Article 15A discr
 https://thefourthangle.pages.dev/issue/1265
 ```
 
+### Issue 1241 — SOSMA: 6,892 Detained 2012–2025 by Official Count; Suaram Says 20–28% Freed Without Charge
+
+> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1241-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1241`
+
+**1/7** _(hook — attach image, NO link)_ · 146 chars
+```
+6,892 people detained under SOSMA from 2012 to 2025, by the Home Minister's count. Suaram says 20-28% of SOSMA detainees walk free without charge.
+```
+**2/7** _(fact)_ · 151 chars
+```
+SOSMA Section 4 allows 28 days of pre-charge police detention since 2012. The Act replaced the ISA but retains extended investigative-detention powers.
+```
+**3/7** _(fact)_ · 163 chars
+```
+SUHAKAM announced a public inquiry in 2025 into alleged human rights violations linked to a 17 January 2025 Taiping Prison incident that led to a death in custody.
+```
+**4/7** _(fact)_ · 132 chars
+```
+Suaram's annual reports are a regularly cited civil-society source on SOSMA usage. Disaggregated official reporting remains limited.
+```
+**5/7** _(reframe)_ · 152 chars
+```
+SOSMA is a routine pre-charge detention regime. Suaram's reported 20-28% release-without-charge rate is the live editorial fact, not a one-time anomaly.
+```
+**6/7** _(analogy)_ · 160 chars
+```
+Like a 28-day holding cell where one in four to five occupants is released with no charge, and there is no fully disaggregated public log of who entered or why.
+```
+**7/7** _(view — ONLY post with the link)_ · 193 chars
+```
+Genuine SOSMA reform requires disaggregated public reporting on arrests, durations, charges and outcomes, not just renewal debates every five years.
+
+https://thefourthangle.pages.dev/issue/1241
+```
+
 ### Issue 1229 — Kampung Baru Master Redevelopment Remains Unrealised; PKB Has Delivered Smaller Projects
 
 > ⚡ **Reactive: topic is live in the radar** (miti: rm368.39b in data centre investments approved for 60 projects in peninsular malaysia). Post now, don't wait for a slot.
@@ -1686,44 +1906,6 @@ A reform proposal: stand up an independent audit publishing per-cohort delivery 
 https://thefourthangle.pages.dev/issue/1102
 ```
 
-### Issue 1043 — When states override environmental law, the environment has no government
-
-> ⚡ **Reactive: topic is live in the radar** (hajiji: just four of sabah’s 10 priority development projects get federal nod. kota kinaba). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1043-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1043`
-
-**1/7** _(hook — attach image, NO link)_ · 151 chars
-```
-Penang's city council approved a Tanjung Bungah tower the DOE had objected to. In October 2017, a landslide on the site killed 11 construction workers.
-```
-**2/7** _(fact)_ · 113 chars
-```
-The word 'environment' is absent from the Federal Constitution. DOE can object but states can proceed regardless.
-```
-**3/7** _(fact)_ · 269 chars
-```
-Satellite forest-loss estimates far exceed official figures, and Johor's largest excision was carried out secretly 15,011 ha excised in 2014; state forestry couldn't justify it to auditors. Kedah logs Ulu Muda despite the federal ban; it supplies 80% of Penang's water.
-```
-**4/7** _(fact)_ · 145 chars
-```
-Land-related revenue makes up 50% to 90% of state revenue, ISIS Malaysia found, and federal conservation transfers hardly match what forests earn
-```
-**5/7** _(reframe)_ · 149 chars
-```
-This isn't development versus environment. It's a system where states profit from conversion and the people who die are never the people who approve.
-```
-**6/7** _(analogy)_ · 223 chars
-```
-Like a building code that only applies in the lobby. Each floor sets its own rules, and nobody checks the wiring. Federal environmental standards without state enforcement create a protection gap where disasters concentrate
-```
-**7/7** _(view — ONLY post with the link)_ · 183 chars
-```
-Either amend the Constitution to give DOE enforcement power, or make conservation more profitable than conversion through fiscal transfers
-
-https://thefourthangle.pages.dev/issue/1043
-```
-
 ### Issue 0154 — LCS Programme: RM8.3B Spent by Jan 2026, First Ship in Sea Trials, Schedule 7 Years Late
 
 > ⚡ **Reactive: topic is live in the radar** (rosmah mohon batal rayuan pendakwaan di mahkamah persekutuan. mahkamah persekutuan menetap). Post now, don't wait for a slot.
@@ -1760,39 +1942,6 @@ Like paying a builder RM6B against a RM9B contract, finding partial hulls instea
 Oversight did happen: PAC reports, declassification, a CBT charge that ended in a DNAA, a contract restructure. The unresolved test is delivery, now due April 2027.
 
 https://thefourthangle.pages.dev/issue/0154
-```
-
-### Issue 2024 — Malaysia lets bulk palm oil blends out only on three conditions. A Port Klang complaint tests them
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2024-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2024`
-
-**1/6** _(hook — attach image, NO link)_ · 156 chars
-```
-Malaysian rules bar exporting a bulk palm oil blend unless the buyer asked for it in writing, the contract says so, and every shipping paper states the mix.
-```
-**2/6** _(fact)_ · 156 chars
-```
-The agent alleges Indonesian palm olein was mixed aboard the tanker MT Eunice at Port Klang on 30 Sep with about 5,000 tonnes of Malaysian crude palm olein.
-```
-**3/6** _(fact)_ · 148 chars
-```
-For an ordinary Malaysian certificate of origin, one of MITI's three tests is at least 25% local content by value, checked by an authorised chamber.
-```
-**4/6** _(fact)_ · 154 chars
-```
-MPOB must table a yearly activities report in Parliament, but no rule makes it announce single cases, and its Act limits disclosure to the Act's purposes.
-```
-**5/6** _(reframe)_ · 140 chars
-```
-MPOB both champions Malaysian palm oil and polices it. The law asks it to account to Parliament once a year, not to explain any single case.
-```
-**6/6** _(view — ONLY post with the link)_ · 222 chars
-```
-Four weeks' quiet on a cross-border cargo can pass as routine. When the 'Malaysian' label carries the industry's imprimatur, a word on the file's status costs less than silence.
-
-https://thefourthangle.pages.dev/issue/2024
 ```
 
 ### Issue 2019 — Malaysia backs the Rohingya genocide case. Its Immigration Act has no word for refugee.
@@ -1861,39 +2010,6 @@ If compensation hinges on prosecutorial discretion, the Attorney General's Chamb
 https://thefourthangle.pages.dev/issue/2018
 ```
 
-### Issue 2017 — 'Malaysian' crude: China logged 206 times what Malaysia recorded sending in 2025
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2017-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2017`
-
-**1/6** _(hook — attach image, NO link)_ · 140 chars
-```
-China's customs logged 64.7 million tonnes of crude 'from Malaysia' in 2025. Malaysia's own trade statistics logged 314,000 tonnes to China.
-```
-**2/6** _(fact)_ · 149 chars
-```
-US Treasury said in November 2025 that Iran's military oil seller, Sepehr Energy Jahan, labelled its oil 'as Malaysian heavy crude, a common tactic'.
-```
-**3/6** _(fact)_ · 226 chars
-```
-China's 2025 'Malaysian' crude works out to 1.30m barrels a day, more than 2.5 times all the crude and condensate Malaysia produced. At 7.33 barrels a tonne. DOSM's preliminary 2025 output: 183.6m barrels, about 503,000 a day.
-```
-**4/6** _(fact)_ · 269 chars
-```
-Traders told Reuters in November 2025 the label was moving to 'Indonesian', after bank scrutiny and Malaysia's July 2025 vow to detain ships. In 2025 China's customs logged 14.5m tonnes of crude 'from Indonesia'. Indonesia's own statistics logged 0.17m tonnes to China.
-```
-**5/6** _(reframe)_ · 131 chars
-```
-The 'Malaysian' label on an oil cargo is a national asset. In 2025 it was stretched over more than 2.5 times Malaysia's own output.
-```
-**6/6** _(view — ONLY post with the link)_ · 202 chars
-```
-Malaysia can stay out of Washington's sanctions and still guard its own label. Provenance is no favour to Washington; honest 'Malaysian' cargoes trade on it.
-
-https://thefourthangle.pages.dev/issue/2017
-```
-
 ### Issue 2014 — Southern Thailand: Mossad was named in two capitals. No case we checked puts Israel there.
 
 - **Status:** PENDING
@@ -1929,43 +2045,6 @@ Like blaming a stranger three streets away for the fire while the neighbour is a
 Every case we checked puts Israel in Bangkok, Pattaya, Phuket or Kuala Lumpur. The foreign hand Bangkok named this year is an unproven sanctuary in Malaysia.
 
 https://thefourthangle.pages.dev/issue/2014
-```
-
-### Issue 2013 — Umno is collecting Najib's RM50m fine into a party account. No law limits or names the donors.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2013-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2013`
-
-**1/7** _(hook — attach image, NO link)_ · 179 chars
-```
-Najib's RM50 million fine became a condition of house arrest on 18 September. By evening Umno was collecting for it in a party account: RM634,562 in three hours, by its own count.
-```
-**2/7** _(fact)_ · 152 chars
-```
-Tabung Solidariti Najib Razak takes gifts into an account in Umno's registered name, supervised by party HQ. Its launch set no cap, donor rule or audit.
-```
-**3/7** _(fact)_ · 159 chars
-```
-Najib announced the committee that first recommended the Act on 14 August 2015, amid the furore over RM2.6 billion in his accounts. The minister now says 2027.
-```
-**4/7** _(fact)_ · 178 chars
-```
-On 8 September the minister drafting the Act said, as a lawyer: without it 'many politicians will be charged with corruption'. Azalina Othman Said is also Umno information chief.
-```
-**5/7** _(reframe)_ · 148 chars
-```
-A fine can be crowdfunded through a party account only members may see. That is not a loophole in the political-financing law. There is no such law.
-```
-**6/7** _(analogy)_ · 148 chars
-```
-It is like a bank that promised a know-your-customer rule in 2015, studied it under four governments, and still takes deposits with no form to fill.
-```
-**7/7** _(view — ONLY post with the link)_ · 218 chars
-```
-The fine is raised in an account only party members may see, under a law that does not exist. Pakatan Harapan promised it in 2018; its government says 2027. One is a choice.
-
-https://thefourthangle.pages.dev/issue/2013
 ```
 
 ### Issue 2012 — Eight Felda deals were audited in 2019. In 2026 MACC has files open on seven of them.
@@ -2036,43 +2115,6 @@ It is like a town that keeps drafting a fire code, files it away when the neighb
 A haze law would not put out the fires; Putrajaya said so in 2023. Its point was to tell Malaysian planters abroad the smoke follows them home. Two governments declined to say it.
 
 https://thefourthangle.pages.dev/issue/2011
-```
-
-### Issue 2006 — Graft charges over Sabah mining licences; the 1999 law to overhaul that system is still not in force
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2006-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2006`
-
-**1/7** _(hook — attach image, NO link)_ · 269 chars
-```
-A former senior political secretary to the Prime Minister faces five graft charges over alleged payments tied to Sabah mineral-licence approvals. He pleaded not guilty in December 2025. The law meant to overhaul that licensing passed in 1999, and was never switched on.
-```
-**2/7** _(fact)_ · 129 chars
-```
-Shamsul Iskandar pleaded not guilty in December 2025 to five counts under MACC Act section 17(a). The case has not gone to trial.
-```
-**3/7** _(fact)_ · 160 chars
-```
-Sabah still licenses mining under a 1960 ordinance. The Director grants prospecting licences with the Minister's approval; mining leases need the State Cabinet.
-```
-**4/7** _(fact)_ · 145 chars
-```
-The alleged giver, businessman Albert Tei, was charged in June 2025 in a separate RM350,000 mineral-licence case alongside two Sabah assemblymen.
-```
-**5/7** _(reframe)_ · 132 chars
-```
-A courtroom can weigh what a person did. It cannot enact the law Sabah wrote in 1999 to replace the framework these licences run on.
-```
-**6/7** _(analogy)_ · 235 chars
-```
-Sabah passed a new rulebook in 1999, then kept running the 1960 one because the new one's start date was never appointed. The replacement law exists on paper. Until a minister gazettes its commencement, the old ordinance still governs.
-```
-**7/7** _(view — ONLY post with the link)_ · 222 chars
-```
-The charges will be settled in court. The 1999 law that would overhaul Sabah's mineral licensing will not be, and until a minister gazettes it, the 1960 ordinance still governs.
-
-https://thefourthangle.pages.dev/issue/2006
 ```
 
 ### Issue 2003 — Malaysia Targets 80% Rice Self-Sufficiency by 2030; the Rate Fell to 53% in 2024
@@ -2182,43 +2224,6 @@ The Sultan-in-Council route is constitutional. The Akta would borrow from a law 
 https://thefourthangle.pages.dev/issue/1999
 ```
 
-### Issue 1997 — The AG-prosecutor split returns after eight years. Who confirms the new prosecutor stays unsettled.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1997-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1997`
-
-**1/7** _(hook — attach image, NO link)_ · 250 chars
-```
-Malaysia will split the Attorney-General and Public Prosecutor for the first time since 1957. The 2018 manifesto promised it 'immediately'. Eight years and four AGs later, splitting the office is the easy part. Who confirms the new prosecutor is not.
-```
-**2/7** _(fact)_ · 151 chars
-```
-Article 145 has placed prosecution and the government's legal advice in one executive-appointed officer since 1957. The bill finally separates the two.
-```
-**3/7** _(fact)_ · 159 chars
-```
-Ten government MPs led by Rafizi Ramli demanded a Dewan Rakyat vote to confirm the new prosecutor. None were named to the committee that shaped the compromise.
-```
-**4/7** _(fact)_ · 173 chars
-```
-The new prosecutor would be recommended by the Judicial and Legal Service Commission, the body the Attorney-General sits on. As tabled, the bill added no parliamentary vote.
-```
-**5/7** _(reframe)_ · 168 chars
-```
-Separation is not independence. The office split has consensus; the vote to let Parliament confirm the prosecutor does not, and its backers were kept off the committee.
-```
-**6/7** _(analogy)_ · 263 chars
-```
-Picture giving the umpire his own office, then still choosing him through a panel the team captain sits on, with no open vote on the pick. The bill creates a standalone prosecutor. The commission that recommends the prosecutor still includes the Attorney-General.
-```
-**7/7** _(view — ONLY post with the link)_ · 193 chars
-```
-Eight years to agree on splitting the office. Deciding who confirms the new prosecutor fell to a committee that left out the MPs who demanded a say.
-
-https://thefourthangle.pages.dev/issue/1997
-```
-
 ### Issue 1993 — Rafizi and Nik Nazmi resigned. The Constitution lets both seats stay empty.
 
 - **Status:** PENDING
@@ -2256,39 +2261,6 @@ Two Klang Valley seats may sit empty until the next general election because the
 https://thefourthangle.pages.dev/issue/1993
 ```
 
-### Issue 1991 — Harmony Bill back to drafting after 14 years, cites Singapore, Australia, Zimbabwe.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1991-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1991`
-
-**1/6** _(hook — attach image, NO link)_ · 251 chars
-```
-On 7 April 2026, Putrajaya picked Singapore, Australia and Zimbabwe as models for the new Harmony Bill: 'mediation over punishment'. Three earlier NUCC bills drafted in 2014 were shelved by 2020. The named comparators have track records worth reading.
-```
-**2/6** _(fact)_ · 170 chars
-```
-Najib pledged in 2012 to repeal the Sedition Act. Anwar's coalition pledged repeal in 2018, narrowed it to 'draconian provisions' in 2022, then withdrew in November 2023.
-```
-**3/6** _(fact)_ · 125 chars
-```
-Singapore's Maintenance of Religious Harmony Act took effect in 1992. By 2019, no restraining order had been issued under it.
-```
-**4/6** _(fact)_ · 141 chars
-```
-Zimbabwe's National Peace and Reconciliation Commission closed in 2023 with no Gukurahundi outcome. Its enabling Act took five years to pass.
-```
-**5/6** _(reframe)_ · 99 chars
-```
-After four attempts in 14 years, the Harmony Bill is back in draft. The Sedition Act repeal is not.
-```
-**6/6** _(view — ONLY post with the link)_ · 224 chars
-```
-Singapore's Act issued no restraining order in its first 27 years. Zimbabwe delivered no Gukurahundi outcome. The 2026 Malaysian announcement does not address Sedition Act repeal.
-
-https://thefourthangle.pages.dev/issue/1991
-```
-
 ### Issue 1985 — Malaysia chose exemption. Singapore subsidises. Thailand built an email lane.
 
 - **Status:** PENDING
@@ -2320,6 +2292,39 @@ The choice was never just 'mandate or exempt.' Three peers built middle paths Ma
 Exemption is the cheapest political answer. Capacity-building is the expensive structural one. The peer models cost more, and produce more lasting compliance.
 
 https://thefourthangle.pages.dev/issue/1985
+```
+
+### Issue 1984 — E-invoice mandate softened four times in nine months after Sabah loss
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1984-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1984`
+
+**1/6** _(hook — attach image, NO link)_ · 265 chars
+```
+On 6 December 2025, a week after Pakatan Harapan's Sabah election loss, PM Anwar raised the e-invoice exemption to RM1m turnover. SAMENTA welcomed the move as relief for about 200,000 SMEs. The announcement came at a Sabah-Madani engagement days after the election.
+```
+**2/6** _(fact)_ · 267 chars
+```
+A 2023 government estimate put Malaysia's shadow economy near 21% of GDP, around RM330 billion. Other estimates run from 4% to 24.5%. Khazanah Research Institute: informal sector 4.0-7.8% of GDP (2019). World Economics now shows 24.5%. Definitions and methods differ.
+```
+**3/6** _(fact)_ · 134 chars
+```
+By 22 December 2025 LHDN had logged 820.5 million e-invoices from 111,600 taxpayers: Phase 1-2 compliance over 90%, Phase 3 above 80%.
+```
+**4/6** _(fact)_ · 155 chars
+```
+The RM1m-5m transition was extended on 5 January 2026 (to end-2026) and 20 April (to end-2027). From 1 September 2026 the exemption threshold rose to RM3m.
+```
+**5/6** _(reframe)_ · 174 chars
+```
+Phase 1-2 compliance is over 90%. Four softenings in nine months, first one week after a state election. The system scales when enforced; the rule moves on a political clock.
+```
+**6/6** _(view — ONLY post with the link)_ · 216 chars
+```
+E-invoicing works where enforced: 820m invoices, over 90% Phase 1-2 compliance. Cost-relief has a stated rationale; four softenings in nine months set a different pattern.
+
+https://thefourthangle.pages.dev/issue/1984
 ```
 
 ### Issue 1982 — Three Investigations on Chinese Platforms, and What They Don't Prove
@@ -2598,6 +2603,39 @@ Whatever its political limits, the task now is making the DPP function as actual
 https://thefourthangle.pages.dev/issue/1966
 ```
 
+### Issue 1965 — US tariff reset after Supreme Court ruling leaves Malaysia worse off
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1965-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1965`
+
+**1/6** _(hook — attach image, NO link)_ · 142 chars
+```
+The US Supreme Court struck down Trump's IEEPA tariffs on 20 February. Within a month, Malaysia faced a new surcharge and a Section 301 probe.
+```
+**2/6** _(fact)_ · 153 chars
+```
+The Court ruled IEEPA does not authorise tariffs. Section 301 does: USTR may impose duties 'for such time as' it deems appropriate, with no maximum rate.
+```
+**3/6** _(fact)_ · 168 chars
+```
+Chips make up 68% of Malaysia's E&E exports to the US, and American firms operating here ship 65% of those chips, then-trade minister Tengku Zafrul said in August 2025.
+```
+**4/6** _(fact)_ · 92 chars
+```
+A forced-labour probe across 60 economies, Malaysia among them, hands the US a second front.
+```
+**5/6** _(reframe)_ · 124 chars
+```
+The court victory was a trap. IEEPA tariffs fell, and Section 301 duties, if imposed, carry no fixed time limit or rate cap.
+```
+**6/6** _(view — ONLY post with the link)_ · 207 chars
+```
+The vulnerability is real but leverage is underestimated. Malaysia lacks not options but political will to convert CPTPP, RCEP, and the NSSP into actual strategy.
+
+https://thefourthangle.pages.dev/issue/1965
+```
+
 ### Issue 1960 — Temple Demolished on Private Land: Property Right or Religious Hate Crime?
 
 - **Status:** PENDING
@@ -2798,39 +2836,6 @@ The question is not whether 90% escaped the cut. It is whether even a temporary 
 A quota cut without published targeting methodology, a transitional package or an alternatives plan rests on assertion. Show the arithmetic before the price changes.
 
 https://thefourthangle.pages.dev/issue/1952
-```
-
-### Issue 1887 — 18.4 billion e-payments in 2025, yet 63% of non-urban Malaysians used cash daily in a 2021 survey
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1887-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1887`
-
-**1/6** _(hook — attach image, NO link)_ · 132 chars
-```
-18.4 billion e-payment transactions in 2025, about 538 per Malaysian. The headline growth is real. The framing of the divide is not.
-```
-**2/6** _(fact)_ · 267 chars
-```
-DuitNow QR doubled to 3 billion transactions in 2025 with nearly 3 million touchpoints. Average e-money transaction size rose to RM43 from RM33. BNM AR 2024: DuitNow QR merchant payments worth RM31.1 billion over 2024. ReDI signed up 22,368 small traders by May 2025.
-```
-**3/6** _(fact)_ · 164 chars
-```
-PayNet's late-2021 survey found 36.2% of urban and 63.5% of non-urban Malaysians used cash daily. BNM's Basic Banking policy keeps cash services for basic accounts.
-```
-**4/6** _(fact)_ · 126 chars
-```
-RM2.8B is the 2025 scam impact across all channels, not e-wallet fraud. Banks blocked about RM1.2B of fraudulent transactions.
-```
-**5/6** _(reframe)_ · 135 chars
-```
-The real question is not how fast we reach 100% cashless. It is who gets left without working alternatives when the cash window closes.
-```
-**6/6** _(view — ONLY post with the link)_ · 212 chars
-```
-Malaysia has the rails. The next decade is about whether consumer protection catches up before more vulnerable users are pushed onto a system that cannot protect them.
-
-https://thefourthangle.pages.dev/issue/1887
 ```
 
 ### Issue 1871 — Lahad Datu at 13: no kidnappings since 2020, but ESSCOM's island base stalled at 41%
@@ -3080,43 +3085,6 @@ Statelessness in Sabah is structural exclusion. It needs citizenship-pathway leg
 https://thefourthangle.pages.dev/issue/1247
 ```
 
-### Issue 1241 — SOSMA: 6,892 Detained 2012–2025 by Official Count; Suaram Says 20–28% Freed Without Charge
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1241-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1241`
-
-**1/7** _(hook — attach image, NO link)_ · 146 chars
-```
-6,892 people detained under SOSMA from 2012 to 2025, by the Home Minister's count. Suaram says 20-28% of SOSMA detainees walk free without charge.
-```
-**2/7** _(fact)_ · 151 chars
-```
-SOSMA Section 4 allows 28 days of pre-charge police detention since 2012. The Act replaced the ISA but retains extended investigative-detention powers.
-```
-**3/7** _(fact)_ · 163 chars
-```
-SUHAKAM announced a public inquiry in 2025 into alleged human rights violations linked to a 17 January 2025 Taiping Prison incident that led to a death in custody.
-```
-**4/7** _(fact)_ · 132 chars
-```
-Suaram's annual reports are a regularly cited civil-society source on SOSMA usage. Disaggregated official reporting remains limited.
-```
-**5/7** _(reframe)_ · 152 chars
-```
-SOSMA is a routine pre-charge detention regime. Suaram's reported 20-28% release-without-charge rate is the live editorial fact, not a one-time anomaly.
-```
-**6/7** _(analogy)_ · 160 chars
-```
-Like a 28-day holding cell where one in four to five occupants is released with no charge, and there is no fully disaggregated public log of who entered or why.
-```
-**7/7** _(view — ONLY post with the link)_ · 193 chars
-```
-Genuine SOSMA reform requires disaggregated public reporting on arrests, durations, charges and outcomes, not just renewal debates every five years.
-
-https://thefourthangle.pages.dev/issue/1241
-```
-
 ### Issue 1201 — Malaysia's 2024 Deficit 4.1%, 2025 Came In at 3.7%; PFFRA Targets Frame the Glide Path
 
 - **Status:** PENDING
@@ -3222,6 +3190,43 @@ Like adding seatbelts but skipping the crumple zone. The cheapest accident prote
 Phase 1 made platforms collect SOCSO deductions. Budget 2027 answered retirement only with voluntary EPF matching for drivers; mandatory coverage remains the open question.
 
 https://thefourthangle.pages.dev/issue/1128
+```
+
+### Issue 1043 — When states override environmental law, the environment has no government
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1043-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1043`
+
+**1/7** _(hook — attach image, NO link)_ · 151 chars
+```
+Penang's city council approved a Tanjung Bungah tower the DOE had objected to. In October 2017, a landslide on the site killed 11 construction workers.
+```
+**2/7** _(fact)_ · 113 chars
+```
+The word 'environment' is absent from the Federal Constitution. DOE can object but states can proceed regardless.
+```
+**3/7** _(fact)_ · 269 chars
+```
+Satellite forest-loss estimates far exceed official figures, and Johor's largest excision was carried out secretly 15,011 ha excised in 2014; state forestry couldn't justify it to auditors. Kedah logs Ulu Muda despite the federal ban; it supplies 80% of Penang's water.
+```
+**4/7** _(fact)_ · 145 chars
+```
+Land-related revenue makes up 50% to 90% of state revenue, ISIS Malaysia found, and federal conservation transfers hardly match what forests earn
+```
+**5/7** _(reframe)_ · 149 chars
+```
+This isn't development versus environment. It's a system where states profit from conversion and the people who die are never the people who approve.
+```
+**6/7** _(analogy)_ · 223 chars
+```
+Like a building code that only applies in the lobby. Each floor sets its own rules, and nobody checks the wiring. Federal environmental standards without state enforcement create a protection gap where disasters concentrate
+```
+**7/7** _(view — ONLY post with the link)_ · 183 chars
+```
+Either amend the Constitution to give DOE enforcement power, or make conservation more profitable than conversion through fiscal transfers
+
+https://thefourthangle.pages.dev/issue/1043
 ```
 
 ### Issue 0146 — Gig Workers Act 2025: Mandatory SOCSO Registration; EPF Retirement Still Outside
