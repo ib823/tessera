@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-10T14:14:42.079Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-10T16:14:21.809Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -372,7 +372,7 @@ https://thefourthangle.pages.dev/issue/2006
 
 ### Issue 2005 — MACC says a CEO took bribes to release payment, not to win the contract
 
-> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2005-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2005`
@@ -444,7 +444,7 @@ https://thefourthangle.pages.dev/issue/2002
 
 ### Issue 2000 — Article 49A's expulsion carve-out, blocked from court by the Societies Act
 
-> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2000-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2000`
@@ -634,7 +634,7 @@ https://thefourthangle.pages.dev/issue/1995
 
 ### Issue 1992 — Apex court releases courtroom audio after a dispute over what its bench said.
 
-> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1992-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1992`
@@ -778,7 +778,7 @@ https://thefourthangle.pages.dev/issue/1989
 
 ### Issue 1988 — Court of Appeal: no court can review an emergency call, issuance or refusal
 
-> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1988-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1988`
@@ -1040,7 +1040,7 @@ https://thefourthangle.pages.dev/issue/1972
 
 ### Issue 1971 — Shah Alam's forest corridor fell to a backdated gazette; courts never asked if it was lawful
 
-> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1971-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1971`
@@ -1070,40 +1070,6 @@ This isn't one government's hypocrisy. It's a structural failure where states pr
 Tie standing rules to gazette publication date, require replacement forest land, and hold a public inquiry before any reserve is excised
 
 https://thefourthangle.pages.dev/issue/1971
-```
-
-### Issue 1965 — US tariff reset after Supreme Court ruling leaves Malaysia worse off
-
-> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1965-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1965`
-
-**1/6** _(hook — attach image, NO link)_ · 142 chars
-```
-The US Supreme Court struck down Trump's IEEPA tariffs on 20 February. Within a month, Malaysia faced a new surcharge and a Section 301 probe.
-```
-**2/6** _(fact)_ · 153 chars
-```
-The Court ruled IEEPA does not authorise tariffs. Section 301 does: USTR may impose duties 'for such time as' it deems appropriate, with no maximum rate.
-```
-**3/6** _(fact)_ · 168 chars
-```
-Chips make up 68% of Malaysia's E&E exports to the US, and American firms operating here ship 65% of those chips, then-trade minister Tengku Zafrul said in August 2025.
-```
-**4/6** _(fact)_ · 92 chars
-```
-A forced-labour probe across 60 economies, Malaysia among them, hands the US a second front.
-```
-**5/6** _(reframe)_ · 124 chars
-```
-The court victory was a trap. IEEPA tariffs fell, and Section 301 duties, if imposed, carry no fixed time limit or rate cap.
-```
-**6/6** _(view — ONLY post with the link)_ · 207 chars
-```
-The vulnerability is real but leverage is underestimated. Malaysia lacks not options but political will to convert CPTPP, RCEP, and the NSSP into actual strategy.
-
-https://thefourthangle.pages.dev/issue/1965
 ```
 
 ### Issue 1963 — Data centres vs Johor's water: the curbs cite water, then spare AI centres
@@ -1532,7 +1498,7 @@ https://thefourthangle.pages.dev/issue/1445
 
 ### Issue 1325 — Maternal Citizenship Amendment Passed 2024; March 2025 Court Settlement Covered Pre-Amendment Cases
 
-> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1325-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1325`
@@ -1566,7 +1532,7 @@ https://thefourthangle.pages.dev/issue/1325
 
 ### Issue 1294 — Six States and Federal Territories Named in Legal Challenge Over Post-Indira Conversion Laws
 
-> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1294-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1294`
@@ -1600,7 +1566,7 @@ https://thefourthangle.pages.dev/issue/1294
 
 ### Issue 1292 — POCA Allows 2-Year Renewable Detention; Federal Court Voided Its Review Ban in 2022
 
-> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1292-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1292`
@@ -2569,6 +2535,39 @@ Registration serves the state and employers first. The test is whether the DPP b
 Whatever its political limits, the task now is making the DPP function as actual protection.
 
 https://thefourthangle.pages.dev/issue/1966
+```
+
+### Issue 1965 — US tariff reset after Supreme Court ruling leaves Malaysia worse off
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1965-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1965`
+
+**1/6** _(hook — attach image, NO link)_ · 142 chars
+```
+The US Supreme Court struck down Trump's IEEPA tariffs on 20 February. Within a month, Malaysia faced a new surcharge and a Section 301 probe.
+```
+**2/6** _(fact)_ · 153 chars
+```
+The Court ruled IEEPA does not authorise tariffs. Section 301 does: USTR may impose duties 'for such time as' it deems appropriate, with no maximum rate.
+```
+**3/6** _(fact)_ · 168 chars
+```
+Chips make up 68% of Malaysia's E&E exports to the US, and American firms operating here ship 65% of those chips, then-trade minister Tengku Zafrul said in August 2025.
+```
+**4/6** _(fact)_ · 92 chars
+```
+A forced-labour probe across 60 economies, Malaysia among them, hands the US a second front.
+```
+**5/6** _(reframe)_ · 124 chars
+```
+The court victory was a trap. IEEPA tariffs fell, and Section 301 duties, if imposed, carry no fixed time limit or rate cap.
+```
+**6/6** _(view — ONLY post with the link)_ · 207 chars
+```
+The vulnerability is real but leverage is underestimated. Malaysia lacks not options but political will to convert CPTPP, RCEP, and the NSSP into actual strategy.
+
+https://thefourthangle.pages.dev/issue/1965
 ```
 
 ### Issue 1961 — Ex-MACC Chief Probed by a System That Answers to Those Who Appointed Him
