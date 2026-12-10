@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-10T10:14:08.520Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-10T12:19:13.056Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -372,7 +372,7 @@ https://thefourthangle.pages.dev/issue/2006
 
 ### Issue 2005 — MACC says a CEO took bribes to release payment, not to win the contract
 
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2005-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2005`
@@ -444,7 +444,7 @@ https://thefourthangle.pages.dev/issue/2002
 
 ### Issue 2000 — Article 49A's expulsion carve-out, blocked from court by the Societies Act
 
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2000-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2000`
@@ -634,7 +634,7 @@ https://thefourthangle.pages.dev/issue/1995
 
 ### Issue 1992 — Apex court releases courtroom audio after a dispute over what its bench said.
 
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1992-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1992`
@@ -778,7 +778,7 @@ https://thefourthangle.pages.dev/issue/1989
 
 ### Issue 1988 — Court of Appeal: no court can review an emergency call, issuance or refusal
 
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1988-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1988`
@@ -966,44 +966,6 @@ Two pauses, two clocks. Putrajaya extends a 48-year delay the court called uncon
 https://thefourthangle.pages.dev/issue/1981
 ```
 
-### Issue 1978 — Court Filings Rose 63% in Four Years. The Chief Justice Has Named the Crisis.
-
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1978-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1978`
-
-**1/7** _(hook — attach image, NO link)_ · 135 chars
-```
-Criminal case filings across Malaysia's courts rose from 1.5 million in 2021 to 2.5 million by November 2025, a 63% jump in four years.
-```
-**2/7** _(fact)_ · 140 chars
-```
-Heidy Quah won her free-speech case in 2025. In February 2026 the Federal Court restored the law's words, but narrowed how they can be used.
-```
-**3/7** _(fact)_ · 135 chars
-```
-Federal Court April 2026: seven prisoners convicted as minors lost their bid to challenge indefinite detention. The youngest is now 27.
-```
-**4/7** _(fact)_ · 158 chars
-```
-The Chief Justice has named the crisis. He told judges to deliver judgments on time or take 'a dignified exit.' Through the June recess, registries stay open.
-```
-**5/7** _(reframe)_ · 97 chars
-```
-Justice delayed is justice denied. But delay is not random, and someone decides whose case waits.
-```
-**6/7** _(analogy)_ · 265 chars
-```
-Imagine a hospital that has nearly doubled its admissions but not its doctors. Some patients are seen quickly. Others wait through their illness. The ones seen first are not always the ones whose case is most urgent. Triage is itself a choice, and someone makes it.
-```
-**7/7** _(view — ONLY post with the link)_ · 205 chars
-```
-The Chief Justice has named the crisis and unveiled a 10-year reform plan. The harder test is whether the cases that get heard match the ones that most need to.
-
-https://thefourthangle.pages.dev/issue/1978
-```
-
 ### Issue 1975 — E-money transactions hit 6.4 billion in 2025; PIDM does not directly insure the balances
 
 > ⚡ **Reactive: topic is live in the radar** (rm30mil surplus forecast in sabah’s 2027 budget. the budget estimates of rm7.106 billion i). Post now, don't wait for a slot.
@@ -1078,7 +1040,7 @@ https://thefourthangle.pages.dev/issue/1972
 
 ### Issue 1971 — Shah Alam's forest corridor fell to a backdated gazette; courts never asked if it was lawful
 
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1971-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1971`
@@ -1286,74 +1248,6 @@ Like building a wall around a garden. The wall keeps competitors out, but it als
 700,000 jobs deserve an honest transition, not a price floor that cordons off the affordable segment.
 
 https://thefourthangle.pages.dev/issue/1957
-```
-
-### Issue 1954 — Civil servant WFH: fuel saver, workplace reform, or both?
-
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1954-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1954`
-
-**1/6** _(hook — attach image, NO link)_ · 229 chars
-```
-WFH for federal public servants was fine-tuned on 26 March, the day fuel quotas were also cut. The stated trigger is fuel conservation amid the Hormuz crisis. A PSD circular was issued by 2 April; implementation started 15 April.
-```
-**2/6** _(fact)_ · 248 chars
-```
-The circular excluded frontline workers by design: nurses, teachers, police. It covered officers in specified locations with a one-way commute of more than 8 km. The specified locations were Kuala Lumpur, Putrajaya, Selangor and the state capitals.
-```
-**3/6** _(fact)_ · 151 chars
-```
-Budget 2026 estimates federal emoluments at RM109.4B and retirement charges at RM42.8B. Malaysia had over 1.3 million civil servants in September 2025.
-```
-**4/6** _(fact)_ · 174 chars
-```
-The UK runs hybrid with attendance targets. Singapore's guidelines set a process for flexible-work requests. Malaysia's 2 April PSD circular set KPIs and SPOT-Me geolocation.
-```
-**5/6** _(reframe)_ · 178 chars
-```
-The question is no longer whether WFH was 'announced with no details'. It is whether the published rules will be enforced and whether output, not attendance, becomes the measure.
-```
-**6/6** _(view — ONLY post with the link)_ · 212 chars
-```
-Crisis-born reforms can stick if the rules outlast the crisis. The PSD circular is a real document; the test is whether departments measure output and publish results.
-
-https://thefourthangle.pages.dev/issue/1954
-```
-
-### Issue 1951 — Seven Ships, One Phone Call: Malaysia Off Iran's Safe List, Cleared by PM Direct Appeal
-
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1951-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1951`
-
-**1/6** _(hook — attach image, NO link)_ · 117 chars
-```
-Iran approved all seven Malaysian-company vessels after PM Anwar called Iran's president. Transit happened in stages.
-```
-**2/6** _(fact)_ · 102 chars
-```
-Malaysia is a CMF member on paper, but no RMN naval escort was required or deployed for these vessels.
-```
-**3/6** _(fact)_ · 266 chars
-```
-MOF's fuel-subsidy estimate rose from up to RM4 billion a month on 26 March to about RM7 billion on 15 April. Brent touched $126 on 30 April. Higher crude can raise Petronas revenue and add to fuel subsidy outlay simultaneously, depending on hedging and assumptions.
-```
-**4/6** _(fact)_ · 227 chars
-```
-Putrajaya was reported to stop accepting port-of-call applications from US warships during the episode. About 20,000 seafarers were reported trapped in the Persian Gulf at one point. Industry reporting cited a 90% traffic drop.
-```
-**5/6** _(reframe)_ · 153 chars
-```
-The question is not whether the ships got through. It is whether a trade-dependent nation can keep relying on personal calls when the next strait closes.
-```
-**6/6** _(view — ONLY post with the link)_ · 196 chars
-```
-Diplomacy worked here. CMF membership without operational presence, plus reliance on a direct PM call, are the structural features the episode exposed.
-
-https://thefourthangle.pages.dev/issue/1951
 ```
 
 ### Issue 1944 — RM2.27 Billion, 25 Charges, One Verdict, and the Reform Bill Still Unpassed
@@ -1638,7 +1532,7 @@ https://thefourthangle.pages.dev/issue/1445
 
 ### Issue 1325 — Maternal Citizenship Amendment Passed 2024; March 2025 Court Settlement Covered Pre-Amendment Cases
 
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1325-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1325`
@@ -1672,7 +1566,7 @@ https://thefourthangle.pages.dev/issue/1325
 
 ### Issue 1294 — Six States and Federal Territories Named in Legal Challenge Over Post-Indira Conversion Laws
 
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1294-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1294`
@@ -1706,7 +1600,7 @@ https://thefourthangle.pages.dev/issue/1294
 
 ### Issue 1292 — POCA Allows 2-Year Renewable Detention; Federal Court Voided Its Review Ban in 2022
 
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (us military base shooter appeals death sentence to supreme court. nidal hasan’s lawyers ap). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1292-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1292`
@@ -1740,40 +1634,6 @@ Like a registered-person watchlist decided by an appointed committee, with deten
 Judges, not legislators, reopened POCA detention to court review. Two-year renewable detention without trial remains the law.
 
 https://thefourthangle.pages.dev/issue/1292
-```
-
-### Issue 1265 — Article 15A Citizenship Applications: No Published Success Criteria, Documented Multi-Year Waits
-
-> ⚡ **Reactive: topic is live in the radar** (rosmah seeks to strike out prosecution’s appeal in federal court. federal court fixes apri). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1265-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1265`
-
-**1/6** _(hook — attach image, NO link)_ · 150 chars
-```
-Article 15A is a discretionary citizenship route used by stateless children. JPN publishes application conditions but no substantive success criteria.
-```
-**2/6** _(fact)_ · 135 chars
-```
-Article 15A grants federal-government discretion to register minors as citizens. The transparency question is the substantive criteria.
-```
-**3/6** _(fact)_ · 157 chars
-```
-The 2024 Constitution (Amendment) Bill fixes the maternal-citizenship gap and lowers Article 15A's age limit from 21 to 18, but leaves the discretion intact.
-```
-**4/6** _(fact)_ · 261 chars
-```
-SUHAKAM reports that stateless children face lack of identity documents, school-admission delays or denial, and high medical costs or denial of care. Malay Mail reported in 2019 that one Article 15A applicant won citizenship after more than a decade of waiting.
-```
-**5/6** _(reframe)_ · 158 chars
-```
-Citizenship granted by undocumented substantive discretion is not citizenship. It is favour. The fix is publishing success criteria, not amending the article.
-```
-**6/6** _(view — ONLY post with the link)_ · 220 chars
-```
-After the 2024 maternal-citizenship amendment, transparency on Article 15A discretion remains the next reform: published criteria, statutory deadlines, disaggregated outcomes.
-
-https://thefourthangle.pages.dev/issue/1265
 ```
 
 ### Issue 1241 — SOSMA: 6,892 Detained 2012–2025 by Official Count; Suaram Says 20–28% Freed Without Charge
@@ -1964,44 +1824,6 @@ Like a building code that only applies in the lobby. Each floor sets its own rul
 Either amend the Constitution to give DOE enforcement power, or make conservation more profitable than conversion through fiscal transfers
 
 https://thefourthangle.pages.dev/issue/1043
-```
-
-### Issue 0154 — LCS Programme: RM8.3B Spent by Jan 2026, First Ship in Sea Trials, Schedule 7 Years Late
-
-> ⚡ **Reactive: topic is live in the radar** (rosmah mohon batal rayuan pendakwaan di mahkamah persekutuan. mahkamah persekutuan menetap). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-0154-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 0154`
-
-**1/7** _(hook — attach image, NO link)_ · 263 chars
-```
-About RM8.3 billion spent. Zero ships delivered to the Royal Malaysian Navy. The first vessel is in sea trials. LCS programme: awarded 2011, contract signed July 2014, first delivery due 2019. Original contract RM9.13B for 6 ships, revised to RM11.2B for 5 ships.
-```
-**2/7** _(fact)_ · 98 chars
-```
-PAC identified RM1.4B in cost overruns and allocations used for purposes other than the LCS works.
-```
-**3/7** _(fact)_ · 128 chars
-```
-MACC sent investigation papers to the AGC in August 2022. The former BNS managing director was charged with CBT involving RM21M.
-```
-**4/7** _(fact)_ · 260 chars
-```
-PAC and audit findings carry serious defence and maritime-enforcement implications. Patrol relies on MMEA, RMN assets and Op Naga. AG reporting cited 89 Chinese-vessel incursions from 2016-2019. The LCS shortfall is one input into a broader capability picture.
-```
-**5/7** _(reframe)_ · 159 chars
-```
-The question is no longer whether RM8.3B bought ships. It is whether the revised contract, new payment terms and trial timeline will close the gap they opened.
-```
-**6/7** _(analogy)_ · 252 chars
-```
-Like paying a builder RM6B against a RM9B contract, finding partial hulls instead of a delivered fleet, and renegotiating with the same builder. Independent oversight came from PAC, the National Audit Department, MACC and auditors, not from BNS itself.
-```
-**7/7** _(view — ONLY post with the link)_ · 209 chars
-```
-Oversight did happen: PAC reports, declassification, a CBT charge that ended in a DNAA, a contract restructure. The unresolved test is delivery, now due April 2027.
-
-https://thefourthangle.pages.dev/issue/0154
 ```
 
 ### Issue 2023 — Japan plans CO2 storage off Malaysia; 10 years or more after closure, the Government takes over
@@ -2465,6 +2287,43 @@ RM31.3B recovered is real. Reading 74.5% as a scandal nearly settled outruns wha
 https://thefourthangle.pages.dev/issue/1979
 ```
 
+### Issue 1978 — Court Filings Rose 63% in Four Years. The Chief Justice Has Named the Crisis.
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1978-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1978`
+
+**1/7** _(hook — attach image, NO link)_ · 135 chars
+```
+Criminal case filings across Malaysia's courts rose from 1.5 million in 2021 to 2.5 million by November 2025, a 63% jump in four years.
+```
+**2/7** _(fact)_ · 140 chars
+```
+Heidy Quah won her free-speech case in 2025. In February 2026 the Federal Court restored the law's words, but narrowed how they can be used.
+```
+**3/7** _(fact)_ · 135 chars
+```
+Federal Court April 2026: seven prisoners convicted as minors lost their bid to challenge indefinite detention. The youngest is now 27.
+```
+**4/7** _(fact)_ · 158 chars
+```
+The Chief Justice has named the crisis. He told judges to deliver judgments on time or take 'a dignified exit.' Through the June recess, registries stay open.
+```
+**5/7** _(reframe)_ · 97 chars
+```
+Justice delayed is justice denied. But delay is not random, and someone decides whose case waits.
+```
+**6/7** _(analogy)_ · 265 chars
+```
+Imagine a hospital that has nearly doubled its admissions but not its doctors. Some patients are seen quickly. Others wait through their illness. The ones seen first are not always the ones whose case is most urgent. Triage is itself a choice, and someone makes it.
+```
+**7/7** _(view — ONLY post with the link)_ · 205 chars
+```
+The Chief Justice has named the crisis and unveiled a 10-year reform plan. The harder test is whether the cases that get heard match the ones that most need to.
+
+https://thefourthangle.pages.dev/issue/1978
+```
+
 ### Issue 1977 — Johor Voted 40-16 to Add Five Appointed Assemblymen After Legal Adviser Said No
 
 - **Status:** PENDING
@@ -2881,6 +2740,39 @@ Symbolic austerity is real signalling, but small in fiscal terms. A durable answ
 https://thefourthangle.pages.dev/issue/1955
 ```
 
+### Issue 1954 — Civil servant WFH: fuel saver, workplace reform, or both?
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1954-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1954`
+
+**1/6** _(hook — attach image, NO link)_ · 229 chars
+```
+WFH for federal public servants was fine-tuned on 26 March, the day fuel quotas were also cut. The stated trigger is fuel conservation amid the Hormuz crisis. A PSD circular was issued by 2 April; implementation started 15 April.
+```
+**2/6** _(fact)_ · 248 chars
+```
+The circular excluded frontline workers by design: nurses, teachers, police. It covered officers in specified locations with a one-way commute of more than 8 km. The specified locations were Kuala Lumpur, Putrajaya, Selangor and the state capitals.
+```
+**3/6** _(fact)_ · 151 chars
+```
+Budget 2026 estimates federal emoluments at RM109.4B and retirement charges at RM42.8B. Malaysia had over 1.3 million civil servants in September 2025.
+```
+**4/6** _(fact)_ · 174 chars
+```
+The UK runs hybrid with attendance targets. Singapore's guidelines set a process for flexible-work requests. Malaysia's 2 April PSD circular set KPIs and SPOT-Me geolocation.
+```
+**5/6** _(reframe)_ · 178 chars
+```
+The question is no longer whether WFH was 'announced with no details'. It is whether the published rules will be enforced and whether output, not attendance, becomes the measure.
+```
+**6/6** _(view — ONLY post with the link)_ · 212 chars
+```
+Crisis-born reforms can stick if the rules outlast the crisis. The PSD circular is a real document; the test is whether departments measure output and publish results.
+
+https://thefourthangle.pages.dev/issue/1954
+```
+
 ### Issue 1953 — April Vegetable Prices: Farmers Warn 30-50% Hikes as Fertiliser Costs Climb
 
 - **Status:** PENDING
@@ -2945,6 +2837,39 @@ The question is not whether 90% escaped the cut. It is whether even a temporary 
 A quota cut without published targeting methodology, a transitional package or an alternatives plan rests on assertion. Show the arithmetic before the price changes.
 
 https://thefourthangle.pages.dev/issue/1952
+```
+
+### Issue 1951 — Seven Ships, One Phone Call: Malaysia Off Iran's Safe List, Cleared by PM Direct Appeal
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1951-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1951`
+
+**1/6** _(hook — attach image, NO link)_ · 117 chars
+```
+Iran approved all seven Malaysian-company vessels after PM Anwar called Iran's president. Transit happened in stages.
+```
+**2/6** _(fact)_ · 102 chars
+```
+Malaysia is a CMF member on paper, but no RMN naval escort was required or deployed for these vessels.
+```
+**3/6** _(fact)_ · 266 chars
+```
+MOF's fuel-subsidy estimate rose from up to RM4 billion a month on 26 March to about RM7 billion on 15 April. Brent touched $126 on 30 April. Higher crude can raise Petronas revenue and add to fuel subsidy outlay simultaneously, depending on hedging and assumptions.
+```
+**4/6** _(fact)_ · 227 chars
+```
+Putrajaya was reported to stop accepting port-of-call applications from US warships during the episode. About 20,000 seafarers were reported trapped in the Persian Gulf at one point. Industry reporting cited a 90% traffic drop.
+```
+**5/6** _(reframe)_ · 153 chars
+```
+The question is not whether the ships got through. It is whether a trade-dependent nation can keep relying on personal calls when the next strait closes.
+```
+**6/6** _(view — ONLY post with the link)_ · 196 chars
+```
+Diplomacy worked here. CMF membership without operational presence, plus reliance on a direct PM call, are the structural features the episode exposed.
+
+https://thefourthangle.pages.dev/issue/1951
 ```
 
 ### Issue 1871 — Lahad Datu at 13: no kidnappings since 2020, but ESSCOM's island base stalled at 41%
@@ -3091,6 +3016,39 @@ Wider Employment Act coverage is necessary but not sufficient. The 2025 TIP asks
 https://thefourthangle.pages.dev/issue/1267
 ```
 
+### Issue 1265 — Article 15A Citizenship Applications: No Published Success Criteria, Documented Multi-Year Waits
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1265-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1265`
+
+**1/6** _(hook — attach image, NO link)_ · 150 chars
+```
+Article 15A is a discretionary citizenship route used by stateless children. JPN publishes application conditions but no substantive success criteria.
+```
+**2/6** _(fact)_ · 135 chars
+```
+Article 15A grants federal-government discretion to register minors as citizens. The transparency question is the substantive criteria.
+```
+**3/6** _(fact)_ · 157 chars
+```
+The 2024 Constitution (Amendment) Bill fixes the maternal-citizenship gap and lowers Article 15A's age limit from 21 to 18, but leaves the discretion intact.
+```
+**4/6** _(fact)_ · 261 chars
+```
+SUHAKAM reports that stateless children face lack of identity documents, school-admission delays or denial, and high medical costs or denial of care. Malay Mail reported in 2019 that one Article 15A applicant won citizenship after more than a decade of waiting.
+```
+**5/6** _(reframe)_ · 158 chars
+```
+Citizenship granted by undocumented substantive discretion is not citizenship. It is favour. The fix is publishing success criteria, not amending the article.
+```
+**6/6** _(view — ONLY post with the link)_ · 220 chars
+```
+After the 2024 maternal-citizenship amendment, transparency on Article 15A discretion remains the next reform: published criteria, statutory deadlines, disaggregated outcomes.
+
+https://thefourthangle.pages.dev/issue/1265
+```
+
 ### Issue 1247 — Sabah Statelessness: 500,000 to 1 Million People by a 2022 Estimate; No Official Count
 
 - **Status:** PENDING
@@ -3229,6 +3187,43 @@ Like adding seatbelts but skipping the crumple zone. The cheapest accident prote
 Phase 1 made platforms collect SOCSO deductions. Budget 2027 answered retirement only with voluntary EPF matching for drivers; mandatory coverage remains the open question.
 
 https://thefourthangle.pages.dev/issue/1128
+```
+
+### Issue 0154 — LCS Programme: RM8.3B Spent by Jan 2026, First Ship in Sea Trials, Schedule 7 Years Late
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-0154-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 0154`
+
+**1/7** _(hook — attach image, NO link)_ · 263 chars
+```
+About RM8.3 billion spent. Zero ships delivered to the Royal Malaysian Navy. The first vessel is in sea trials. LCS programme: awarded 2011, contract signed July 2014, first delivery due 2019. Original contract RM9.13B for 6 ships, revised to RM11.2B for 5 ships.
+```
+**2/7** _(fact)_ · 98 chars
+```
+PAC identified RM1.4B in cost overruns and allocations used for purposes other than the LCS works.
+```
+**3/7** _(fact)_ · 128 chars
+```
+MACC sent investigation papers to the AGC in August 2022. The former BNS managing director was charged with CBT involving RM21M.
+```
+**4/7** _(fact)_ · 260 chars
+```
+PAC and audit findings carry serious defence and maritime-enforcement implications. Patrol relies on MMEA, RMN assets and Op Naga. AG reporting cited 89 Chinese-vessel incursions from 2016-2019. The LCS shortfall is one input into a broader capability picture.
+```
+**5/7** _(reframe)_ · 159 chars
+```
+The question is no longer whether RM8.3B bought ships. It is whether the revised contract, new payment terms and trial timeline will close the gap they opened.
+```
+**6/7** _(analogy)_ · 252 chars
+```
+Like paying a builder RM6B against a RM9B contract, finding partial hulls instead of a delivered fleet, and renegotiating with the same builder. Independent oversight came from PAC, the National Audit Department, MACC and auditors, not from BNS itself.
+```
+**7/7** _(view — ONLY post with the link)_ · 209 chars
+```
+Oversight did happen: PAC reports, declassification, a CBT charge that ended in a DNAA, a contract restructure. The unresolved test is delivery, now due April 2027.
+
+https://thefourthangle.pages.dev/issue/0154
 ```
 
 ### Issue 0146 — Gig Workers Act 2025: Mandatory SOCSO Registration; EPF Retirement Still Outside
