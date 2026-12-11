@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-11T08:16:20.330Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-11T10:13:49.046Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -1320,7 +1320,7 @@ https://thefourthangle.pages.dev/issue/1867
 
 ### Issue 1805 — LCS Cost RM11.22 Billion; Maharaja Lela First Sea-Going Jan 2026, Programme Cut 6 to 5
 
-> ⚡ **Reactive: topic is live in the radar** (sabah tables record rm7.1b budget for 2027, projects rm30m surplus. kota kinabalu, dec 4 —). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rm30mil surplus forecast in sabah’s 2027 budget. the budget estimates of rm7.106 billion i). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1805-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1805`
@@ -1354,7 +1354,7 @@ https://thefourthangle.pages.dev/issue/1805
 
 ### Issue 1751 — MRT3 Circle Line: Budget 2023 Targets ~RM45B Total, Down from RM68B in 2018
 
-> ⚡ **Reactive: topic is live in the radar** (sabah tables record rm7.1b budget for 2027, projects rm30m surplus. kota kinabalu, dec 4 —). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rm30mil surplus forecast in sabah’s 2027 budget. the budget estimates of rm7.106 billion i). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1751-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1751`
@@ -1718,7 +1718,7 @@ https://thefourthangle.pages.dev/issue/1190
 
 ### Issue 1102 — Subsidy Rationalisation Savings Cited at ~RM15.5B by Budget 2026; Delivery Audit Still Limited
 
-> ⚡ **Reactive: topic is live in the radar** (sabah tables record rm7.1b budget for 2027, projects rm30m surplus. kota kinabalu, dec 4 —). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (rm30mil surplus forecast in sabah’s 2027 budget. the budget estimates of rm7.106 billion i). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1102-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1102`
