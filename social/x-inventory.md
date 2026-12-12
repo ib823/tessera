@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-12T06:18:39.247Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-12T08:15:59.833Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -1110,38 +1110,38 @@ The ambition is not wrong. The filter is. Judge each centre by the water and pow
 https://thefourthangle.pages.dev/issue/1963
 ```
 
-### Issue 1962 — Generals charged at last; MACC's procurement probe spans 4,600-plus projects
+### Issue 1961 — Ex-MACC Chief Probed by a System That Answers to Those Who Appointed Him
 
-> ⚡ **Reactive: topic is live in the radar** (us army prepares to execute fort hood shooter nidal hasan. the us army is preparing to exe). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (auditors flag ‘significant doubt’ over spicejet’s survival. the disclaimer accompanied new). Post now, don't wait for a slot.
 - **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1962-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1962`
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1961-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1961`
 
-**1/6** _(hook — attach image, NO link)_ · 152 chars
+**1/6** _(hook — attach image, NO link)_ · 270 chars
 ```
-Two former military chiefs were charged with corruption in January 2026. Both pleaded not guilty. The bigger test is the procurement system around them.
+Malaysia's anticorruption chief was investigated in office by a system that answers to those who appointed him Bloomberg alleged Azam Baki colluded with businessmen. He sued it for RM100M over a report on his shareholdings. Abdul Halim Aman succeeded him on 13 May 2026.
 ```
-**2/6** _(fact)_ · 248 chars
+**2/6** _(fact)_ · 100 chars
 ```
-A suspected 26-firm cartel allegedly bribed senior officers for military contracts, GlobalPost reported in January 2026. MACC is examining 158 projects above RM500,000 and more than 4,500 smaller ones. By 30 January the probe had led to 23 arrests.
+The MACC Act sets up three oversight bodies. None of them can criminally investigate the MACC chief.
 ```
-**3/6** _(fact)_ · 263 chars
+**3/6** _(fact)_ · 242 chars
 ```
-The LCS warship scandal's CBT case against a former navy chief ended in a DNAA in March 2025. Ten months later, a suspected 26-firm cartel surfaced. A Kuala Lumpur Sessions Court found Ahmad Ramli Nor unfit for trial on three CBT counts involving RM21.08 million.
+A minister publicly called for an RCI on 24 February. Three days later, the PM put the decision off until the probe into Azam ends. Under the MACC Act 2009, the PM advises on who heads MACC. His Cabinet also decides whether an RCI goes ahead.
 ```
-**4/6** _(fact)_ · 232 chars
+**4/6** _(fact)_ · 230 chars
 ```
-Opening Parliament on 19 January 2026, the King warned of a wider hunt for the corrupt: 'I will continue to hunt you down.' The first general was charged three days later. Each charge remains an allegation until a court rules on it.
+MACC chief Azam Baki estimated in May 2024 that corruption cost Malaysia about RM277 billion over five years. CPI improved to 54th before the Bloomberg revelations. The RM100M suit signals investigating corruption carries a price.
 ```
-**5/6** _(reframe)_ · 157 chars
+**5/6** _(reframe)_ · 159 chars
 ```
-Two prosecutions test two men. A suspected 26-firm cartel tests the procurement system itself. The LCS case, ended by a DNAA, shows how such tests can stall.
+The question is not whether Azam Baki is guilty. It is whether any institution can answer that independently when every government has chosen not to build one.
 ```
-**6/6** _(view — ONLY post with the link)_ · 181 chars
+**6/6** _(view — ONLY post with the link)_ · 187 chars
 ```
-The charges matter. But soldiers deserve more than the trial of two generals. They deserve a procurement system that cannot be captured.
+The fix is a permanent independent oversight body for MACC. But that requires a government to surrender power over its own watchdog. None has.
 
-https://thefourthangle.pages.dev/issue/1962
+https://thefourthangle.pages.dev/issue/1961
 ```
 
 ### Issue 1958 — One Death, Six Proposals, Thin Data: Malaysia's Drunk Driving Blind Spot
@@ -1422,6 +1422,44 @@ Like a discount run by a retailer instead of a government voucher: the same hous
 If the discount is a national priority, the fairer debate is whether to fund it from revenue. Industry-run cross-subsidies hide costs and complicate reform.
 
 https://thefourthangle.pages.dev/issue/1625
+```
+
+### Issue 1445 — Medical Tourism Hit RM2.72B in 2024; 2030 Target RM12B, Public Specialist Shortages Persist
+
+> ⚡ **Reactive: topic is live in the radar** (auditors flag ‘significant doubt’ over spicejet’s survival. the disclaimer accompanied new). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1445-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1445`
+
+**1/7** _(hook — attach image, NO link)_ · 268 chars
+```
+Medical tourism earned RM2.72 billion in 2024, targeting RM12 billion by 2030, while public hospitals continue to face specialist shortages. MHTC: 1.6 million healthcare travellers in 2024, about 1.85 million in 2025. The RM12B 2030 target is about 4× the 2024 actual.
+```
+**2/7** _(fact)_ · 230 chars
+```
+MHTC named Island Hospital Penang its first Flagship Medical Tourism Hospital (FMTH) on 9 December 2025. The other finalists, Institut Jantung Negara, Mahkota Medical Centre and Subang Jaya Medical Centre, received special awards.
+```
+**3/7** _(fact)_ · 129 chars
+```
+Scaling medical tourism 4× by 2030 raises a workforce-planning question: where the additional specialist capacity will come from.
+```
+**4/7** _(fact)_ · 233 chars
+```
+Some jurisdictions use cross-subsidy rules. In India's Maharashtra state, charitable hospitals can be directed to keep 10% of beds free for indigent patients. In Malaysia, private hospitals took 95% of 2025 healthcare-travel revenue.
+```
+**5/7** _(reframe)_ · 161 chars
+```
+The growth story is real. The open structural question is whether specialist supply expands fast enough that public-sector waits do not lengthen as exports rise.
+```
+**6/7** _(analogy)_ · 136 chars
+```
+Like a restaurant that serves tourists a five-course meal while the kitchen staff eat leftovers: same building, different service tiers.
+```
+**7/7** _(view — ONLY post with the link)_ · 203 chars
+```
+Medical tourism is a legitimate export. The reform proposal: expand specialist supply alongside it, and consider local cross-subsidy at high-volume hospitals.
+
+https://thefourthangle.pages.dev/issue/1445
 ```
 
 ### Issue 1325 — Maternal Citizenship Amendment Passed 2024; March 2025 Court Settlement Covered Pre-Amendment Cases
@@ -2498,37 +2536,37 @@ The vulnerability is real but leverage is underestimated. Malaysia lacks not opt
 https://thefourthangle.pages.dev/issue/1965
 ```
 
-### Issue 1961 — Ex-MACC Chief Probed by a System That Answers to Those Who Appointed Him
+### Issue 1962 — Generals charged at last; MACC's procurement probe spans 4,600-plus projects
 
 - **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1961-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1961`
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1962-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1962`
 
-**1/6** _(hook — attach image, NO link)_ · 270 chars
+**1/6** _(hook — attach image, NO link)_ · 152 chars
 ```
-Malaysia's anticorruption chief was investigated in office by a system that answers to those who appointed him Bloomberg alleged Azam Baki colluded with businessmen. He sued it for RM100M over a report on his shareholdings. Abdul Halim Aman succeeded him on 13 May 2026.
+Two former military chiefs were charged with corruption in January 2026. Both pleaded not guilty. The bigger test is the procurement system around them.
 ```
-**2/6** _(fact)_ · 100 chars
+**2/6** _(fact)_ · 248 chars
 ```
-The MACC Act sets up three oversight bodies. None of them can criminally investigate the MACC chief.
+A suspected 26-firm cartel allegedly bribed senior officers for military contracts, GlobalPost reported in January 2026. MACC is examining 158 projects above RM500,000 and more than 4,500 smaller ones. By 30 January the probe had led to 23 arrests.
 ```
-**3/6** _(fact)_ · 242 chars
+**3/6** _(fact)_ · 263 chars
 ```
-A minister publicly called for an RCI on 24 February. Three days later, the PM put the decision off until the probe into Azam ends. Under the MACC Act 2009, the PM advises on who heads MACC. His Cabinet also decides whether an RCI goes ahead.
+The LCS warship scandal's CBT case against a former navy chief ended in a DNAA in March 2025. Ten months later, a suspected 26-firm cartel surfaced. A Kuala Lumpur Sessions Court found Ahmad Ramli Nor unfit for trial on three CBT counts involving RM21.08 million.
 ```
-**4/6** _(fact)_ · 230 chars
+**4/6** _(fact)_ · 232 chars
 ```
-MACC chief Azam Baki estimated in May 2024 that corruption cost Malaysia about RM277 billion over five years. CPI improved to 54th before the Bloomberg revelations. The RM100M suit signals investigating corruption carries a price.
+Opening Parliament on 19 January 2026, the King warned of a wider hunt for the corrupt: 'I will continue to hunt you down.' The first general was charged three days later. Each charge remains an allegation until a court rules on it.
 ```
-**5/6** _(reframe)_ · 159 chars
+**5/6** _(reframe)_ · 157 chars
 ```
-The question is not whether Azam Baki is guilty. It is whether any institution can answer that independently when every government has chosen not to build one.
+Two prosecutions test two men. A suspected 26-firm cartel tests the procurement system itself. The LCS case, ended by a DNAA, shows how such tests can stall.
 ```
-**6/6** _(view — ONLY post with the link)_ · 187 chars
+**6/6** _(view — ONLY post with the link)_ · 181 chars
 ```
-The fix is a permanent independent oversight body for MACC. But that requires a government to surrender power over its own watchdog. None has.
+The charges matter. But soldiers deserve more than the trial of two generals. They deserve a procurement system that cannot be captured.
 
-https://thefourthangle.pages.dev/issue/1961
+https://thefourthangle.pages.dev/issue/1962
 ```
 
 ### Issue 1960 — Temple Demolished on Private Land: Property Right or Religious Hate Crime?
@@ -2900,43 +2938,6 @@ Like asking a country to choose between two rooms in a house that has 15. The bi
 The constitution already accommodates Islamic law within limits. The real debate is the scope of dual jurisdiction, and who decides where the line falls.
 
 https://thefourthangle.pages.dev/issue/1618
-```
-
-### Issue 1445 — Medical Tourism Hit RM2.72B in 2024; 2030 Target RM12B, Public Specialist Shortages Persist
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1445-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1445`
-
-**1/7** _(hook — attach image, NO link)_ · 268 chars
-```
-Medical tourism earned RM2.72 billion in 2024, targeting RM12 billion by 2030, while public hospitals continue to face specialist shortages. MHTC: 1.6 million healthcare travellers in 2024, about 1.85 million in 2025. The RM12B 2030 target is about 4× the 2024 actual.
-```
-**2/7** _(fact)_ · 230 chars
-```
-MHTC named Island Hospital Penang its first Flagship Medical Tourism Hospital (FMTH) on 9 December 2025. The other finalists, Institut Jantung Negara, Mahkota Medical Centre and Subang Jaya Medical Centre, received special awards.
-```
-**3/7** _(fact)_ · 129 chars
-```
-Scaling medical tourism 4× by 2030 raises a workforce-planning question: where the additional specialist capacity will come from.
-```
-**4/7** _(fact)_ · 233 chars
-```
-Some jurisdictions use cross-subsidy rules. In India's Maharashtra state, charitable hospitals can be directed to keep 10% of beds free for indigent patients. In Malaysia, private hospitals took 95% of 2025 healthcare-travel revenue.
-```
-**5/7** _(reframe)_ · 161 chars
-```
-The growth story is real. The open structural question is whether specialist supply expands fast enough that public-sector waits do not lengthen as exports rise.
-```
-**6/7** _(analogy)_ · 136 chars
-```
-Like a restaurant that serves tourists a five-course meal while the kitchen staff eat leftovers: same building, different service tiers.
-```
-**7/7** _(view — ONLY post with the link)_ · 203 chars
-```
-Medical tourism is a legitimate export. The reform proposal: expand specialist supply alongside it, and consider local cross-subsidy at high-volume hospitals.
-
-https://thefourthangle.pages.dev/issue/1445
 ```
 
 ### Issue 1298 — SOSMA Renewal Cycles: Section 4(11) Requires 5-Year Parliamentary Review of Section 4(5) Detention
