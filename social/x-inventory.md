@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-15T02:17:51.091Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-15T04:15:41.213Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -334,7 +334,7 @@ https://thefourthangle.pages.dev/issue/2006
 
 ### Issue 2005 — MACC says a CEO took bribes to release payment, not to win the contract
 
-> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putraja). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2005-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2005`
@@ -406,7 +406,7 @@ https://thefourthangle.pages.dev/issue/2002
 
 ### Issue 2000 — Article 49A's expulsion carve-out, blocked from court by the Societies Act
 
-> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2000-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2000`
@@ -520,7 +520,7 @@ https://thefourthangle.pages.dev/issue/1996
 
 ### Issue 1992 — Apex court releases courtroom audio after a dispute over what its bench said.
 
-> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putraja). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1992-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1992`
@@ -664,7 +664,7 @@ https://thefourthangle.pages.dev/issue/1989
 
 ### Issue 1988 — Court of Appeal: no court can review an emergency call, issuance or refusal
 
-> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1988-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1988`
@@ -702,7 +702,7 @@ https://thefourthangle.pages.dev/issue/1988
 
 ### Issue 1981 — Sabah paused a federal rollout. Federal courts paused Sabah's 40% payout.
 
-> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putraja). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1981-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1981`
@@ -846,7 +846,7 @@ https://thefourthangle.pages.dev/issue/1972
 
 ### Issue 1971 — Shah Alam's forest corridor fell to a backdated gazette; courts never asked if it was lawful
 
-> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1971-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1971`
@@ -1018,40 +1018,6 @@ Malaysia has the rails. The next decade is about whether consumer protection cat
 https://thefourthangle.pages.dev/issue/1887
 ```
 
-### Issue 1626 — The Phrase 'Social Contract' Is Not in the Federal Constitution; Parties Read It Differently
-
-> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1626-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1626`
-
-**1/6** _(hook — attach image, NO link)_ · 260 chars
-```
-Major political actors invoke 'the social contract'. The phrase itself is not in the Federal Constitution, and its substance is contested. Different actors emphasise different constitutional provisions when discussing the concept, producing competing readings.
-```
-**2/6** _(fact)_ · 133 chars
-```
-The phrase 'social contract' does not appear in the Federal Constitution. It is invoked as a political idea, not a textual provision.
-```
-**3/6** _(fact)_ · 265 chars
-```
-UMNO framing centres on Article 153 (special position of Malays and Borneo natives) and the constitutional position of the Malay rulers. DAP statements emphasise Article 8 equality while also stating it upholds Article 153. The same text supports multiple readings.
-```
-**4/6** _(fact)_ · 163 chars
-```
-The Reid Commission's 1957 report records constitutional compromises and recommendations on citizenship, language, religion and the special position of the Malays.
-```
-**5/6** _(reframe)_ · 155 chars
-```
-A foundational concept that different parties read differently is not a fixed text. It is a constitutional narrative that each side reads against the text.
-```
-**6/6** _(view — ONLY post with the link)_ · 207 chars
-```
-Malaysia has had this conversation in fragments. A more honest framing is which constitutional provisions are being read together, and which are being read apart.
-
-https://thefourthangle.pages.dev/issue/1626
-```
-
 ### Issue 1625 — Bumiputera Property Discount: A Cross-Subsidy Industry Calls Out, Not a Budget Line
 
 > ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
@@ -1092,7 +1058,7 @@ https://thefourthangle.pages.dev/issue/1625
 
 ### Issue 1325 — Maternal Citizenship Amendment Passed 2024; March 2025 Court Settlement Covered Pre-Amendment Cases
 
-> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1325-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1325`
@@ -1126,7 +1092,7 @@ https://thefourthangle.pages.dev/issue/1325
 
 ### Issue 1294 — Six States and Federal Territories Named in Legal Challenge Over Post-Indira Conversion Laws
 
-> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1294-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1294`
@@ -1160,7 +1126,7 @@ https://thefourthangle.pages.dev/issue/1294
 
 ### Issue 1292 — POCA Allows 2-Year Renewable Detention; Federal Court Voided Its Review Ban in 2022
 
-> ⚡ **Reactive: topic is live in the radar** (federal court to expedite naimah’s constitutional challenge. bench wants an early hearing ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putraja). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1292-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1292`
@@ -2850,6 +2816,39 @@ The story is not 'budget ballooning'. The open question is whether the Budget 20
 Reducing the headline target does not eliminate cost-overrun risk. The test is whether construction from 2027 onwards stays close to the RM45 billion target.
 
 https://thefourthangle.pages.dev/issue/1751
+```
+
+### Issue 1626 — The Phrase 'Social Contract' Is Not in the Federal Constitution; Parties Read It Differently
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1626-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1626`
+
+**1/6** _(hook — attach image, NO link)_ · 260 chars
+```
+Major political actors invoke 'the social contract'. The phrase itself is not in the Federal Constitution, and its substance is contested. Different actors emphasise different constitutional provisions when discussing the concept, producing competing readings.
+```
+**2/6** _(fact)_ · 133 chars
+```
+The phrase 'social contract' does not appear in the Federal Constitution. It is invoked as a political idea, not a textual provision.
+```
+**3/6** _(fact)_ · 265 chars
+```
+UMNO framing centres on Article 153 (special position of Malays and Borneo natives) and the constitutional position of the Malay rulers. DAP statements emphasise Article 8 equality while also stating it upholds Article 153. The same text supports multiple readings.
+```
+**4/6** _(fact)_ · 163 chars
+```
+The Reid Commission's 1957 report records constitutional compromises and recommendations on citizenship, language, religion and the special position of the Malays.
+```
+**5/6** _(reframe)_ · 155 chars
+```
+A foundational concept that different parties read differently is not a fixed text. It is a constitutional narrative that each side reads against the text.
+```
+**6/6** _(view — ONLY post with the link)_ · 207 chars
+```
+Malaysia has had this conversation in fragments. A more honest framing is which constitutional provisions are being read together, and which are being read apart.
+
+https://thefourthangle.pages.dev/issue/1626
 ```
 
 ### Issue 1618 — Islamic-State Debate Returns as PAS Anchors PN State Governments in Northern Malaysia

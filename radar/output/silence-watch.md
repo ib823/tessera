@@ -1,6 +1,6 @@
 # Radar — Silence Watch
 
-Scan: 2026-12-15 02:17 UTC. Queue size: 378. Accumulated picks: 25. Fresh picks: 15.
+Scan: 2026-12-15 04:15 UTC. Queue size: 377. Accumulated picks: 25. Fresh picks: 15.
 
 Structurally important events sitting in the radar queue with
 unexpectedly low coverage. Already-published topics and in-flight
@@ -31,7 +31,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.699 (silence=0.98 × importance=0.71, no age weighting)
 
-- **Age in queue:** 5.8 days (source date: 2026-12-09, first seen: 2026-12-09)
+- **Age in queue:** 5.9 days (source date: 2026-12-09, first seen: 2026-12-09)
 
 - **Coverage:** 40 news, 8 social — pattern: _below-expected coverage_
 
@@ -53,7 +53,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.656 (silence=0.99 × importance=0.67, no age weighting)
 
-- **Age in queue:** 5.8 days (source date: 2026-12-09, first seen: 2026-12-09)
+- **Age in queue:** 5.9 days (source date: 2026-12-09, first seen: 2026-12-09)
 
 - **Coverage:** 27 news, 3 social — pattern: _below-expected coverage_
 
@@ -64,7 +64,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.656 (silence=0.99 × importance=0.67, no age weighting)
 
-- **Age in queue:** 5.4 days (source date: 2026-12-09, first seen: 2026-12-09)
+- **Age in queue:** 5.5 days (source date: 2026-12-09, first seen: 2026-12-09)
 
 - **Coverage:** 27 news, 4 social — pattern: _below-expected coverage_
 
@@ -75,7 +75,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.640 (silence=1.00 × importance=0.64, no age weighting)
 
-- **Age in queue:** 6.0 days (source date: 2026-12-09, first seen: 2026-12-09)
+- **Age in queue:** 6.1 days (source date: 2026-12-09, first seen: 2026-12-09)
 
 - **Coverage:** 5 news, 3 social — pattern: _below-expected coverage_
 
@@ -86,7 +86,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.625 (silence=0.98 × importance=0.64, no age weighting)
 
-- **Age in queue:** 0.6 days (source date: 2026-12-14, first seen: 2026-12-14)
+- **Age in queue:** 0.7 days (source date: 2026-12-14, first seen: 2026-12-14)
 
 - **Coverage:** 34 news, 9 social — pattern: _below-expected coverage_
 
@@ -97,7 +97,7 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.624 (silence=0.98 × importance=0.64, no age weighting)
 
-- **Age in queue:** 5.7 days (source date: 2026-12-09, first seen: 2026-12-09)
+- **Age in queue:** 5.8 days (source date: 2026-12-09, first seen: 2026-12-09)
 
 - **Coverage:** 18 news, 11 social — pattern: _below-expected coverage_
 
@@ -108,88 +108,88 @@ developed, and the develop list drifts into old news.
 
 - **Fresh score:** 0.612 (silence=1.00 × importance=0.61, no age weighting)
 
-- **Age in queue:** 5.6 days (source date: 2026-12-09, first seen: 2026-12-09)
+- **Age in queue:** 5.7 days (source date: 2026-12-09, first seen: 2026-12-09)
 
 - **Coverage:** 4 news, 2 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** economic, political
 
 
-### F9. federal court to expedite naimah’s constitutional challenge. bench wants an early hearing of questions on m...
-
-- **Fresh score:** 0.611 (silence=0.99 × importance=0.61, no age weighting)
-
-- **Age in queue:** 6.9 days (source date: 2026-12-08, first seen: 2026-12-08)
-
-- **Coverage:** 5 news, 3 social — pattern: _below-expected coverage_
-
-- **Dimensions at risk:** institutional, legal
-
-
-### F10. kerajaan dapat kebenaran rayu keputusan kes bunuh lotong. mahkamah persekutuan akan mendengar rayuan berhub...
+### F9. kerajaan dapat kebenaran rayu keputusan kes bunuh lotong. mahkamah persekutuan akan mendengar rayuan berhub...
 
 - **Fresh score:** 0.610 (silence=0.99 × importance=0.61, no age weighting)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-10, first seen: 2026-12-10)
+- **Age in queue:** 5.0 days (source date: 2026-12-10, first seen: 2026-12-10)
 
 - **Coverage:** 5 news, 6 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal, political
 
 
-### F11. federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putrajaya, dec 11 — the ...
+### F10. federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putrajaya, dec 11 — the ...
 
 - **Fresh score:** 0.604 (silence=0.98 × importance=0.61, no age weighting)
 
-- **Age in queue:** 3.7 days (source date: 2026-12-11, first seen: 2026-12-11)
+- **Age in queue:** 3.8 days (source date: 2026-12-11, first seen: 2026-12-11)
 
 - **Coverage:** 18 news, 6 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** ethnic, legal
 
 
-### F12. ‘no more waiting’: anwar pledges rm18.7b to fast-track pan borneo highway and sabah amenities. papar, dec 1...
+### F11. ‘no more waiting’: anwar pledges rm18.7b to fast-track pan borneo highway and sabah amenities. papar, dec 1...
 
 - **Fresh score:** 0.603 (silence=0.98 × importance=0.61, no age weighting)
 
-- **Age in queue:** 1.7 days (source date: 2026-12-13, first seen: 2026-12-13)
+- **Age in queue:** 1.8 days (source date: 2026-12-13, first seen: 2026-12-13)
 
 - **Coverage:** 23 news, 2 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** political
 
 
-### F13. ph committed to delivering on ma63, says anwar. the prime minister cites the increase in sabah’s special gr...
+### F12. ph committed to delivering on ma63, says anwar. the prime minister cites the increase in sabah’s special gr...
 
 - **Fresh score:** 0.590 (silence=0.96 × importance=0.61, no age weighting)
 
-- **Age in queue:** 1.7 days (source date: 2026-12-13, first seen: 2026-12-13)
+- **Age in queue:** 1.8 days (source date: 2026-12-13, first seen: 2026-12-13)
 
 - **Coverage:** 51 news, 2 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** political
 
 
-### F14. construction firms face data centre jobs slowdown in 2027. data centre contracts projected to fall to rm180...
+### F13. construction firms face data centre jobs slowdown in 2027. data centre contracts projected to fall to rm180...
 
 - **Fresh score:** 0.587 (silence=0.95 × importance=0.61, no age weighting)
 
-- **Age in queue:** 0.7 days (source date: 2026-12-14, first seen: 2026-12-14)
+- **Age in queue:** 0.8 days (source date: 2026-12-14, first seen: 2026-12-14)
 
 - **Coverage:** 55 news, 4 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** political
 
 
-### F15. lhdn dapat penghakiman terus rm45.9 juta ke atas syarikat, pengarah. mahkamah tinggi berkata pembayar cukai...
+### F14. lhdn dapat penghakiman terus rm45.9 juta ke atas syarikat, pengarah. mahkamah tinggi berkata pembayar cukai...
 
 - **Fresh score:** 0.587 (silence=0.99 × importance=0.59, no age weighting)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-10, first seen: 2026-12-10)
+- **Age in queue:** 5.0 days (source date: 2026-12-10, first seen: 2026-12-10)
 
 - **Coverage:** 4 news, 6 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** economic, legal, political
+
+
+### F15. mahkamah tolak permohonan warga china tuntut semula aset rm400 juta daripada bank. hakim berkata, pemindaha...
+
+- **Fresh score:** 0.582 (silence=1.00 × importance=0.58, no age weighting)
+
+- **Age in queue:** 5.7 days (source date: 2026-12-09, first seen: 2026-12-09)
+
+- **Coverage:** 2 news, 2 social — pattern: _below-expected coverage_
+
+- **Dimensions at risk:** legal
 
 
 ---
@@ -200,9 +200,9 @@ developed, and the develop list drifts into old news.
 
 ### S1. ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister says the proposed...
 
-- **Rank score:** 0.835 (silence=0.98 × importance=0.71 × age_factor)
+- **Rank score:** 0.837 (silence=0.98 × importance=0.71 × age_factor)
 
-- **Age in queue:** 5.8 days (source date: 2026-12-09, first seen: 2026-12-09)
+- **Age in queue:** 5.9 days (source date: 2026-12-09, first seen: 2026-12-09)
 
 - **Coverage:** 40 news, 8 social — pattern: _below-expected coverage_
 
@@ -211,9 +211,9 @@ developed, and the develop list drifts into old news.
 
 ### S2. sabah collected rm24.5b in palm oil sales tax since 1999, says assistant finance minister. kota kinabalu, d...
 
-- **Rank score:** 0.783 (silence=0.99 × importance=0.67 × age_factor)
+- **Rank score:** 0.785 (silence=0.99 × importance=0.67 × age_factor)
 
-- **Age in queue:** 5.8 days (source date: 2026-12-09, first seen: 2026-12-09)
+- **Age in queue:** 5.9 days (source date: 2026-12-09, first seen: 2026-12-09)
 
 - **Coverage:** 27 news, 3 social — pattern: _below-expected coverage_
 
@@ -222,9 +222,9 @@ developed, and the develop list drifts into old news.
 
 ### S3. semiconductor investments reach rm98.9bil as of june. the investment, trade and industry ministry says the ...
 
-- **Rank score:** 0.775 (silence=0.99 × importance=0.67 × age_factor)
+- **Rank score:** 0.777 (silence=0.99 × importance=0.67 × age_factor)
 
-- **Age in queue:** 5.4 days (source date: 2026-12-09, first seen: 2026-12-09)
+- **Age in queue:** 5.5 days (source date: 2026-12-09, first seen: 2026-12-09)
 
 - **Coverage:** 27 news, 4 social — pattern: _below-expected coverage_
 
@@ -233,51 +233,40 @@ developed, and the develop list drifts into old news.
 
 ### S4. siasat dakwaan nepal berkait pemindahan haram rm45 juta, kata bekas ahli parlimen. charles santiago berkata...
 
-- **Rank score:** 0.768 (silence=1.00 × importance=0.64 × age_factor)
+- **Rank score:** 0.770 (silence=1.00 × importance=0.64 × age_factor)
 
-- **Age in queue:** 6.0 days (source date: 2026-12-09, first seen: 2026-12-09)
+- **Age in queue:** 6.1 days (source date: 2026-12-09, first seen: 2026-12-09)
 
 - **Coverage:** 5 news, 3 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** institutional, political, religious
 
 
-### S5. federal court to expedite naimah’s constitutional challenge. bench wants an early hearing of questions on m...
+### S5. court rejects bid to compel banks to return rm400mil assets to chinese national. judge cites instruction to...
 
-- **Rank score:** 0.753 (silence=0.99 × importance=0.61 × age_factor)
+- **Rank score:** 0.744 (silence=0.98 × importance=0.64 × age_factor)
 
-- **Age in queue:** 6.9 days (source date: 2026-12-08, first seen: 2026-12-08)
-
-- **Coverage:** 5 news, 3 social — pattern: _below-expected coverage_
-
-- **Dimensions at risk:** institutional, legal
-
-
-### S6. court rejects bid to compel banks to return rm400mil assets to chinese national. judge cites instruction to...
-
-- **Rank score:** 0.742 (silence=0.98 × importance=0.64 × age_factor)
-
-- **Age in queue:** 5.7 days (source date: 2026-12-09, first seen: 2026-12-09)
+- **Age in queue:** 5.8 days (source date: 2026-12-09, first seen: 2026-12-09)
 
 - **Coverage:** 18 news, 11 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** ethnic, legal
 
 
-### S7. subsidi diesel tersedia bagi feri kudat-pulau banggi mulai 1 jan. kementerian kewangan lulus syor susulan k...
+### S6. subsidi diesel tersedia bagi feri kudat-pulau banggi mulai 1 jan. kementerian kewangan lulus syor susulan k...
 
-- **Rank score:** 0.727 (silence=1.00 × importance=0.61 × age_factor)
+- **Rank score:** 0.729 (silence=1.00 × importance=0.61 × age_factor)
 
-- **Age in queue:** 5.6 days (source date: 2026-12-09, first seen: 2026-12-09)
+- **Age in queue:** 5.7 days (source date: 2026-12-09, first seen: 2026-12-09)
 
 - **Coverage:** 4 news, 2 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** economic, political
 
 
-### S8. fadillah persoal pendirian chong mengenai tuntutan 1/3 kerusi parlimen. pemimpin kanan gps mahu ketua dap s...
+### S7. fadillah persoal pendirian chong mengenai tuntutan 1/3 kerusi parlimen. pemimpin kanan gps mahu ketua dap s...
 
-- **Rank score:** 0.724 (silence=1.00 × importance=0.66 × age_factor)
+- **Rank score:** 0.726 (silence=1.00 × importance=0.66 × age_factor)
 
 - **Age in queue:** 3.1 days (source date: 2026-12-12, first seen: 2026-12-12)
 
@@ -286,31 +275,20 @@ developed, and the develop list drifts into old news.
 - **Dimensions at risk:** political
 
 
-### S9. kerajaan dapat kebenaran rayu keputusan kes bunuh lotong. mahkamah persekutuan akan mendengar rayuan berhub...
+### S8. kerajaan dapat kebenaran rayu keputusan kes bunuh lotong. mahkamah persekutuan akan mendengar rayuan berhub...
 
-- **Rank score:** 0.710 (silence=0.99 × importance=0.61 × age_factor)
+- **Rank score:** 0.711 (silence=0.99 × importance=0.61 × age_factor)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-10, first seen: 2026-12-10)
+- **Age in queue:** 5.0 days (source date: 2026-12-10, first seen: 2026-12-10)
 
 - **Coverage:** 5 news, 6 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal, political
 
 
-### S10. mahkamah persekutuan percepat cabaran undang-undang naimah. hakim tidak mahu mahkamah dituduh melengahkan k...
+### S9. mahkamah tolak permohonan warga china tuntut semula aset rm400 juta daripada bank. hakim berkata, pemindaha...
 
-- **Rank score:** 0.692 (silence=1.00 × importance=0.56 × age_factor)
-
-- **Age in queue:** 6.9 days (source date: 2026-12-08, first seen: 2026-12-08)
-
-- **Coverage:** 2 news, 2 social — pattern: _below-expected coverage_
-
-- **Dimensions at risk:** legal
-
-
-### S11. mahkamah tolak permohonan warga china tuntut semula aset rm400 juta daripada bank. hakim berkata, pemindaha...
-
-- **Rank score:** 0.692 (silence=1.00 × importance=0.58 × age_factor)
+- **Rank score:** 0.694 (silence=1.00 × importance=0.58 × age_factor)
 
 - **Age in queue:** 5.7 days (source date: 2026-12-09, first seen: 2026-12-09)
 
@@ -319,53 +297,53 @@ developed, and the develop list drifts into old news.
 - **Dimensions at risk:** legal
 
 
-### S12. lhdn dapat penghakiman terus rm45.9 juta ke atas syarikat, pengarah. mahkamah tinggi berkata pembayar cukai...
+### S10. lhdn dapat penghakiman terus rm45.9 juta ke atas syarikat, pengarah. mahkamah tinggi berkata pembayar cukai...
 
-- **Rank score:** 0.683 (silence=0.99 × importance=0.59 × age_factor)
+- **Rank score:** 0.684 (silence=0.99 × importance=0.59 × age_factor)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-10, first seen: 2026-12-10)
+- **Age in queue:** 5.0 days (source date: 2026-12-10, first seen: 2026-12-10)
 
 - **Coverage:** 4 news, 6 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** economic, legal, political
 
 
-### S13. dewan rakyat lulus ruu mahkamah kehakiman. ruu itu diluluskan melalui undian suara selepas bacaan kali ketiga.
+### S11. dewan rakyat lulus ruu mahkamah kehakiman. ruu itu diluluskan melalui undian suara selepas bacaan kali ketiga.
 
-- **Rank score:** 0.681 (silence=0.99 × importance=0.56 × age_factor)
+- **Rank score:** 0.683 (silence=0.99 × importance=0.56 × age_factor)
 
-- **Age in queue:** 6.7 days (source date: 2026-12-08, first seen: 2026-12-08)
+- **Age in queue:** 6.8 days (source date: 2026-12-08, first seen: 2026-12-08)
 
 - **Coverage:** 5 news, 7 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal, political
 
 
-### S14. federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putrajaya, dec 11 — the ...
+### S12. federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putrajaya, dec 11 — the ...
 
-- **Rank score:** 0.679 (silence=0.98 × importance=0.61 × age_factor)
+- **Rank score:** 0.680 (silence=0.98 × importance=0.61 × age_factor)
 
-- **Age in queue:** 3.7 days (source date: 2026-12-11, first seen: 2026-12-11)
+- **Age in queue:** 3.8 days (source date: 2026-12-11, first seen: 2026-12-11)
 
 - **Coverage:** 18 news, 6 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** ethnic, legal
 
 
-### S15. lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers disputing the inland...
+### S13. lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers disputing the inland...
 
-- **Rank score:** 0.656 (silence=0.95 × importance=0.59 × age_factor)
+- **Rank score:** 0.657 (silence=0.95 × importance=0.59 × age_factor)
 
-- **Age in queue:** 4.9 days (source date: 2026-12-10, first seen: 2026-12-10)
+- **Age in queue:** 5.0 days (source date: 2026-12-10, first seen: 2026-12-10)
 
 - **Coverage:** 36 news, 12 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** economic, legal
 
 
-### S16. mahkamah gantung sementara tuntutan cukai lebih rm5 juta terhadap mukhriz. mahkamah tinggi membenarkan perm...
+### S14. mahkamah gantung sementara tuntutan cukai lebih rm5 juta terhadap mukhriz. mahkamah tinggi membenarkan perm...
 
-- **Rank score:** 0.651 (silence=0.99 × importance=0.55 × age_factor)
+- **Rank score:** 0.653 (silence=0.99 × importance=0.55 × age_factor)
 
 - **Age in queue:** 5.9 days (source date: 2026-12-09, first seen: 2026-12-09)
 
@@ -374,9 +352,9 @@ developed, and the develop list drifts into old news.
 - **Dimensions at risk:** economic, legal, political
 
 
-### S17. mahkamah kembalikan award timbang tara rm915,000 pertikaian subkontrak lif. mahkamah persekutuan berkata pe...
+### S15. mahkamah kembalikan award timbang tara rm915,000 pertikaian subkontrak lif. mahkamah persekutuan berkata pe...
 
-- **Rank score:** 0.640 (silence=0.98 × importance=0.58 × age_factor)
+- **Rank score:** 0.642 (silence=0.98 × importance=0.58 × age_factor)
 
 - **Age in queue:** 3.7 days (source date: 2026-12-11, first seen: 2026-12-11)
 
@@ -385,92 +363,114 @@ developed, and the develop list drifts into old news.
 - **Dimensions at risk:** legal
 
 
-### S18. ‘no more waiting’: anwar pledges rm18.7b to fast-track pan borneo highway and sabah amenities. papar, dec 1...
+### S16. ‘no more waiting’: anwar pledges rm18.7b to fast-track pan borneo highway and sabah amenities. papar, dec 1...
 
-- **Rank score:** 0.638 (silence=0.98 × importance=0.61 × age_factor)
+- **Rank score:** 0.640 (silence=0.98 × importance=0.61 × age_factor)
 
-- **Age in queue:** 1.7 days (source date: 2026-12-13, first seen: 2026-12-13)
+- **Age in queue:** 1.8 days (source date: 2026-12-13, first seen: 2026-12-13)
 
 - **Coverage:** 23 news, 2 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** political
 
 
-### S19. volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allowed tax authoriti...
+### S17. volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allowed tax authoriti...
 
-- **Rank score:** 0.638 (silence=0.98 × importance=0.64 × age_factor)
+- **Rank score:** 0.639 (silence=0.98 × importance=0.64 × age_factor)
 
-- **Age in queue:** 0.6 days (source date: 2026-12-14, first seen: 2026-12-14)
+- **Age in queue:** 0.7 days (source date: 2026-12-14, first seen: 2026-12-14)
 
 - **Coverage:** 34 news, 9 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** economic, ethnic, legal, political
 
 
-### S20. calon tiru guna ai dilarang duduki peperiksaan kemasukan universiti korea selatan 10 tahun. ahli parlimen m...
+### S18. calon tiru guna ai dilarang duduki peperiksaan kemasukan universiti korea selatan 10 tahun. ahli parlimen m...
 
-- **Rank score:** 0.632 (silence=0.99 × importance=0.56 × age_factor)
+- **Rank score:** 0.634 (silence=0.99 × importance=0.56 × age_factor)
 
-- **Age in queue:** 3.9 days (source date: 2026-12-11, first seen: 2026-12-11)
+- **Age in queue:** 4.0 days (source date: 2026-12-11, first seen: 2026-12-11)
 
 - **Coverage:** 5 news, 3 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** political
 
 
-### S21. mahkamah persekutuan dengar permohonan kebenaran rayu oleh 1mdb 16 feb. 1mdb mohon kebenaran merayu keputus...
+### S19. mahkamah persekutuan dengar permohonan kebenaran rayu oleh 1mdb 16 feb. 1mdb mohon kebenaran merayu keputus...
 
-- **Rank score:** 0.627 (silence=0.99 × importance=0.56 × age_factor)
+- **Rank score:** 0.629 (silence=0.99 × importance=0.56 × age_factor)
 
-- **Age in queue:** 3.6 days (source date: 2026-12-11, first seen: 2026-12-11)
+- **Age in queue:** 3.7 days (source date: 2026-12-11, first seen: 2026-12-11)
 
 - **Coverage:** 4 news, 4 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal
 
 
-### S22. 50 murid sekelas, ibu bapa resah menjelang sesi persekolahan 2027. pentadbir sebuah sekolah di selangor tur...
+### S20. 50 murid sekelas, ibu bapa resah menjelang sesi persekolahan 2027. pentadbir sebuah sekolah di selangor tur...
 
-- **Rank score:** 0.626 (silence=0.99 × importance=0.52 × age_factor)
+- **Rank score:** 0.628 (silence=0.99 × importance=0.52 × age_factor)
 
-- **Age in queue:** 6.9 days (source date: 2026-12-08, first seen: 2026-12-08)
+- **Age in queue:** 7.0 days (source date: 2026-12-08, first seen: 2026-12-08)
 
 - **Coverage:** 5 news, 2 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** general
 
 
-### S23. mahkamah persekutuan dengar permohohan kebenaran rayu oleh 1mdb 16 feb. 1mdb mohon kebenaran merayu keputus...
+### S21. mahkamah persekutuan dengar permohohan kebenaran rayu oleh 1mdb 16 feb. 1mdb mohon kebenaran merayu keputus...
 
-- **Rank score:** 0.625 (silence=0.99 × importance=0.56 × age_factor)
+- **Rank score:** 0.626 (silence=0.99 × importance=0.56 × age_factor)
 
-- **Age in queue:** 3.6 days (source date: 2026-12-11, first seen: 2026-12-11)
+- **Age in queue:** 3.7 days (source date: 2026-12-11, first seen: 2026-12-11)
 
 - **Coverage:** 5 news, 6 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** legal
 
 
-### S24. ph committed to delivering on ma63, says anwar. the prime minister cites the increase in sabah’s special gr...
+### S22. ph committed to delivering on ma63, says anwar. the prime minister cites the increase in sabah’s special gr...
 
-- **Rank score:** 0.623 (silence=0.96 × importance=0.61 × age_factor)
+- **Rank score:** 0.625 (silence=0.96 × importance=0.61 × age_factor)
 
-- **Age in queue:** 1.7 days (source date: 2026-12-13, first seen: 2026-12-13)
+- **Age in queue:** 1.8 days (source date: 2026-12-13, first seen: 2026-12-13)
 
 - **Coverage:** 51 news, 2 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** political
 
 
-### S25. ltat plans bplant stake sale to cut debt, improve returns. chief executive ashraf radzi says bplant’s opera...
+### S23. ltat plans bplant stake sale to cut debt, improve returns. chief executive ashraf radzi says bplant’s opera...
 
-- **Rank score:** 0.623 (silence=0.95 × importance=0.56 × age_factor)
+- **Rank score:** 0.624 (silence=0.95 × importance=0.56 × age_factor)
 
 - **Age in queue:** 5.1 days (source date: 2026-12-10, first seen: 2026-12-10)
 
 - **Coverage:** 34 news, 7 social — pattern: _below-expected coverage_
 
 - **Dimensions at risk:** political
+
+
+### S24. house passes bill to ban us imports of chinese autos. bipartisan backers, endorsed by us auto interests, ar...
+
+- **Rank score:** 0.624 (silence=0.94 × importance=0.56 × age_factor)
+
+- **Age in queue:** 5.2 days (source date: 2026-12-10, first seen: 2026-12-10)
+
+- **Coverage:** 46 news, 4 social — pattern: _below-expected coverage_
+
+- **Dimensions at risk:** economic, ethnic, political
+
+
+### S25. govt gets leave to challenge ruling against monkey culling. federal court to hear appeal over 2021 killing ...
+
+- **Rank score:** 0.617 (silence=0.94 × importance=0.56 × age_factor)
+
+- **Age in queue:** 5.0 days (source date: 2026-12-10, first seen: 2026-12-10)
+
+- **Coverage:** 44 news, 11 social — pattern: _below-expected coverage_
+
+- **Dimensions at risk:** legal
 
 
 ---
