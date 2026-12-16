@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-16T08:15:59.047Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-16T10:11:34.430Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -80,7 +80,7 @@ https://thefourthangle.pages.dev/issue/2019
 
 ### Issue 2018 — Scam compensation: the law says courts 'shall' order it, if prosecutors ask
 
-> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers dis). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2018-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2018`
@@ -114,7 +114,7 @@ https://thefourthangle.pages.dev/issue/2018
 
 ### Issue 2013 — Umno is collecting Najib's RM50m fine into a party account. No law limits or names the donors.
 
-> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers dis). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2013-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2013`
@@ -150,9 +150,47 @@ The fine is raised in an account only party members may see, under a law that do
 https://thefourthangle.pages.dev/issue/2013
 ```
 
+### Issue 2008 — Malaysia's new rules make firms vet their algorithms. The state's own are exempt.
+
+> ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2008-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2008`
+
+**1/7** _(hook — attach image, NO link)_ · 175 chars
+```
+On 30 April Malaysia issued its first rules forcing any firm that profiles you to run an impact check. The one profiler they cannot reach is the Federal and State Governments.
+```
+**2/7** _(fact)_ · 163 chars
+```
+After 22.5 million Malaysians' MyKad details were put up for sale in 2022, the data-protection law gave no remedy against a government agency, whoever leaked them.
+```
+**3/7** _(fact)_ · 159 chars
+```
+Any firm that profiles people by machine must now run an impact assessment, even on one person. PADU holds 30.7 million socio-economic profiles, and is exempt.
+```
+**4/7** _(fact)_ · 141 chars
+```
+The carve-out is no oversight: a 2020 review weighed extending the Act to the government, and the 2024 reform still left Section 3 untouched.
+```
+**5/7** _(reframe)_ · 85 chars
+```
+The government now demands of every business an amanah it refuses to place on itself.
+```
+**6/7** _(analogy)_ · 234 chars
+```
+It reads like a fire code every shop must follow, while the largest building in town, the one the council owns, is written out of the rules. Private firms must vet their profiling systems. PADU and other government databases need not.
+```
+**7/7** _(view — ONLY post with the link)_ · 202 chars
+```
+Malaysia wrote rules to hold algorithms accountable to people, then exempted the algorithms that decide who gets help, who gets flagged, and who gets missed.
+
+https://thefourthangle.pages.dev/issue/2008
+```
+
 ### Issue 2007 — High Court refused MACC's bid to freeze RM548m linked to Na'imah in Singapore
 
-> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putraja). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2007-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2007`
@@ -260,47 +298,9 @@ Whether charges follow or not, the lesson is the payment desk: scrutiny that sto
 https://thefourthangle.pages.dev/issue/2005
 ```
 
-### Issue 2002 — Malaysia's Diabetes Rate Dipped in 2023; the Obesity Driving It Kept Climbing
-
-> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2002-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2002`
-
-**1/7** _(hook — attach image, NO link)_ · 197 chars
-```
-Adult diabetes fell to 15.6% in 2023, down from 18.3% in 2019, and the drop looks like good news. One survey down is not a trend. The risk factor that drives future diabetes moved the opposite way.
-```
-**2/7** _(fact)_ · 210 chars
-```
-Overweight and obesity climbed to 54.4% of adults in 2023, up from 50.1% (2019), 47.7% (2015) and 44.5% (2011). More than one in two adults now carry excess weight, a major modifiable driver of type 2 diabetes.
-```
-**3/7** _(fact)_ · 248 chars
-```
-Nearly two in five adults with diabetes in 2023 did not know they had it: 5.9 of the 15.6 points came from the survey's own blood test. Known diabetes edged up, from 9.4% in 2019 to 9.7%. The whole fall came in undiagnosed cases, from 8.9% to 5.9%.
-```
-**4/7** _(fact)_ · 189 chars
-```
-One in two adults lead sedentary lives, and about 84% take part in no sport, fitness or leisure activity. Physical inactivity is a modifiable risk factor that feeds the rising weight trend.
-```
-**5/7** _(reframe)_ · 119 chars
-```
-One year's diabetes figure is a snapshot. Body weight, a major modifiable driver, has risen at every survey since 2011.
-```
-**6/7** _(analogy)_ · 178 chars
-```
-Judging the epidemic by one survey is like calling the tide from a single wave. The waterline that shapes future risk, the share of adults overweight, has risen at every reading.
-```
-**7/7** _(view — ONLY post with the link)_ · 127 chars
-```
-One better year in the diabetes data does not reverse a decade of getting heavier.
-
-https://thefourthangle.pages.dev/issue/2002
-```
-
 ### Issue 2000 — Article 49A's expulsion carve-out, blocked from court by the Societies Act
 
-> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putraja). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2000-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2000`
@@ -528,7 +528,7 @@ https://thefourthangle.pages.dev/issue/1992
 
 ### Issue 1991 — Harmony Bill back to drafting after 14 years, cites Singapore, Australia, Zimbabwe.
 
-> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1991-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1991`
@@ -594,9 +594,47 @@ The deal continues. MACC recommended charges. The AGC will decide. The same coal
 https://thefourthangle.pages.dev/issue/1990
 ```
 
+### Issue 1989 — Malaysian Palm Oil to China Dropped 39% Before Trump Met Xi
+
+> ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1989-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1989`
+
+**1/7** _(hook — attach image, NO link)_ · 111 chars
+```
+Malaysian palm oil to China fell 39% before Trump met Xi. About 208,000 smallholders live with the price swings
+```
+**2/7** _(fact)_ · 212 chars
+```
+Palm oil traded USD120 a tonne above soybean oil at one point in 2025, and Chinese refiners shifted mix Malaysia's 2024 exports to China were 1.39 million tonnes, down 5.3% on 2023. The Jan-Oct 2025 drop hit 39%.
+```
+**3/7** _(fact)_ · 269 chars
+```
+China signed an oilseed deal with Brazil worth more than US$10 billion in November 2025 COFCO inked agreements reported at roughly 20 million tonnes of soybeans, soybean oil and palm oil with ADM, Bunge, Cargill and Louis Dreyfus. Signed contracts, not delivered cargo.
+```
+**4/7** _(fact)_ · 96 chars
+```
+Greer announced the deal. China's foreign ministry said working teams were still in consultation
+```
+**5/7** _(fact)_ · 246 chars
+```
+When CPO falls, smallholders absorb it About 208,000 independent smallholders manage 27% of the planted area. Kenya overtook the EU as #2 buyer in H1 2025. Johari says palm oil faces no US tariffs. April oleochemical exports rose 23.83% on March.
+```
+**6/7** _(reframe)_ · 130 chars
+```
+The question is not whether Trump shook palm oil. It is whether new buyers like Kenya can steady the price smallholders depend on.
+```
+**7/7** _(view — ONLY post with the link)_ · 138 chars
+```
+The summit did not cause Malaysia's palm oil problem. Price did, in 2025, before Trump met Xi
+
+https://thefourthangle.pages.dev/issue/1989
+```
+
 ### Issue 1988 — Court of Appeal: no court can review an emergency call, issuance or refusal
 
-> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putraja). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1988-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1988`
@@ -926,7 +964,7 @@ https://thefourthangle.pages.dev/issue/1972
 
 ### Issue 1971 — Shah Alam's forest corridor fell to a backdated gazette; courts never asked if it was lawful
 
-> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putraja). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1971-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1971`
@@ -990,6 +1028,40 @@ The court victory was a trap. IEEPA tariffs fell, and Section 301 duties, if imp
 The vulnerability is real but leverage is underestimated. Malaysia lacks not options but political will to convert CPTPP, RCEP, and the NSSP into actual strategy.
 
 https://thefourthangle.pages.dev/issue/1965
+```
+
+### Issue 1961 — Ex-MACC Chief Probed by a System That Answers to Those Who Appointed Him
+
+> ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1961-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1961`
+
+**1/6** _(hook — attach image, NO link)_ · 270 chars
+```
+Malaysia's anticorruption chief was investigated in office by a system that answers to those who appointed him Bloomberg alleged Azam Baki colluded with businessmen. He sued it for RM100M over a report on his shareholdings. Abdul Halim Aman succeeded him on 13 May 2026.
+```
+**2/6** _(fact)_ · 100 chars
+```
+The MACC Act sets up three oversight bodies. None of them can criminally investigate the MACC chief.
+```
+**3/6** _(fact)_ · 242 chars
+```
+A minister publicly called for an RCI on 24 February. Three days later, the PM put the decision off until the probe into Azam ends. Under the MACC Act 2009, the PM advises on who heads MACC. His Cabinet also decides whether an RCI goes ahead.
+```
+**4/6** _(fact)_ · 230 chars
+```
+MACC chief Azam Baki estimated in May 2024 that corruption cost Malaysia about RM277 billion over five years. CPI improved to 54th before the Bloomberg revelations. The RM100M suit signals investigating corruption carries a price.
+```
+**5/6** _(reframe)_ · 159 chars
+```
+The question is not whether Azam Baki is guilty. It is whether any institution can answer that independently when every government has chosen not to build one.
+```
+**6/6** _(view — ONLY post with the link)_ · 187 chars
+```
+The fix is a permanent independent oversight body for MACC. But that requires a government to surrender power over its own watchdog. None has.
+
+https://thefourthangle.pages.dev/issue/1961
 ```
 
 ### Issue 1960 — Temple Demolished on Private Land: Property Right or Religious Hate Crime?
@@ -1276,9 +1348,47 @@ The constitution already accommodates Islamic law within limits. The real debate
 https://thefourthangle.pages.dev/issue/1618
 ```
 
+### Issue 1445 — Medical Tourism Hit RM2.72B in 2024; 2030 Target RM12B, Public Specialist Shortages Persist
+
+> ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1445-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1445`
+
+**1/7** _(hook — attach image, NO link)_ · 268 chars
+```
+Medical tourism earned RM2.72 billion in 2024, targeting RM12 billion by 2030, while public hospitals continue to face specialist shortages. MHTC: 1.6 million healthcare travellers in 2024, about 1.85 million in 2025. The RM12B 2030 target is about 4× the 2024 actual.
+```
+**2/7** _(fact)_ · 230 chars
+```
+MHTC named Island Hospital Penang its first Flagship Medical Tourism Hospital (FMTH) on 9 December 2025. The other finalists, Institut Jantung Negara, Mahkota Medical Centre and Subang Jaya Medical Centre, received special awards.
+```
+**3/7** _(fact)_ · 129 chars
+```
+Scaling medical tourism 4× by 2030 raises a workforce-planning question: where the additional specialist capacity will come from.
+```
+**4/7** _(fact)_ · 233 chars
+```
+Some jurisdictions use cross-subsidy rules. In India's Maharashtra state, charitable hospitals can be directed to keep 10% of beds free for indigent patients. In Malaysia, private hospitals took 95% of 2025 healthcare-travel revenue.
+```
+**5/7** _(reframe)_ · 161 chars
+```
+The growth story is real. The open structural question is whether specialist supply expands fast enough that public-sector waits do not lengthen as exports rise.
+```
+**6/7** _(analogy)_ · 136 chars
+```
+Like a restaurant that serves tourists a five-course meal while the kitchen staff eat leftovers: same building, different service tiers.
+```
+**7/7** _(view — ONLY post with the link)_ · 203 chars
+```
+Medical tourism is a legitimate export. The reform proposal: expand specialist supply alongside it, and consider local cross-subsidy at high-volume hospitals.
+
+https://thefourthangle.pages.dev/issue/1445
+```
+
 ### Issue 1325 — Maternal Citizenship Amendment Passed 2024; March 2025 Court Settlement Covered Pre-Amendment Cases
 
-> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putraja). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1325-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1325`
@@ -1350,7 +1460,7 @@ https://thefourthangle.pages.dev/issue/1298
 
 ### Issue 1294 — Six States and Federal Territories Named in Legal Challenge Over Post-Indira Conversion Laws
 
-> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putraja). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1294-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1294`
@@ -1490,6 +1600,40 @@ Citizenship granted by undocumented substantive discretion is not citizenship. I
 After the 2024 maternal-citizenship amendment, transparency on Article 15A discretion remains the next reform: published criteria, statutory deadlines, disaggregated outcomes.
 
 https://thefourthangle.pages.dev/issue/1265
+```
+
+### Issue 1247 — Sabah Statelessness: 500,000 to 1 Million People by a 2022 Estimate; No Official Count
+
+> ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1247-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1247`
+
+**1/6** _(hook — attach image, NO link)_ · 118 chars
+```
+A 2022 report on SUHAKAM's Sabah visit put Sabah's stateless people at 500,000 to 1 million. No official count exists.
+```
+**2/6** _(fact)_ · 257 chars
+```
+Federal Constitution Article 14 grants citizenship by birth under specific conditions. Stateless children fall through gaps in jus soli and jus sanguinis. The conditions assume parental documentation many lack, perpetuating statelessness across generations.
+```
+**3/6** _(fact)_ · 154 chars
+```
+Malaysia is not bound by the 1961 Statelessness Convention. It is a party to the CRC with reservations affecting Article 7 (right to acquire nationality).
+```
+**4/6** _(fact)_ · 156 chars
+```
+Two peer-reviewed studies describe Sabah's Bajau Laut as stateless. In February 2026 the UN Committee on the Rights of the Child singled out their children.
+```
+**5/6** _(reframe)_ · 146 chars
+```
+The missing number is the story: UNICEF found 18,781 'invisible' children, and a 2022 report puts stateless people of all ages at up to 1 million.
+```
+**6/6** _(view — ONLY post with the link)_ · 189 chars
+```
+Statelessness in Sabah is structural exclusion. It needs citizenship-pathway legislation and the will to count the affected population honestly.
+
+https://thefourthangle.pages.dev/issue/1247
 ```
 
 ### Issue 1241 — SOSMA: 6,892 Detained 2012–2025 by Official Count; Suaram Says 20–28% Freed Without Charge
@@ -1924,43 +2068,6 @@ Ministers now name suspects in Parliament, yet the cheapest way in, a bought bor
 https://thefourthangle.pages.dev/issue/2009
 ```
 
-### Issue 2008 — Malaysia's new rules make firms vet their algorithms. The state's own are exempt.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2008-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2008`
-
-**1/7** _(hook — attach image, NO link)_ · 175 chars
-```
-On 30 April Malaysia issued its first rules forcing any firm that profiles you to run an impact check. The one profiler they cannot reach is the Federal and State Governments.
-```
-**2/7** _(fact)_ · 163 chars
-```
-After 22.5 million Malaysians' MyKad details were put up for sale in 2022, the data-protection law gave no remedy against a government agency, whoever leaked them.
-```
-**3/7** _(fact)_ · 159 chars
-```
-Any firm that profiles people by machine must now run an impact assessment, even on one person. PADU holds 30.7 million socio-economic profiles, and is exempt.
-```
-**4/7** _(fact)_ · 141 chars
-```
-The carve-out is no oversight: a 2020 review weighed extending the Act to the government, and the 2024 reform still left Section 3 untouched.
-```
-**5/7** _(reframe)_ · 85 chars
-```
-The government now demands of every business an amanah it refuses to place on itself.
-```
-**6/7** _(analogy)_ · 234 chars
-```
-It reads like a fire code every shop must follow, while the largest building in town, the one the council owns, is written out of the rules. Private firms must vet their profiling systems. PADU and other government databases need not.
-```
-**7/7** _(view — ONLY post with the link)_ · 202 chars
-```
-Malaysia wrote rules to hold algorithms accountable to people, then exempted the algorithms that decide who gets help, who gets flagged, and who gets missed.
-
-https://thefourthangle.pages.dev/issue/2008
-```
-
 ### Issue 2003 — Malaysia Targets 80% Rice Self-Sufficiency by 2030; the Rate Fell to 53% in 2024
 
 - **Status:** PENDING
@@ -1996,6 +2103,43 @@ Setting a higher self-sufficiency target while output drops is like lifting your
 A government can set a target but not guarantee a harvest. Rice security is decided in the paddy field, not the policy document.
 
 https://thefourthangle.pages.dev/issue/2003
+```
+
+### Issue 2002 — Malaysia's Diabetes Rate Dipped in 2023; the Obesity Driving It Kept Climbing
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2002-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2002`
+
+**1/7** _(hook — attach image, NO link)_ · 197 chars
+```
+Adult diabetes fell to 15.6% in 2023, down from 18.3% in 2019, and the drop looks like good news. One survey down is not a trend. The risk factor that drives future diabetes moved the opposite way.
+```
+**2/7** _(fact)_ · 210 chars
+```
+Overweight and obesity climbed to 54.4% of adults in 2023, up from 50.1% (2019), 47.7% (2015) and 44.5% (2011). More than one in two adults now carry excess weight, a major modifiable driver of type 2 diabetes.
+```
+**3/7** _(fact)_ · 248 chars
+```
+Nearly two in five adults with diabetes in 2023 did not know they had it: 5.9 of the 15.6 points came from the survey's own blood test. Known diabetes edged up, from 9.4% in 2019 to 9.7%. The whole fall came in undiagnosed cases, from 8.9% to 5.9%.
+```
+**4/7** _(fact)_ · 189 chars
+```
+One in two adults lead sedentary lives, and about 84% take part in no sport, fitness or leisure activity. Physical inactivity is a modifiable risk factor that feeds the rising weight trend.
+```
+**5/7** _(reframe)_ · 119 chars
+```
+One year's diabetes figure is a snapshot. Body weight, a major modifiable driver, has risen at every survey since 2011.
+```
+**6/7** _(analogy)_ · 178 chars
+```
+Judging the epidemic by one survey is like calling the tide from a single wave. The waterline that shapes future risk, the share of adults overweight, has risen at every reading.
+```
+**7/7** _(view — ONLY post with the link)_ · 127 chars
+```
+One better year in the diabetes data does not reverse a decade of getting heavier.
+
+https://thefourthangle.pages.dev/issue/2002
 ```
 
 ### Issue 1999 — The Sultan's pig-farming decree, and how it became Selangor state law
@@ -2103,43 +2247,6 @@ Like checking permits at the front door while every window is open. The permit l
 The dollar is now software. Six licensed exchanges do not list it. US sanctions can freeze it. Bank Negara has not published the count.
 
 https://thefourthangle.pages.dev/issue/1994
-```
-
-### Issue 1989 — Malaysian Palm Oil to China Dropped 39% Before Trump Met Xi
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1989-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1989`
-
-**1/7** _(hook — attach image, NO link)_ · 111 chars
-```
-Malaysian palm oil to China fell 39% before Trump met Xi. About 208,000 smallholders live with the price swings
-```
-**2/7** _(fact)_ · 212 chars
-```
-Palm oil traded USD120 a tonne above soybean oil at one point in 2025, and Chinese refiners shifted mix Malaysia's 2024 exports to China were 1.39 million tonnes, down 5.3% on 2023. The Jan-Oct 2025 drop hit 39%.
-```
-**3/7** _(fact)_ · 269 chars
-```
-China signed an oilseed deal with Brazil worth more than US$10 billion in November 2025 COFCO inked agreements reported at roughly 20 million tonnes of soybeans, soybean oil and palm oil with ADM, Bunge, Cargill and Louis Dreyfus. Signed contracts, not delivered cargo.
-```
-**4/7** _(fact)_ · 96 chars
-```
-Greer announced the deal. China's foreign ministry said working teams were still in consultation
-```
-**5/7** _(fact)_ · 246 chars
-```
-When CPO falls, smallholders absorb it About 208,000 independent smallholders manage 27% of the planted area. Kenya overtook the EU as #2 buyer in H1 2025. Johari says palm oil faces no US tariffs. April oleochemical exports rose 23.83% on March.
-```
-**6/7** _(reframe)_ · 130 chars
-```
-The question is not whether Trump shook palm oil. It is whether new buyers like Kenya can steady the price smallholders depend on.
-```
-**7/7** _(view — ONLY post with the link)_ · 138 chars
-```
-The summit did not cause Malaysia's palm oil problem. Price did, in 2025, before Trump met Xi
-
-https://thefourthangle.pages.dev/issue/1989
 ```
 
 ### Issue 1987 — Median MP is 52; Malaysia's median age is 31. A PM term limit fell two votes short.
@@ -2570,39 +2677,6 @@ The charges matter. But soldiers deserve more than the trial of two generals. Th
 https://thefourthangle.pages.dev/issue/1962
 ```
 
-### Issue 1961 — Ex-MACC Chief Probed by a System That Answers to Those Who Appointed Him
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1961-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1961`
-
-**1/6** _(hook — attach image, NO link)_ · 270 chars
-```
-Malaysia's anticorruption chief was investigated in office by a system that answers to those who appointed him Bloomberg alleged Azam Baki colluded with businessmen. He sued it for RM100M over a report on his shareholdings. Abdul Halim Aman succeeded him on 13 May 2026.
-```
-**2/6** _(fact)_ · 100 chars
-```
-The MACC Act sets up three oversight bodies. None of them can criminally investigate the MACC chief.
-```
-**3/6** _(fact)_ · 242 chars
-```
-A minister publicly called for an RCI on 24 February. Three days later, the PM put the decision off until the probe into Azam ends. Under the MACC Act 2009, the PM advises on who heads MACC. His Cabinet also decides whether an RCI goes ahead.
-```
-**4/6** _(fact)_ · 230 chars
-```
-MACC chief Azam Baki estimated in May 2024 that corruption cost Malaysia about RM277 billion over five years. CPI improved to 54th before the Bloomberg revelations. The RM100M suit signals investigating corruption carries a price.
-```
-**5/6** _(reframe)_ · 159 chars
-```
-The question is not whether Azam Baki is guilty. It is whether any institution can answer that independently when every government has chosen not to build one.
-```
-**6/6** _(view — ONLY post with the link)_ · 187 chars
-```
-The fix is a permanent independent oversight body for MACC. But that requires a government to surrender power over its own watchdog. None has.
-
-https://thefourthangle.pages.dev/issue/1961
-```
-
 ### Issue 1957 — BYD Stalled, Proton Shielded, Affordable Local EVs Fenced Off: Who Wins?
 
 - **Status:** PENDING
@@ -2968,76 +3042,6 @@ A foundational concept that different parties read differently is not a fixed te
 Malaysia has had this conversation in fragments. A more honest framing is which constitutional provisions are being read together, and which are being read apart.
 
 https://thefourthangle.pages.dev/issue/1626
-```
-
-### Issue 1445 — Medical Tourism Hit RM2.72B in 2024; 2030 Target RM12B, Public Specialist Shortages Persist
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1445-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1445`
-
-**1/7** _(hook — attach image, NO link)_ · 268 chars
-```
-Medical tourism earned RM2.72 billion in 2024, targeting RM12 billion by 2030, while public hospitals continue to face specialist shortages. MHTC: 1.6 million healthcare travellers in 2024, about 1.85 million in 2025. The RM12B 2030 target is about 4× the 2024 actual.
-```
-**2/7** _(fact)_ · 230 chars
-```
-MHTC named Island Hospital Penang its first Flagship Medical Tourism Hospital (FMTH) on 9 December 2025. The other finalists, Institut Jantung Negara, Mahkota Medical Centre and Subang Jaya Medical Centre, received special awards.
-```
-**3/7** _(fact)_ · 129 chars
-```
-Scaling medical tourism 4× by 2030 raises a workforce-planning question: where the additional specialist capacity will come from.
-```
-**4/7** _(fact)_ · 233 chars
-```
-Some jurisdictions use cross-subsidy rules. In India's Maharashtra state, charitable hospitals can be directed to keep 10% of beds free for indigent patients. In Malaysia, private hospitals took 95% of 2025 healthcare-travel revenue.
-```
-**5/7** _(reframe)_ · 161 chars
-```
-The growth story is real. The open structural question is whether specialist supply expands fast enough that public-sector waits do not lengthen as exports rise.
-```
-**6/7** _(analogy)_ · 136 chars
-```
-Like a restaurant that serves tourists a five-course meal while the kitchen staff eat leftovers: same building, different service tiers.
-```
-**7/7** _(view — ONLY post with the link)_ · 203 chars
-```
-Medical tourism is a legitimate export. The reform proposal: expand specialist supply alongside it, and consider local cross-subsidy at high-volume hospitals.
-
-https://thefourthangle.pages.dev/issue/1445
-```
-
-### Issue 1247 — Sabah Statelessness: 500,000 to 1 Million People by a 2022 Estimate; No Official Count
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1247-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1247`
-
-**1/6** _(hook — attach image, NO link)_ · 118 chars
-```
-A 2022 report on SUHAKAM's Sabah visit put Sabah's stateless people at 500,000 to 1 million. No official count exists.
-```
-**2/6** _(fact)_ · 257 chars
-```
-Federal Constitution Article 14 grants citizenship by birth under specific conditions. Stateless children fall through gaps in jus soli and jus sanguinis. The conditions assume parental documentation many lack, perpetuating statelessness across generations.
-```
-**3/6** _(fact)_ · 154 chars
-```
-Malaysia is not bound by the 1961 Statelessness Convention. It is a party to the CRC with reservations affecting Article 7 (right to acquire nationality).
-```
-**4/6** _(fact)_ · 156 chars
-```
-Two peer-reviewed studies describe Sabah's Bajau Laut as stateless. In February 2026 the UN Committee on the Rights of the Child singled out their children.
-```
-**5/6** _(reframe)_ · 146 chars
-```
-The missing number is the story: UNICEF found 18,781 'invisible' children, and a 2022 report puts stateless people of all ages at up to 1 million.
-```
-**6/6** _(view — ONLY post with the link)_ · 189 chars
-```
-Statelessness in Sabah is structural exclusion. It needs citizenship-pathway legislation and the will to count the affected population honestly.
-
-https://thefourthangle.pages.dev/issue/1247
 ```
 
 ### Issue 1229 — Kampung Baru Master Redevelopment Remains Unrealised; PKB Has Delivered Smaller Projects
