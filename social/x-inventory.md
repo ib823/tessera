@@ -1,44 +1,10 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-16T06:16:08.301Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-16T08:15:59.047Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
 ## ⏳ TO POST (91)
-
-### Issue 2024 — Malaysia lets bulk palm oil blends out only on three conditions. A Port Klang complaint tests them
-
-> ⚡ **Reactive: topic is live in the radar** (sabah collected rm24.5b in palm oil sales tax since 1999, says assistant finance minister.). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2024-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2024`
-
-**1/6** _(hook — attach image, NO link)_ · 156 chars
-```
-Malaysian rules bar exporting a bulk palm oil blend unless the buyer asked for it in writing, the contract says so, and every shipping paper states the mix.
-```
-**2/6** _(fact)_ · 156 chars
-```
-The agent alleges Indonesian palm olein was mixed aboard the tanker MT Eunice at Port Klang on 30 Sep with about 5,000 tonnes of Malaysian crude palm olein.
-```
-**3/6** _(fact)_ · 148 chars
-```
-For an ordinary Malaysian certificate of origin, one of MITI's three tests is at least 25% local content by value, checked by an authorised chamber.
-```
-**4/6** _(fact)_ · 154 chars
-```
-MPOB must table a yearly activities report in Parliament, but no rule makes it announce single cases, and its Act limits disclosure to the Act's purposes.
-```
-**5/6** _(reframe)_ · 140 chars
-```
-MPOB both champions Malaysian palm oil and polices it. The law asks it to account to Parliament once a year, not to explain any single case.
-```
-**6/6** _(view — ONLY post with the link)_ · 222 chars
-```
-Four weeks' quiet on a cross-border cargo can pass as routine. When the 'Malaysian' label carries the industry's imprimatur, a word on the file's status costs less than silence.
-
-https://thefourthangle.pages.dev/issue/2024
-```
 
 ### Issue 2023 — Japan plans CO2 storage off Malaysia; 10 years or more after closure, the Government takes over
 
@@ -146,43 +112,9 @@ If compensation hinges on prosecutorial discretion, the Attorney General's Chamb
 https://thefourthangle.pages.dev/issue/2018
 ```
 
-### Issue 2017 — 'Malaysian' crude: China logged 206 times what Malaysia recorded sending in 2025
-
-> ⚡ **Reactive: topic is live in the radar** (sabah collected rm24.5b in palm oil sales tax since 1999, says assistant finance minister.). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2017-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2017`
-
-**1/6** _(hook — attach image, NO link)_ · 140 chars
-```
-China's customs logged 64.7 million tonnes of crude 'from Malaysia' in 2025. Malaysia's own trade statistics logged 314,000 tonnes to China.
-```
-**2/6** _(fact)_ · 149 chars
-```
-US Treasury said in November 2025 that Iran's military oil seller, Sepehr Energy Jahan, labelled its oil 'as Malaysian heavy crude, a common tactic'.
-```
-**3/6** _(fact)_ · 226 chars
-```
-China's 2025 'Malaysian' crude works out to 1.30m barrels a day, more than 2.5 times all the crude and condensate Malaysia produced. At 7.33 barrels a tonne. DOSM's preliminary 2025 output: 183.6m barrels, about 503,000 a day.
-```
-**4/6** _(fact)_ · 269 chars
-```
-Traders told Reuters in November 2025 the label was moving to 'Indonesian', after bank scrutiny and Malaysia's July 2025 vow to detain ships. In 2025 China's customs logged 14.5m tonnes of crude 'from Indonesia'. Indonesia's own statistics logged 0.17m tonnes to China.
-```
-**5/6** _(reframe)_ · 131 chars
-```
-The 'Malaysian' label on an oil cargo is a national asset. In 2025 it was stretched over more than 2.5 times Malaysia's own output.
-```
-**6/6** _(view — ONLY post with the link)_ · 202 chars
-```
-Malaysia can stay out of Washington's sanctions and still guard its own label. Provenance is no favour to Washington; honest 'Malaysian' cargoes trade on it.
-
-https://thefourthangle.pages.dev/issue/2017
-```
-
 ### Issue 2013 — Umno is collecting Najib's RM50m fine into a party account. No law limits or names the donors.
 
-> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2013-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2013`
@@ -218,47 +150,9 @@ The fine is raised in an account only party members may see, under a law that do
 https://thefourthangle.pages.dev/issue/2013
 ```
 
-### Issue 2008 — Malaysia's new rules make firms vet their algorithms. The state's own are exempt.
-
-> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2008-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2008`
-
-**1/7** _(hook — attach image, NO link)_ · 175 chars
-```
-On 30 April Malaysia issued its first rules forcing any firm that profiles you to run an impact check. The one profiler they cannot reach is the Federal and State Governments.
-```
-**2/7** _(fact)_ · 163 chars
-```
-After 22.5 million Malaysians' MyKad details were put up for sale in 2022, the data-protection law gave no remedy against a government agency, whoever leaked them.
-```
-**3/7** _(fact)_ · 159 chars
-```
-Any firm that profiles people by machine must now run an impact assessment, even on one person. PADU holds 30.7 million socio-economic profiles, and is exempt.
-```
-**4/7** _(fact)_ · 141 chars
-```
-The carve-out is no oversight: a 2020 review weighed extending the Act to the government, and the 2024 reform still left Section 3 untouched.
-```
-**5/7** _(reframe)_ · 85 chars
-```
-The government now demands of every business an amanah it refuses to place on itself.
-```
-**6/7** _(analogy)_ · 234 chars
-```
-It reads like a fire code every shop must follow, while the largest building in town, the one the council owns, is written out of the rules. Private firms must vet their profiling systems. PADU and other government databases need not.
-```
-**7/7** _(view — ONLY post with the link)_ · 202 chars
-```
-Malaysia wrote rules to hold algorithms accountable to people, then exempted the algorithms that decide who gets help, who gets flagged, and who gets missed.
-
-https://thefourthangle.pages.dev/issue/2008
-```
-
 ### Issue 2007 — High Court refused MACC's bid to freeze RM548m linked to Na'imah in Singapore
 
-> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2007-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2007`
@@ -296,7 +190,7 @@ https://thefourthangle.pages.dev/issue/2007
 
 ### Issue 2006 — Graft charges over Sabah mining licences; the 1999 law to overhaul that system is still not in force
 
-> ⚡ **Reactive: topic is live in the radar** (sabah collected rm24.5b in palm oil sales tax since 1999, says assistant finance minister.). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2006-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2006`
@@ -482,7 +376,7 @@ https://thefourthangle.pages.dev/issue/1998
 
 ### Issue 1997 — The AG-prosecutor split returns after eight years. Who confirms the new prosecutor stays unsettled.
 
-> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1997-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1997`
@@ -634,7 +528,7 @@ https://thefourthangle.pages.dev/issue/1992
 
 ### Issue 1991 — Harmony Bill back to drafting after 14 years, cites Singapore, Australia, Zimbabwe.
 
-> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1991-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1991`
@@ -668,7 +562,7 @@ https://thefourthangle.pages.dev/issue/1991
 
 ### Issue 1990 — MACC recommended charges over the RM1.1B ARM chip deal. The deal continues.
 
-> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1990-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1990`
@@ -698,44 +592,6 @@ MACC recommended charges over the deal. The same government defends it. The rule
 The deal continues. MACC recommended charges. The AGC will decide. The same coalition has been in office for all three.
 
 https://thefourthangle.pages.dev/issue/1990
-```
-
-### Issue 1989 — Malaysian Palm Oil to China Dropped 39% Before Trump Met Xi
-
-> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1989-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1989`
-
-**1/7** _(hook — attach image, NO link)_ · 111 chars
-```
-Malaysian palm oil to China fell 39% before Trump met Xi. About 208,000 smallholders live with the price swings
-```
-**2/7** _(fact)_ · 212 chars
-```
-Palm oil traded USD120 a tonne above soybean oil at one point in 2025, and Chinese refiners shifted mix Malaysia's 2024 exports to China were 1.39 million tonnes, down 5.3% on 2023. The Jan-Oct 2025 drop hit 39%.
-```
-**3/7** _(fact)_ · 269 chars
-```
-China signed an oilseed deal with Brazil worth more than US$10 billion in November 2025 COFCO inked agreements reported at roughly 20 million tonnes of soybeans, soybean oil and palm oil with ADM, Bunge, Cargill and Louis Dreyfus. Signed contracts, not delivered cargo.
-```
-**4/7** _(fact)_ · 96 chars
-```
-Greer announced the deal. China's foreign ministry said working teams were still in consultation
-```
-**5/7** _(fact)_ · 246 chars
-```
-When CPO falls, smallholders absorb it About 208,000 independent smallholders manage 27% of the planted area. Kenya overtook the EU as #2 buyer in H1 2025. Johari says palm oil faces no US tariffs. April oleochemical exports rose 23.83% on March.
-```
-**6/7** _(reframe)_ · 130 chars
-```
-The question is not whether Trump shook palm oil. It is whether new buyers like Kenya can steady the price smallholders depend on.
-```
-**7/7** _(view — ONLY post with the link)_ · 138 chars
-```
-The summit did not cause Malaysia's palm oil problem. Price did, in 2025, before Trump met Xi
-
-https://thefourthangle.pages.dev/issue/1989
 ```
 
 ### Issue 1988 — Court of Appeal: no court can review an emergency call, issuance or refusal
@@ -922,7 +778,7 @@ https://thefourthangle.pages.dev/issue/1978
 
 ### Issue 1975 — E-money transactions hit 6.4 billion in 2025; PIDM does not directly insure the balances
 
-> ⚡ **Reactive: topic is live in the radar** (sabah collected rm24.5b in palm oil sales tax since 1999, says assistant finance minister.). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1975-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1975`
@@ -1278,7 +1134,7 @@ https://thefourthangle.pages.dev/issue/1956
 
 ### Issue 1944 — RM2.27 Billion, 25 Charges, One Verdict, and the Reform Bill Still Unpassed
 
-> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putraja). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1944-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1944`
@@ -1312,7 +1168,7 @@ https://thefourthangle.pages.dev/issue/1944
 
 ### Issue 1887 — 18.4 billion e-payments in 2025, yet 63% of non-urban Malaysians used cash daily in a 2021 survey
 
-> ⚡ **Reactive: topic is live in the radar** (sabah collected rm24.5b in palm oil sales tax since 1999, says assistant finance minister.). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1887-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1887`
@@ -1638,7 +1494,7 @@ https://thefourthangle.pages.dev/issue/1265
 
 ### Issue 1241 — SOSMA: 6,892 Detained 2012–2025 by Official Count; Suaram Says 20–28% Freed Without Charge
 
-> ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1241-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1241`
@@ -1676,7 +1532,7 @@ https://thefourthangle.pages.dev/issue/1241
 
 ### Issue 1190 — EPF Flexible Account Withdrawals Reach RM14.79B by 30 June 2025
 
-> ⚡ **Reactive: topic is live in the radar** (sabah collected rm24.5b in palm oil sales tax since 1999, says assistant finance minister.). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1190-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1190`
@@ -1786,6 +1642,72 @@ Like fixing a leaky pipe and announcing the savings before anyone independent ha
 A reform proposal: stand up an independent audit publishing per-cohort delivery accuracy, separate from the implementing ministries' self-reporting.
 
 https://thefourthangle.pages.dev/issue/1102
+```
+
+### Issue 2024 — Malaysia lets bulk palm oil blends out only on three conditions. A Port Klang complaint tests them
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2024-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2024`
+
+**1/6** _(hook — attach image, NO link)_ · 156 chars
+```
+Malaysian rules bar exporting a bulk palm oil blend unless the buyer asked for it in writing, the contract says so, and every shipping paper states the mix.
+```
+**2/6** _(fact)_ · 156 chars
+```
+The agent alleges Indonesian palm olein was mixed aboard the tanker MT Eunice at Port Klang on 30 Sep with about 5,000 tonnes of Malaysian crude palm olein.
+```
+**3/6** _(fact)_ · 148 chars
+```
+For an ordinary Malaysian certificate of origin, one of MITI's three tests is at least 25% local content by value, checked by an authorised chamber.
+```
+**4/6** _(fact)_ · 154 chars
+```
+MPOB must table a yearly activities report in Parliament, but no rule makes it announce single cases, and its Act limits disclosure to the Act's purposes.
+```
+**5/6** _(reframe)_ · 140 chars
+```
+MPOB both champions Malaysian palm oil and polices it. The law asks it to account to Parliament once a year, not to explain any single case.
+```
+**6/6** _(view — ONLY post with the link)_ · 222 chars
+```
+Four weeks' quiet on a cross-border cargo can pass as routine. When the 'Malaysian' label carries the industry's imprimatur, a word on the file's status costs less than silence.
+
+https://thefourthangle.pages.dev/issue/2024
+```
+
+### Issue 2017 — 'Malaysian' crude: China logged 206 times what Malaysia recorded sending in 2025
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2017-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2017`
+
+**1/6** _(hook — attach image, NO link)_ · 140 chars
+```
+China's customs logged 64.7 million tonnes of crude 'from Malaysia' in 2025. Malaysia's own trade statistics logged 314,000 tonnes to China.
+```
+**2/6** _(fact)_ · 149 chars
+```
+US Treasury said in November 2025 that Iran's military oil seller, Sepehr Energy Jahan, labelled its oil 'as Malaysian heavy crude, a common tactic'.
+```
+**3/6** _(fact)_ · 226 chars
+```
+China's 2025 'Malaysian' crude works out to 1.30m barrels a day, more than 2.5 times all the crude and condensate Malaysia produced. At 7.33 barrels a tonne. DOSM's preliminary 2025 output: 183.6m barrels, about 503,000 a day.
+```
+**4/6** _(fact)_ · 269 chars
+```
+Traders told Reuters in November 2025 the label was moving to 'Indonesian', after bank scrutiny and Malaysia's July 2025 vow to detain ships. In 2025 China's customs logged 14.5m tonnes of crude 'from Indonesia'. Indonesia's own statistics logged 0.17m tonnes to China.
+```
+**5/6** _(reframe)_ · 131 chars
+```
+The 'Malaysian' label on an oil cargo is a national asset. In 2025 it was stretched over more than 2.5 times Malaysia's own output.
+```
+**6/6** _(view — ONLY post with the link)_ · 202 chars
+```
+Malaysia can stay out of Washington's sanctions and still guard its own label. Provenance is no favour to Washington; honest 'Malaysian' cargoes trade on it.
+
+https://thefourthangle.pages.dev/issue/2017
 ```
 
 ### Issue 2016 — Peninsular data centres got their own water tariff in 2025. Still no EIA category
@@ -2002,6 +1924,43 @@ Ministers now name suspects in Parliament, yet the cheapest way in, a bought bor
 https://thefourthangle.pages.dev/issue/2009
 ```
 
+### Issue 2008 — Malaysia's new rules make firms vet their algorithms. The state's own are exempt.
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2008-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2008`
+
+**1/7** _(hook — attach image, NO link)_ · 175 chars
+```
+On 30 April Malaysia issued its first rules forcing any firm that profiles you to run an impact check. The one profiler they cannot reach is the Federal and State Governments.
+```
+**2/7** _(fact)_ · 163 chars
+```
+After 22.5 million Malaysians' MyKad details were put up for sale in 2022, the data-protection law gave no remedy against a government agency, whoever leaked them.
+```
+**3/7** _(fact)_ · 159 chars
+```
+Any firm that profiles people by machine must now run an impact assessment, even on one person. PADU holds 30.7 million socio-economic profiles, and is exempt.
+```
+**4/7** _(fact)_ · 141 chars
+```
+The carve-out is no oversight: a 2020 review weighed extending the Act to the government, and the 2024 reform still left Section 3 untouched.
+```
+**5/7** _(reframe)_ · 85 chars
+```
+The government now demands of every business an amanah it refuses to place on itself.
+```
+**6/7** _(analogy)_ · 234 chars
+```
+It reads like a fire code every shop must follow, while the largest building in town, the one the council owns, is written out of the rules. Private firms must vet their profiling systems. PADU and other government databases need not.
+```
+**7/7** _(view — ONLY post with the link)_ · 202 chars
+```
+Malaysia wrote rules to hold algorithms accountable to people, then exempted the algorithms that decide who gets help, who gets flagged, and who gets missed.
+
+https://thefourthangle.pages.dev/issue/2008
+```
+
 ### Issue 2003 — Malaysia Targets 80% Rice Self-Sufficiency by 2030; the Rate Fell to 53% in 2024
 
 - **Status:** PENDING
@@ -2144,6 +2103,43 @@ Like checking permits at the front door while every window is open. The permit l
 The dollar is now software. Six licensed exchanges do not list it. US sanctions can freeze it. Bank Negara has not published the count.
 
 https://thefourthangle.pages.dev/issue/1994
+```
+
+### Issue 1989 — Malaysian Palm Oil to China Dropped 39% Before Trump Met Xi
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1989-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1989`
+
+**1/7** _(hook — attach image, NO link)_ · 111 chars
+```
+Malaysian palm oil to China fell 39% before Trump met Xi. About 208,000 smallholders live with the price swings
+```
+**2/7** _(fact)_ · 212 chars
+```
+Palm oil traded USD120 a tonne above soybean oil at one point in 2025, and Chinese refiners shifted mix Malaysia's 2024 exports to China were 1.39 million tonnes, down 5.3% on 2023. The Jan-Oct 2025 drop hit 39%.
+```
+**3/7** _(fact)_ · 269 chars
+```
+China signed an oilseed deal with Brazil worth more than US$10 billion in November 2025 COFCO inked agreements reported at roughly 20 million tonnes of soybeans, soybean oil and palm oil with ADM, Bunge, Cargill and Louis Dreyfus. Signed contracts, not delivered cargo.
+```
+**4/7** _(fact)_ · 96 chars
+```
+Greer announced the deal. China's foreign ministry said working teams were still in consultation
+```
+**5/7** _(fact)_ · 246 chars
+```
+When CPO falls, smallholders absorb it About 208,000 independent smallholders manage 27% of the planted area. Kenya overtook the EU as #2 buyer in H1 2025. Johari says palm oil faces no US tariffs. April oleochemical exports rose 23.83% on March.
+```
+**6/7** _(reframe)_ · 130 chars
+```
+The question is not whether Trump shook palm oil. It is whether new buyers like Kenya can steady the price smallholders depend on.
+```
+**7/7** _(view — ONLY post with the link)_ · 138 chars
+```
+The summit did not cause Malaysia's palm oil problem. Price did, in 2025, before Trump met Xi
+
+https://thefourthangle.pages.dev/issue/1989
 ```
 
 ### Issue 1987 — Median MP is 52; Malaysia's median age is 31. A PM term limit fell two votes short.
