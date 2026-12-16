@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-16T10:11:34.430Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-16T12:14:26.225Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -150,9 +150,47 @@ The fine is raised in an account only party members may see, under a law that do
 https://thefourthangle.pages.dev/issue/2013
 ```
 
+### Issue 2009 — Malaysia names Mossad suspects, but no court has convicted one of spying
+
+> ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2009-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2009`
+
+**1/7** _(hook — attach image, NO link)_ · 262 chars
+```
+Suspected Israeli operations in Malaysia share a signature: the operative enters on another country's passport. The 2018 assassins of a Palestinian lecturer used Serbian and Montenegrin papers; the 2024 gunman flew in French. Dubai's 2010 hit squad did the same.
+```
+**2/7** _(fact)_ · 99 chars
+```
+Gunmen fired 14 bullets at Fadi al-Batsh, a lecturer, as he walked to dawn prayers in Kuala Lumpur.
+```
+**3/7** _(fact)_ · 126 chars
+```
+In 2022, Malaysians abducted a Gaza programmer in Kuala Lumpur. Prosecutors say they wanted secrets on phone-hacking software.
+```
+**4/7** _(fact)_ · 63 chars
+```
+Every conviction so far is for guns or abduction, never spying.
+```
+**5/7** _(reframe)_ · 101 chars
+```
+The danger never lay in a hidden cell. It lies in a border for sale and locals hired at arm's length.
+```
+**6/7** _(analogy)_ · 205 chars
+```
+Think of a burglar who never picks a lock. He pays the doorman, hires local hands who never see his face, and leaves on a passport borrowed from a tourist. The police report says trespassing, not burglary.
+```
+**7/7** _(view — ONLY post with the link)_ · 210 chars
+```
+Ministers now name suspects in Parliament, yet the cheapest way in, a bought border and deniable hands, stays open. Suspicion is loud; proof, by design, stays quiet.
+
+https://thefourthangle.pages.dev/issue/2009
+```
+
 ### Issue 2008 — Malaysia's new rules make firms vet their algorithms. The state's own are exempt.
 
-> ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2008-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2008`
@@ -450,6 +488,44 @@ Both figures are true. The exporters who lost the channel are not in the headlin
 https://thefourthangle.pages.dev/issue/1996
 ```
 
+### Issue 1995 — Singapore's chip case: four people and four firms charged. No Malaysian operator publicly charged.
+
+> ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1995-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1995`
+
+**1/7** _(hook — attach image, NO link)_ · 154 chars
+```
+Singapore's chip case grew to four people and four companies charged: three men on 27 Feb 2025, a fourth person on 2 April 2026, the firms on 1 July 2026.
+```
+**2/7** _(fact)_ · 153 chars
+```
+The US 'Tier 2' label came from a rule that never named Malaysia. BIS's 13 May 2025 release, as now published, cites diversion via Malaysia and Thailand.
+```
+**3/7** _(fact)_ · 155 chars
+```
+A US indictment alleges a California firm got over US$176 million from two Malaysia-based shipment companies in 2024, in a scheme routing servers to China.
+```
+**4/7** _(fact)_ · 156 chars
+```
+Malaysia made US-origin AI chips subject to a Strategic Trade Permit on 14 July 2025. Before that, MITI said the chips were not on the Strategic Items List.
+```
+**5/7** _(reframe)_ · 170 chars
+```
+Singapore prosecutes fraud on suppliers; the US prosecutes the exporter. Twenty months after the first Singapore charges, no Malaysian operator has been publicly charged.
+```
+**6/7** _(analogy)_ · 184 chars
+```
+Like writing the building code after the towers go up. Now everyone watches which ones get inspected. Malaysia wrote its US-chip permit roughly five months after the Singapore charges.
+```
+**7/7** _(view — ONLY post with the link)_ · 188 chars
+```
+Singapore charged four people, then four companies. Malaysia wrote a permit. Twenty months on, no Malaysian operator has been publicly charged.
+
+https://thefourthangle.pages.dev/issue/1995
+```
+
 ### Issue 1993 — Rafizi and Nik Nazmi resigned. The Constitution lets both seats stay empty.
 
 > ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
@@ -596,7 +672,7 @@ https://thefourthangle.pages.dev/issue/1990
 
 ### Issue 1989 — Malaysian Palm Oil to China Dropped 39% Before Trump Met Xi
 
-> ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1989-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1989`
@@ -670,6 +746,40 @@ Like a referee whose call and non-call both stand, with no replay rule on either
 https://thefourthangle.pages.dev/issue/1988
 ```
 
+### Issue 1985 — Malaysia chose exemption. Singapore subsidises. Thailand built an email lane.
+
+> ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1985-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1985`
+
+**1/6** _(hook — attach image, NO link)_ · 158 chars
+```
+Malaysia keeps small firms out of mandatory e-invoicing by exemption: under RM1m from January 2026, under RM3m since September. Three peers took other routes.
+```
+**2/6** _(fact)_ · 173 chars
+```
+India moved the other way: in August 2023 it cut its e-invoice threshold from INR 10 crore to INR 5 crore of turnover. Malaysia has raised its bar twice since December 2025.
+```
+**3/6** _(fact)_ · 248 chars
+```
+Singapore is phasing in GST InvoiceNow from November 2025 to April 2031, with a S$1,000 transition grant for SMEs and free solution packages until March 2031. Larger firms get S$5,000. Malaysia's MSME Digital Grant offers a 50% match up to RM5,000.
+```
+**4/6** _(fact)_ · 154 chars
+```
+Thailand lets firms with income up to THB 30m issue e-tax invoices as time-stamped PDFs by email. Any firm can use the XML route with a digital signature.
+```
+**5/6** _(reframe)_ · 101 chars
+```
+The choice was never just 'mandate or exempt.' Three peers built middle paths Malaysia did not adopt.
+```
+**6/6** _(view — ONLY post with the link)_ · 203 chars
+```
+Exemption is the cheapest political answer. Capacity-building is the expensive structural one. The peer models cost more, and produce more lasting compliance.
+
+https://thefourthangle.pages.dev/issue/1985
+```
+
 ### Issue 1984 — E-invoice mandate softened four times in nine months after Sabah loss
 
 > ⚡ **Reactive: topic is live in the radar** (‘no more waiting’: anwar pledges rm18.7b to fast-track pan borneo highway and sabah amenit). Post now, don't wait for a slot.
@@ -702,6 +812,48 @@ Phase 1-2 compliance is over 90%. Four softenings in nine months, first one week
 E-invoicing works where enforced: 820m invoices, over 90% Phase 1-2 compliance. Cost-relief has a stated rationale; four softenings in nine months set a different pattern.
 
 https://thefourthangle.pages.dev/issue/1984
+```
+
+### Issue 1983 — Norway scrapped Malaysia's missile deal. The RM6 billion LCS scandal it buries is bigger.
+
+> ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1983-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1983`
+
+**1/8** _(hook — attach image, NO link)_ · 113 chars
+```
+Anwar told Norway contracts are 'not confetti.' The first ship the missiles were meant for still awaits delivery.
+```
+**2/8** _(fact)_ · 102 chars
+```
+Zero LCS hulls after 15 years and RM6.083b paid to Boustead Naval Shipyard. Zero criminal convictions.
+```
+**3/8** _(fact)_ · 112 chars
+```
+Norway invoked force majeure. Its own export rules let it revoke arms-export licences when circumstances change.
+```
+**4/8** _(fact)_ · 129 chars
+```
+Under US ITAR rules, one US-origin part can pull a whole missile under US re-export jurisdiction. Oslo may not have had a choice.
+```
+**5/8** _(fact)_ · 136 chars
+```
+On 14 May, the day Anwar protested to Norway's prime minister, Australia signed an MoU with Norway to make NSM and JSM missiles locally.
+```
+**6/8** _(reframe)_ · 174 chars
+```
+The scandal isn't Norway revoking a licence. It's using Oslo to bury 15 years of LCS billions: ships undelivered, one DNAA the only criminal endpoint across four governments.
+```
+**7/8** _(analogy)_ · 151 chars
+```
+Like paying 95% upfront for a fitting tailored to a suit not yet stitched, then weighing a lawsuit against the tailor when his country bans the fabric.
+```
+**8/8** _(view — ONLY post with the link)_ · 202 chars
+```
+Norway acted within its rules. The real cost is 15 years of LCS spending: no delivered ships, one DNAA as the only criminal endpoint across four governments.
+
+https://thefourthangle.pages.dev/issue/1983
 ```
 
 ### Issue 1981 — Sabah paused a federal rollout. Federal courts paused Sabah's 40% payout.
@@ -812,6 +964,44 @@ Imagine a hospital that has nearly doubled its admissions but not its doctors. S
 The Chief Justice has named the crisis and unveiled a 10-year reform plan. The harder test is whether the cases that get heard match the ones that most need to.
 
 https://thefourthangle.pages.dev/issue/1978
+```
+
+### Issue 1977 — Johor Voted 40-16 to Add Five Appointed Assemblymen After Legal Adviser Said No
+
+> ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1977-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1977`
+
+**1/7** _(hook — attach image, NO link)_ · 127 chars
+```
+Johor's state assembly voted 40-16 to add up to five appointed members. The split was the 2022 election, replayed on the floor.
+```
+**2/7** _(fact)_ · 122 chars
+```
+Johor's own State Legal Adviser called appointed assemblymen inconsistent with the Federal Constitution in September 2025.
+```
+**3/7** _(fact)_ · 265 chars
+```
+Pahang took about three and a half years from enacting (Nov 2020) to appointing (May 2024). Johor passed its Bill three days after the plan surfaced. Four of Pahang's five 2024 appointees held party posts (UMNO, MCA, Amanah, PKR); the fifth founded a tahfiz school.
+```
+**4/7** _(fact)_ · 270 chars
+```
+The same day the bill passed, nine gender-equality groups urged Johor to reserve the seats for women first, until women hold 30%. Johor's elected assembly is 25% women, already Malaysia's highest. Five women appointees would push it past the 30% international benchmark.
+```
+**5/7** _(reframe)_ · 170 chars
+```
+The question is not whether the amendment is constitutional. It is what it means when a state passes a law its own legal adviser called inconsistent eight months earlier.
+```
+**6/7** _(analogy)_ · 249 chars
+```
+Imagine a council that, before its next election, lets the current chair appoint five new voting members. The new members can vote on budgets and contracts but cannot become chair. The election still happens, with five extra votes already locked in.
+```
+**7/7** _(view — ONLY post with the link)_ · 187 chars
+```
+Sarawak voted in 2025 to grow its assembly from 82 seats to 99, all elected. Johor chose to grow by five appointments before voters next vote.
+
+https://thefourthangle.pages.dev/issue/1977
 ```
 
 ### Issue 1975 — E-money transactions hit 6.4 billion in 2025; PIDM does not directly insure the balances
@@ -994,6 +1184,40 @@ This isn't one government's hypocrisy. It's a structural failure where states pr
 Tie standing rules to gazette publication date, require replacement forest land, and hold a public inquiry before any reserve is excised
 
 https://thefourthangle.pages.dev/issue/1971
+```
+
+### Issue 1966 — Refugee registration system launched but work permits remain unissued
+
+> ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1966-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1966`
+
+**1/6** _(hook — attach image, NO link)_ · 145 chars
+```
+Malaysia's new refugee registration scheme went live on 1 January 2026. Work permits are proposed but unissued. Thailand has already moved ahead.
+```
+**2/6** _(fact)_ · 270 chars
+```
+A 2019 IDEAS study projected that refugees with the right to work would add over RM3B to GDP by 2024. The Malaysian Employers Federation backs work rights in shortage sectors. In 2025 the Home Ministry planned to register refugees at Immigration's 78 offices nationwide.
+```
+**3/6** _(fact)_ · 169 chars
+```
+Immigration detention centres held over 21,000 migrants and refugees in March 2026, Fortify Rights said. In August 2025 they held 2,196 children, the Home Minister said.
+```
+**4/6** _(fact)_ · 244 chars
+```
+The 3D jobs proposed in 2023 cover manufacturing, mining and construction. Domestic work and plantations sit outside them. The US State Department's 2025 trafficking report flags forced labour on palm oil plantations and among domestic workers.
+```
+**5/6** _(reframe)_ · 108 chars
+```
+Registration serves the state and employers first. The test is whether the DPP becomes a floor or a ceiling.
+```
+**6/6** _(view — ONLY post with the link)_ · 137 chars
+```
+Whatever its political limits, the task now is making the DPP function as actual protection.
+
+https://thefourthangle.pages.dev/issue/1966
 ```
 
 ### Issue 1965 — US tariff reset after Supreme Court ruling leaves Malaysia worse off
@@ -1204,6 +1428,40 @@ Protecting Malaysian jobs is a legitimate aim. The risk is that protection witho
 https://thefourthangle.pages.dev/issue/1956
 ```
 
+### Issue 1953 — April Vegetable Prices: Farmers Warn 30-50% Hikes as Fertiliser Costs Climb
+
+> ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1953-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1953`
+
+**1/6** _(hook — attach image, NO link)_ · 112 chars
+```
+Vegetable farmers are warning of 30-50% price rises after Hari Raya. The Hormuz disruption is part of the story.
+```
+**2/6** _(fact)_ · 138 chars
+```
+Kpler observed 23 fertiliser-related vessels in the Gulf with Hormuz transit uncertain. World Bank flagged a sharp March 2026 price spike.
+```
+**3/6** _(fact)_ · 266 chars
+```
+Lower-income households are more exposed to food price rises. DOSM data show B40 households spend 71.6% on daily necessities, against 64% for T20. Distributional harm from food shocks can be obscured in aggregate CPI. Coping behaviour needs separate survey evidence.
+```
+**4/6** _(fact)_ · 120 chars
+```
+Indonesia stockpiles via Pupuk Indonesia; Vietnam's price law covers fertilisers; Thailand monitors fertiliser reserves.
+```
+**5/6** _(reframe)_ · 171 chars
+```
+The question is not whether external shocks are real. It is whether Malaysia has the stockpile, stabilisation framework, or farmgate-to-retail transparency to absorb them.
+```
+**6/6** _(view — ONLY post with the link)_ · 203 chars
+```
+Hormuz raised the cost of input dependency. NAFAS buffer stocks exist, but with about 61% of fertiliser imported, the next shock still reaches the wet market.
+
+https://thefourthangle.pages.dev/issue/1953
+```
+
 ### Issue 1944 — RM2.27 Billion, 25 Charges, One Verdict, and the Reform Bill Still Unpassed
 
 > ⚡ **Reactive: topic is live in the radar** (federal court sets feb 16, 2027 hearing for 1mdb bid to appeal uk law firm ruling. putraja). Post now, don't wait for a slot.
@@ -1270,6 +1528,40 @@ The real question is not how fast we reach 100% cashless. It is who gets left wi
 Malaysia has the rails. The next decade is about whether consumer protection catches up before more vulnerable users are pushed onto a system that cannot protect them.
 
 https://thefourthangle.pages.dev/issue/1887
+```
+
+### Issue 1626 — The Phrase 'Social Contract' Is Not in the Federal Constitution; Parties Read It Differently
+
+> ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1626-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1626`
+
+**1/6** _(hook — attach image, NO link)_ · 260 chars
+```
+Major political actors invoke 'the social contract'. The phrase itself is not in the Federal Constitution, and its substance is contested. Different actors emphasise different constitutional provisions when discussing the concept, producing competing readings.
+```
+**2/6** _(fact)_ · 133 chars
+```
+The phrase 'social contract' does not appear in the Federal Constitution. It is invoked as a political idea, not a textual provision.
+```
+**3/6** _(fact)_ · 265 chars
+```
+UMNO framing centres on Article 153 (special position of Malays and Borneo natives) and the constitutional position of the Malay rulers. DAP statements emphasise Article 8 equality while also stating it upholds Article 153. The same text supports multiple readings.
+```
+**4/6** _(fact)_ · 163 chars
+```
+The Reid Commission's 1957 report records constitutional compromises and recommendations on citizenship, language, religion and the special position of the Malays.
+```
+**5/6** _(reframe)_ · 155 chars
+```
+A foundational concept that different parties read differently is not a fixed text. It is a constitutional narrative that each side reads against the text.
+```
+**6/6** _(view — ONLY post with the link)_ · 207 chars
+```
+Malaysia has had this conversation in fragments. A more honest framing is which constitutional provisions are being read together, and which are being read apart.
+
+https://thefourthangle.pages.dev/issue/1626
 ```
 
 ### Issue 1625 — Bumiputera Property Discount: A Cross-Subsidy Industry Calls Out, Not a Budget Line
@@ -1788,6 +2080,44 @@ A reform proposal: stand up an independent audit publishing per-cohort delivery 
 https://thefourthangle.pages.dev/issue/1102
 ```
 
+### Issue 1043 — When states override environmental law, the environment has no government
+
+> ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1043-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1043`
+
+**1/7** _(hook — attach image, NO link)_ · 151 chars
+```
+Penang's city council approved a Tanjung Bungah tower the DOE had objected to. In October 2017, a landslide on the site killed 11 construction workers.
+```
+**2/7** _(fact)_ · 113 chars
+```
+The word 'environment' is absent from the Federal Constitution. DOE can object but states can proceed regardless.
+```
+**3/7** _(fact)_ · 269 chars
+```
+Satellite forest-loss estimates far exceed official figures, and Johor's largest excision was carried out secretly 15,011 ha excised in 2014; state forestry couldn't justify it to auditors. Kedah logs Ulu Muda despite the federal ban; it supplies 80% of Penang's water.
+```
+**4/7** _(fact)_ · 145 chars
+```
+Land-related revenue makes up 50% to 90% of state revenue, ISIS Malaysia found, and federal conservation transfers hardly match what forests earn
+```
+**5/7** _(reframe)_ · 149 chars
+```
+This isn't development versus environment. It's a system where states profit from conversion and the people who die are never the people who approve.
+```
+**6/7** _(analogy)_ · 223 chars
+```
+Like a building code that only applies in the lobby. Each floor sets its own rules, and nobody checks the wiring. Federal environmental standards without state enforcement create a protection gap where disasters concentrate
+```
+**7/7** _(view — ONLY post with the link)_ · 183 chars
+```
+Either amend the Constitution to give DOE enforcement power, or make conservation more profitable than conversion through fiscal transfers
+
+https://thefourthangle.pages.dev/issue/1043
+```
+
 ### Issue 2024 — Malaysia lets bulk palm oil blends out only on three conditions. A Port Klang complaint tests them
 
 - **Status:** PENDING
@@ -2031,43 +2361,6 @@ Tabung Haji says it now pays on audited accounts. The politician ban has yet to 
 https://thefourthangle.pages.dev/issue/2010
 ```
 
-### Issue 2009 — Malaysia names Mossad suspects, but no court has convicted one of spying
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2009-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2009`
-
-**1/7** _(hook — attach image, NO link)_ · 262 chars
-```
-Suspected Israeli operations in Malaysia share a signature: the operative enters on another country's passport. The 2018 assassins of a Palestinian lecturer used Serbian and Montenegrin papers; the 2024 gunman flew in French. Dubai's 2010 hit squad did the same.
-```
-**2/7** _(fact)_ · 99 chars
-```
-Gunmen fired 14 bullets at Fadi al-Batsh, a lecturer, as he walked to dawn prayers in Kuala Lumpur.
-```
-**3/7** _(fact)_ · 126 chars
-```
-In 2022, Malaysians abducted a Gaza programmer in Kuala Lumpur. Prosecutors say they wanted secrets on phone-hacking software.
-```
-**4/7** _(fact)_ · 63 chars
-```
-Every conviction so far is for guns or abduction, never spying.
-```
-**5/7** _(reframe)_ · 101 chars
-```
-The danger never lay in a hidden cell. It lies in a border for sale and locals hired at arm's length.
-```
-**6/7** _(analogy)_ · 205 chars
-```
-Think of a burglar who never picks a lock. He pays the doorman, hires local hands who never see his face, and leaves on a passport borrowed from a tourist. The police report says trespassing, not burglary.
-```
-**7/7** _(view — ONLY post with the link)_ · 210 chars
-```
-Ministers now name suspects in Parliament, yet the cheapest way in, a bought border and deniable hands, stays open. Suspicion is loud; proof, by design, stays quiet.
-
-https://thefourthangle.pages.dev/issue/2009
-```
-
 ### Issue 2003 — Malaysia Targets 80% Rice Self-Sufficiency by 2030; the Rate Fell to 53% in 2024
 
 - **Status:** PENDING
@@ -2175,43 +2468,6 @@ The Sultan-in-Council route is constitutional. The Akta would borrow from a law 
 https://thefourthangle.pages.dev/issue/1999
 ```
 
-### Issue 1995 — Singapore's chip case: four people and four firms charged. No Malaysian operator publicly charged.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1995-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1995`
-
-**1/7** _(hook — attach image, NO link)_ · 154 chars
-```
-Singapore's chip case grew to four people and four companies charged: three men on 27 Feb 2025, a fourth person on 2 April 2026, the firms on 1 July 2026.
-```
-**2/7** _(fact)_ · 153 chars
-```
-The US 'Tier 2' label came from a rule that never named Malaysia. BIS's 13 May 2025 release, as now published, cites diversion via Malaysia and Thailand.
-```
-**3/7** _(fact)_ · 155 chars
-```
-A US indictment alleges a California firm got over US$176 million from two Malaysia-based shipment companies in 2024, in a scheme routing servers to China.
-```
-**4/7** _(fact)_ · 156 chars
-```
-Malaysia made US-origin AI chips subject to a Strategic Trade Permit on 14 July 2025. Before that, MITI said the chips were not on the Strategic Items List.
-```
-**5/7** _(reframe)_ · 170 chars
-```
-Singapore prosecutes fraud on suppliers; the US prosecutes the exporter. Twenty months after the first Singapore charges, no Malaysian operator has been publicly charged.
-```
-**6/7** _(analogy)_ · 184 chars
-```
-Like writing the building code after the towers go up. Now everyone watches which ones get inspected. Malaysia wrote its US-chip permit roughly five months after the Singapore charges.
-```
-**7/7** _(view — ONLY post with the link)_ · 188 chars
-```
-Singapore charged four people, then four companies. Malaysia wrote a permit. Twenty months on, no Malaysian operator has been publicly charged.
-
-https://thefourthangle.pages.dev/issue/1995
-```
-
 ### Issue 1994 — Malaysia's six licensed exchanges list no dollar stablecoin. Malaysians hold them anyway.
 
 - **Status:** PENDING
@@ -2286,80 +2542,6 @@ The bottleneck is not age. It is the machinery that picks candidates, rewards lo
 https://thefourthangle.pages.dev/issue/1987
 ```
 
-### Issue 1985 — Malaysia chose exemption. Singapore subsidises. Thailand built an email lane.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1985-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1985`
-
-**1/6** _(hook — attach image, NO link)_ · 158 chars
-```
-Malaysia keeps small firms out of mandatory e-invoicing by exemption: under RM1m from January 2026, under RM3m since September. Three peers took other routes.
-```
-**2/6** _(fact)_ · 173 chars
-```
-India moved the other way: in August 2023 it cut its e-invoice threshold from INR 10 crore to INR 5 crore of turnover. Malaysia has raised its bar twice since December 2025.
-```
-**3/6** _(fact)_ · 248 chars
-```
-Singapore is phasing in GST InvoiceNow from November 2025 to April 2031, with a S$1,000 transition grant for SMEs and free solution packages until March 2031. Larger firms get S$5,000. Malaysia's MSME Digital Grant offers a 50% match up to RM5,000.
-```
-**4/6** _(fact)_ · 154 chars
-```
-Thailand lets firms with income up to THB 30m issue e-tax invoices as time-stamped PDFs by email. Any firm can use the XML route with a digital signature.
-```
-**5/6** _(reframe)_ · 101 chars
-```
-The choice was never just 'mandate or exempt.' Three peers built middle paths Malaysia did not adopt.
-```
-**6/6** _(view — ONLY post with the link)_ · 203 chars
-```
-Exemption is the cheapest political answer. Capacity-building is the expensive structural one. The peer models cost more, and produce more lasting compliance.
-
-https://thefourthangle.pages.dev/issue/1985
-```
-
-### Issue 1983 — Norway scrapped Malaysia's missile deal. The RM6 billion LCS scandal it buries is bigger.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1983-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1983`
-
-**1/8** _(hook — attach image, NO link)_ · 113 chars
-```
-Anwar told Norway contracts are 'not confetti.' The first ship the missiles were meant for still awaits delivery.
-```
-**2/8** _(fact)_ · 102 chars
-```
-Zero LCS hulls after 15 years and RM6.083b paid to Boustead Naval Shipyard. Zero criminal convictions.
-```
-**3/8** _(fact)_ · 112 chars
-```
-Norway invoked force majeure. Its own export rules let it revoke arms-export licences when circumstances change.
-```
-**4/8** _(fact)_ · 129 chars
-```
-Under US ITAR rules, one US-origin part can pull a whole missile under US re-export jurisdiction. Oslo may not have had a choice.
-```
-**5/8** _(fact)_ · 136 chars
-```
-On 14 May, the day Anwar protested to Norway's prime minister, Australia signed an MoU with Norway to make NSM and JSM missiles locally.
-```
-**6/8** _(reframe)_ · 174 chars
-```
-The scandal isn't Norway revoking a licence. It's using Oslo to bury 15 years of LCS billions: ships undelivered, one DNAA the only criminal endpoint across four governments.
-```
-**7/8** _(analogy)_ · 151 chars
-```
-Like paying 95% upfront for a fitting tailored to a suit not yet stitched, then weighing a lawsuit against the tailor when his country bans the fabric.
-```
-**8/8** _(view — ONLY post with the link)_ · 202 chars
-```
-Norway acted within its rules. The real cost is 15 years of LCS spending: no delivered ships, one DNAA as the only criminal endpoint across four governments.
-
-https://thefourthangle.pages.dev/issue/1983
-```
-
 ### Issue 1982 — Three Investigations on Chinese Platforms, and What They Don't Prove
 
 - **Status:** PENDING
@@ -2432,43 +2614,6 @@ Think of a household that wins back stolen savings and sends most of them straig
 RM31.3B recovered is real. Reading 74.5% as a scandal nearly settled outruns what the ledger shows.
 
 https://thefourthangle.pages.dev/issue/1979
-```
-
-### Issue 1977 — Johor Voted 40-16 to Add Five Appointed Assemblymen After Legal Adviser Said No
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1977-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1977`
-
-**1/7** _(hook — attach image, NO link)_ · 127 chars
-```
-Johor's state assembly voted 40-16 to add up to five appointed members. The split was the 2022 election, replayed on the floor.
-```
-**2/7** _(fact)_ · 122 chars
-```
-Johor's own State Legal Adviser called appointed assemblymen inconsistent with the Federal Constitution in September 2025.
-```
-**3/7** _(fact)_ · 265 chars
-```
-Pahang took about three and a half years from enacting (Nov 2020) to appointing (May 2024). Johor passed its Bill three days after the plan surfaced. Four of Pahang's five 2024 appointees held party posts (UMNO, MCA, Amanah, PKR); the fifth founded a tahfiz school.
-```
-**4/7** _(fact)_ · 270 chars
-```
-The same day the bill passed, nine gender-equality groups urged Johor to reserve the seats for women first, until women hold 30%. Johor's elected assembly is 25% women, already Malaysia's highest. Five women appointees would push it past the 30% international benchmark.
-```
-**5/7** _(reframe)_ · 170 chars
-```
-The question is not whether the amendment is constitutional. It is what it means when a state passes a law its own legal adviser called inconsistent eight months earlier.
-```
-**6/7** _(analogy)_ · 249 chars
-```
-Imagine a council that, before its next election, lets the current chair appoint five new voting members. The new members can vote on budgets and contracts but cannot become chair. The election still happens, with five extra votes already locked in.
-```
-**7/7** _(view — ONLY post with the link)_ · 187 chars
-```
-Sarawak voted in 2025 to grow its assembly from 82 seats to 99, all elected. Johor chose to grow by five appointments before voters next vote.
-
-https://thefourthangle.pages.dev/issue/1977
 ```
 
 ### Issue 1976 — Negeri Sembilan Throne: Three of the Four Undang Titles Are Now Contested
@@ -2572,39 +2717,6 @@ The real question: what specifically is driving parents away, governance rigidit
 Stop debating whether vernacular schools should exist. Start asking why more families now choose other schools over national ones.
 
 https://thefourthangle.pages.dev/issue/1967
-```
-
-### Issue 1966 — Refugee registration system launched but work permits remain unissued
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1966-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1966`
-
-**1/6** _(hook — attach image, NO link)_ · 145 chars
-```
-Malaysia's new refugee registration scheme went live on 1 January 2026. Work permits are proposed but unissued. Thailand has already moved ahead.
-```
-**2/6** _(fact)_ · 270 chars
-```
-A 2019 IDEAS study projected that refugees with the right to work would add over RM3B to GDP by 2024. The Malaysian Employers Federation backs work rights in shortage sectors. In 2025 the Home Ministry planned to register refugees at Immigration's 78 offices nationwide.
-```
-**3/6** _(fact)_ · 169 chars
-```
-Immigration detention centres held over 21,000 migrants and refugees in March 2026, Fortify Rights said. In August 2025 they held 2,196 children, the Home Minister said.
-```
-**4/6** _(fact)_ · 244 chars
-```
-The 3D jobs proposed in 2023 cover manufacturing, mining and construction. Domestic work and plantations sit outside them. The US State Department's 2025 trafficking report flags forced labour on palm oil plantations and among domestic workers.
-```
-**5/6** _(reframe)_ · 108 chars
-```
-Registration serves the state and employers first. The test is whether the DPP becomes a floor or a ceiling.
-```
-**6/6** _(view — ONLY post with the link)_ · 137 chars
-```
-Whatever its political limits, the task now is making the DPP function as actual protection.
-
-https://thefourthangle.pages.dev/issue/1966
 ```
 
 ### Issue 1963 — Data centres vs Johor's water: the curbs cite water, then spare AI centres
@@ -2778,39 +2890,6 @@ The question is no longer whether WFH was 'announced with no details'. It is whe
 Crisis-born reforms can stick if the rules outlast the crisis. The PSD circular is a real document; the test is whether departments measure output and publish results.
 
 https://thefourthangle.pages.dev/issue/1954
-```
-
-### Issue 1953 — April Vegetable Prices: Farmers Warn 30-50% Hikes as Fertiliser Costs Climb
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1953-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1953`
-
-**1/6** _(hook — attach image, NO link)_ · 112 chars
-```
-Vegetable farmers are warning of 30-50% price rises after Hari Raya. The Hormuz disruption is part of the story.
-```
-**2/6** _(fact)_ · 138 chars
-```
-Kpler observed 23 fertiliser-related vessels in the Gulf with Hormuz transit uncertain. World Bank flagged a sharp March 2026 price spike.
-```
-**3/6** _(fact)_ · 266 chars
-```
-Lower-income households are more exposed to food price rises. DOSM data show B40 households spend 71.6% on daily necessities, against 64% for T20. Distributional harm from food shocks can be obscured in aggregate CPI. Coping behaviour needs separate survey evidence.
-```
-**4/6** _(fact)_ · 120 chars
-```
-Indonesia stockpiles via Pupuk Indonesia; Vietnam's price law covers fertilisers; Thailand monitors fertiliser reserves.
-```
-**5/6** _(reframe)_ · 171 chars
-```
-The question is not whether external shocks are real. It is whether Malaysia has the stockpile, stabilisation framework, or farmgate-to-retail transparency to absorb them.
-```
-**6/6** _(view — ONLY post with the link)_ · 203 chars
-```
-Hormuz raised the cost of input dependency. NAFAS buffer stocks exist, but with about 61% of fertiliser imported, the next shock still reaches the wet market.
-
-https://thefourthangle.pages.dev/issue/1953
 ```
 
 ### Issue 1952 — RON95 Quota Cut, April to August 2026: The 90% 'Unaffected' Figure Had No Published Basis
@@ -3011,39 +3090,6 @@ Reducing the headline target does not eliminate cost-overrun risk. The test is w
 https://thefourthangle.pages.dev/issue/1751
 ```
 
-### Issue 1626 — The Phrase 'Social Contract' Is Not in the Federal Constitution; Parties Read It Differently
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1626-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1626`
-
-**1/6** _(hook — attach image, NO link)_ · 260 chars
-```
-Major political actors invoke 'the social contract'. The phrase itself is not in the Federal Constitution, and its substance is contested. Different actors emphasise different constitutional provisions when discussing the concept, producing competing readings.
-```
-**2/6** _(fact)_ · 133 chars
-```
-The phrase 'social contract' does not appear in the Federal Constitution. It is invoked as a political idea, not a textual provision.
-```
-**3/6** _(fact)_ · 265 chars
-```
-UMNO framing centres on Article 153 (special position of Malays and Borneo natives) and the constitutional position of the Malay rulers. DAP statements emphasise Article 8 equality while also stating it upholds Article 153. The same text supports multiple readings.
-```
-**4/6** _(fact)_ · 163 chars
-```
-The Reid Commission's 1957 report records constitutional compromises and recommendations on citizenship, language, religion and the special position of the Malays.
-```
-**5/6** _(reframe)_ · 155 chars
-```
-A foundational concept that different parties read differently is not a fixed text. It is a constitutional narrative that each side reads against the text.
-```
-**6/6** _(view — ONLY post with the link)_ · 207 chars
-```
-Malaysia has had this conversation in fragments. A more honest framing is which constitutional provisions are being read together, and which are being read apart.
-
-https://thefourthangle.pages.dev/issue/1626
-```
-
 ### Issue 1229 — Kampung Baru Master Redevelopment Remains Unrealised; PKB Has Delivered Smaller Projects
 
 - **Status:** PENDING
@@ -3149,43 +3195,6 @@ The interoperability question is already half-answered: DuitNow QR is the nation
 Adoption is not protection. The infrastructure works. The guardrails on merchant fees, BNPL supervision, and meaningful consent are still being assembled.
 
 https://thefourthangle.pages.dev/issue/1146
-```
-
-### Issue 1043 — When states override environmental law, the environment has no government
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1043-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1043`
-
-**1/7** _(hook — attach image, NO link)_ · 151 chars
-```
-Penang's city council approved a Tanjung Bungah tower the DOE had objected to. In October 2017, a landslide on the site killed 11 construction workers.
-```
-**2/7** _(fact)_ · 113 chars
-```
-The word 'environment' is absent from the Federal Constitution. DOE can object but states can proceed regardless.
-```
-**3/7** _(fact)_ · 269 chars
-```
-Satellite forest-loss estimates far exceed official figures, and Johor's largest excision was carried out secretly 15,011 ha excised in 2014; state forestry couldn't justify it to auditors. Kedah logs Ulu Muda despite the federal ban; it supplies 80% of Penang's water.
-```
-**4/7** _(fact)_ · 145 chars
-```
-Land-related revenue makes up 50% to 90% of state revenue, ISIS Malaysia found, and federal conservation transfers hardly match what forests earn
-```
-**5/7** _(reframe)_ · 149 chars
-```
-This isn't development versus environment. It's a system where states profit from conversion and the people who die are never the people who approve.
-```
-**6/7** _(analogy)_ · 223 chars
-```
-Like a building code that only applies in the lobby. Each floor sets its own rules, and nobody checks the wiring. Federal environmental standards without state enforcement create a protection gap where disasters concentrate
-```
-**7/7** _(view — ONLY post with the link)_ · 183 chars
-```
-Either amend the Constitution to give DOE enforcement power, or make conservation more profitable than conversion through fiscal transfers
-
-https://thefourthangle.pages.dev/issue/1043
 ```
 
 ### Issue 0154 — LCS Programme: RM8.3B Spent by Jan 2026, First Ship in Sea Trials, Schedule 7 Years Late
