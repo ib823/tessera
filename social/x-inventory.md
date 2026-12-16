@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-16T00:26:17.321Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-16T02:14:03.789Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -38,6 +38,44 @@ MPOB both champions Malaysian palm oil and polices it. The law asks it to accoun
 Four weeks' quiet on a cross-border cargo can pass as routine. When the 'Malaysian' label carries the industry's imprimatur, a word on the file's status costs less than silence.
 
 https://thefourthangle.pages.dev/issue/2024
+```
+
+### Issue 2023 — Japan plans CO2 storage off Malaysia; 10 years or more after closure, the Government takes over
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2023-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2023`
+
+**1/7** _(hook — attach image, NO link)_ · 162 chars
+```
+Japan picked three projects in 2024 to store about 10 million tonnes of CO2 a year off Malaysia. The deal to ship it there was still being finalised in September.
+```
+**2/7** _(fact)_ · 161 chars
+```
+On 23 Oct 2026 Petronas, TotalEnergies and Mitsui signed a joint venture agreement for a CO2 storage hub off Peninsular Malaysia's east coast, up to 5 Mt a year.
+```
+**3/7** _(fact)_ · 146 chars
+```
+Federal rules hand a closed site's monitoring and repair to the Government at least 10 years after closure, once its CO2 is shown to be contained.
+```
+**4/7** _(fact)_ · 167 chars
+```
+Sarawak's 2022 rules set at least 20 years before handover, shorter only if containment is proven, and charge a contribution sized to cover the state's costs after it.
+```
+**5/7** _(reframe)_ · 153 chars
+```
+The asymmetry is built in. The capturing country reports the climate gain; after handover, the country that buries the CO2 inherits the duty to watch it.
+```
+**6/7** _(analogy)_ · 171 chars
+```
+Think of a landlord who takes back a sealed storeroom only after the tenant has kept it ten years, proved it tight and paid in. From then on, the upkeep is the landlord's.
+```
+**7/7** _(view — ONLY post with the link)_ · 209 chars
+```
+Malaysia has written who watches a closed reservoir, and when. Before the first import permit, publish the levy rate and the Japan terms so Malaysians see who pays.
+
+https://thefourthangle.pages.dev/issue/2023
 ```
 
 ### Issue 2019 — Malaysia backs the Rohingya genocide case. Its Immigration Act has no word for refugee.
@@ -404,6 +442,44 @@ Article 49A(2)(c) is a constitutional protection Section 18C makes unreachable. 
 https://thefourthangle.pages.dev/issue/2000
 ```
 
+### Issue 1998 — Malaysia's flood bill fell 32% in 2025. The bill was 10 times larger four years ago.
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1998-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1998`
+
+**1/7** _(hook — attach image, NO link)_ · 140 chars
+```
+Malaysia's flood damage bill fell 32% in 2025 to RM636.9 million. The same DOSM series put 2021 at RM6.1 billion, ten times the 2025 number.
+```
+**2/7** _(fact)_ · 117 chars
+```
+DOSM put total flood losses at RM636.9M for 2025, down 31.8% from RM933.4M in 2024 and equal to 0.03% of nominal GDP.
+```
+**3/7** _(fact)_ · 154 chars
+```
+Public-asset damage rose 25.3% to RM380.2M in 2025 while household losses fell 50.6% to RM183.8M. Public infrastructure now carries about 60% of the bill.
+```
+**4/7** _(fact)_ · 261 chars
+```
+Parliament's Public Accounts Committee found the RM129 million first phase of the national flood warning programme unjustified, citing inaccurate forecasts. The PAC reported in March 2024. The ministry in charge replied that Phase 1 had achieved its objectives.
+```
+**5/7** _(reframe)_ · 112 chars
+```
+Same states top the damage table every year. Same projects miss every deadline. A number narrower than the cost.
+```
+**6/7** _(analogy)_ · 203 chars
+```
+Think of a household whose repair bill drops because the dam meant to protect it now leaks straight into the public works budget. Less household pain. A larger public claim. A dam nobody finished fixing.
+```
+**7/7** _(view — ONLY post with the link)_ · 225 chars
+```
+The bill fell. The bill was ten times larger four years ago. The flood warning programme's first phase cost RM129 million, and Parliament's spending watchdog called it unjustified.
+
+https://thefourthangle.pages.dev/issue/1998
+```
+
 ### Issue 1997 — The AG-prosecutor split returns after eight years. Who confirms the new prosecutor stays unsettled.
 
 > ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
@@ -478,6 +554,44 @@ A city reports downtown traffic up 9% in March while one neighbourhood loses a t
 Both figures are true. The exporters who lost the channel are not in the headline.
 
 https://thefourthangle.pages.dev/issue/1996
+```
+
+### Issue 1993 — Rafizi and Nik Nazmi resigned. The Constitution lets both seats stay empty.
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1993-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1993`
+
+**1/7** _(hook — attach image, NO link)_ · 139 chars
+```
+Two ex-ministers quit PKR and took over an existing party with no MPs. The buried line: their two seats can lawfully stay empty until GE16.
+```
+**2/7** _(fact)_ · 248 chars
+```
+Pandan and Setiawangsa are set to vacate on 18 May. Article 54(1) lets seats sit empty with fewer than two years left. GE15 was 19 November 2022. The 15th Parliament first sat 19 December 2022; the two-year carve-out window opened 19 December 2025.
+```
+**3/7** _(fact)_ · 125 chars
+```
+Resign the seat first, leave the party second. The MPs say the sequence avoids Article 49A and may sidestep PKR's RM10M bond.
+```
+**4/7** _(fact)_ · 139 chars
+```
+The carve-out used to be six months. A constitutional amendment expanded it to two years. Shad Saleem Faruqi called the change regrettable.
+```
+**5/7** _(reframe)_ · 148 chars
+```
+Anti-hopping was sold as protecting the voter's mandate. Resign the seat before the party, and the sequence circumvents the law without breaking it.
+```
+**6/7** _(analogy)_ · 158 chars
+```
+Like a residents' association chairman resigning 18 months before the AGM, with by-laws blocking any election before then. The chair, by default, stays empty.
+```
+**7/7** _(view — ONLY post with the link)_ · 221 chars
+```
+Two Klang Valley seats may sit empty until the next general election because the Constitution permits it by default. Parliament wrote that rule; only Parliament can revisit it.
+
+https://thefourthangle.pages.dev/issue/1993
 ```
 
 ### Issue 1992 — Apex court releases courtroom audio after a dispute over what its bench said.
@@ -768,6 +882,44 @@ Parliament raised CMA s.233 fines 10x in Feb 2025. The apex court tightened the 
 https://thefourthangle.pages.dev/issue/1980
 ```
 
+### Issue 1978 — Court Filings Rose 63% in Four Years. The Chief Justice Has Named the Crisis.
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1978-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1978`
+
+**1/7** _(hook — attach image, NO link)_ · 135 chars
+```
+Criminal case filings across Malaysia's courts rose from 1.5 million in 2021 to 2.5 million by November 2025, a 63% jump in four years.
+```
+**2/7** _(fact)_ · 140 chars
+```
+Heidy Quah won her free-speech case in 2025. In February 2026 the Federal Court restored the law's words, but narrowed how they can be used.
+```
+**3/7** _(fact)_ · 135 chars
+```
+Federal Court April 2026: seven prisoners convicted as minors lost their bid to challenge indefinite detention. The youngest is now 27.
+```
+**4/7** _(fact)_ · 158 chars
+```
+The Chief Justice has named the crisis. He told judges to deliver judgments on time or take 'a dignified exit.' Through the June recess, registries stay open.
+```
+**5/7** _(reframe)_ · 97 chars
+```
+Justice delayed is justice denied. But delay is not random, and someone decides whose case waits.
+```
+**6/7** _(analogy)_ · 265 chars
+```
+Imagine a hospital that has nearly doubled its admissions but not its doctors. Some patients are seen quickly. Others wait through their illness. The ones seen first are not always the ones whose case is most urgent. Triage is itself a choice, and someone makes it.
+```
+**7/7** _(view — ONLY post with the link)_ · 205 chars
+```
+The Chief Justice has named the crisis and unveiled a 10-year reform plan. The harder test is whether the cases that get heard match the ones that most need to.
+
+https://thefourthangle.pages.dev/issue/1978
+```
+
 ### Issue 1975 — E-money transactions hit 6.4 billion in 2025; PIDM does not directly insure the balances
 
 > ⚡ **Reactive: topic is live in the radar** (sabah collected rm24.5b in palm oil sales tax since 1999, says assistant finance minister.). Post now, don't wait for a slot.
@@ -804,6 +956,82 @@ Like issuing driving licences to millions before building guardrails, then count
 Three fixes close the gap: tiered deposit protection, capital requirements scaling with operator float, and mandatory literacy in subsidies.
 
 https://thefourthangle.pages.dev/issue/1975
+```
+
+### Issue 1974 — DOE chief charged with taking RM100K over an EIA exemption, on a road that killed nine
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1974-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1974`
+
+**1/7** _(hook — attach image, NO link)_ · 115 chars
+```
+Malaysia's top two environmental regulators are charged. The DG allegedly took RM100,000 to consider an EIA bypass.
+```
+**2/7** _(fact)_ · 252 chars
+```
+The DG asked for 3,000 more pollution-control staff. Fourteen months later he allegedly took RM100,000 cash at his office. DOE runs 1,100 officers for 60,000 facilities, a 1:55 ratio. Until the ban, e-waste import exemptions sat at the DG's discretion.
+```
+**3/7** _(fact)_ · 244 chars
+```
+MACC says e-waste smuggling ran for about five years. Six days after the DG's arrest, Malaysia banned all e-waste imports. MACC froze RM10.2M in 16 accounts. Ban announced Feb 4, gazetted effective Apr 1. 800+ containers stranded at Port Klang.
+```
+**4/7** _(fact)_ · 213 chars
+```
+The DG faces up to 20 years under the MACC Act; the deputy, up to 2 years per count under the Penal Code. The alleged payments to the deputy ran over two years. MACC detained six e-waste company owners in January.
+```
+**5/7** _(reframe)_ · 127 chars
+```
+Bribery charges put two officials in the dock. The road's 2018 dead, most of them foreign workers, had no say in its approvals.
+```
+**6/7** _(analogy)_ · 245 chars
+```
+Like learning the building inspector is accused of taking bribes to skip the fire exits, after the building already burned down. The charges don't answer how many other approvals were compromised, or whether Sabah and Sarawak face the same risk.
+```
+**7/7** _(view — ONLY post with the link)_ · 176 chars
+```
+The fix is independent environmental courts and community standing to challenge approvals, not more staff for a captured regulator.
+
+https://thefourthangle.pages.dev/issue/1974
+```
+
+### Issue 1973 — Bestinet ran Malaysia's visa system: RM400M to founder's firms, no contract, Interpol arrest request
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1973-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1973`
+
+**1/7** _(hook — attach image, NO link)_ · 137 chars
+```
+One firm runs Malaysia's migrant visa system. Its founder faced an Interpol arrest request. The government extended its contract to 2031.
+```
+**2/7** _(fact)_ · 125 chars
+```
+Six years with no signed contract. Then the per-worker fee was set at RM215, more than double the government's own RM86 rate.
+```
+**3/7** _(fact)_ · 234 chars
+```
+Bangladesh sought the founder's arrest via Interpol. Malaysia asked Bangladesh to drop its trafficking probes to protect its TIP ranking. A 2023 ILO survey found 29% of migrant domestic workers in Malaysia in forced-labour conditions.
+```
+**4/7** _(fact)_ · 160 chars
+```
+Zahid was Home Minister in 2015, when Bangladeshi recruitment was cut to 10 agencies. Six sources told Bloomberg he handled the politics. He denies involvement.
+```
+**5/7** _(reframe)_ · 90 chars
+```
+Why did Malaysia's migrant visa system run for nearly six years without a signed contract?
+```
+**6/7** _(analogy)_ · 267 chars
+```
+Like outsourcing passport control to a toll-booth operator who cut wait times, then learning it charges more than double the approved rate and ran six years without a contract. Speed built on worker debt bondage is not efficiency. It is exploitation with a dashboard.
+```
+**7/7** _(view — ONLY post with the link)_ · 173 chars
+```
+The fix exists: open tendering, employer-pays enforcement, cooperation with Bangladesh. No coalition will accept the disruption.
+
+https://thefourthangle.pages.dev/issue/1973
 ```
 
 ### Issue 1972 — RM82 billion in local currency trade sounds like de-dollarization; 76% of it is with one country
@@ -946,6 +1174,108 @@ Malaysia needs statutory reform for unregistered worship sites, but must confron
 https://thefourthangle.pages.dev/issue/1960
 ```
 
+### Issue 1959 — The Sabah claim that won't die: what Malaysia won, and what no court has settled
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1959-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1959`
+
+**1/6** _(hook — attach image, NO link)_ · 122 chars
+```
+The Philippines still claims Sabah. Malaysia has won every court case. None has ruled on the core question: sale or lease?
+```
+**2/6** _(fact)_ · 125 chars
+```
+One word, 'ceded' or 'leased', in an 1878 document has generated 148 years of dispute. No court has been asked to rule on it.
+```
+**3/6** _(fact)_ · 264 chars
+```
+In 2013, armed followers of a Sulu claimant invaded eastern Sabah: 78 casualties, by Malaysia's count. The claim has produced armed incursion within living memory. Malaysia's official Sulu case portal says the attack prompted it to end the annual cession payments.
+```
+**4/6** _(fact)_ · 131 chars
+```
+Sabah's leaders across parties reject the claim. Early 2020 census figures counted 810,443 foreigners, 23.7% of the state's people.
+```
+**5/6** _(reframe)_ · 151 chars
+```
+The real question is not who owns Sabah. Self-determination and 63 years of statehood answer that. It is why two nations keep a 148-year dispute alive.
+```
+**6/6** _(view — ONLY post with the link)_ · 186 chars
+```
+Malaysia wins on law. The Philippines loses on law. The people who pay (stateless families, border communities) have no seat at either table.
+
+https://thefourthangle.pages.dev/issue/1959
+```
+
+### Issue 1958 — One Death, Six Proposals, Thin Data: Malaysia's Drunk Driving Blind Spot
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1958-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1958`
+
+**1/6** _(hook — attach image, NO link)_ · 125 chars
+```
+A drunk, drugged driver killed a father of three. Politicians demanded the death penalty. The penalty is already 10-15 years.
+```
+**2/6** _(fact)_ · 253 chars
+```
+149 DUI crash cases charged from 2021 to September 2024. 1,261 DUI convictions in 11 months of 2025. Neither figure counts breath tests. The 149 covers Section 44 only (death or injury). The 1,261 spans Sections 44, 45 and 45A, January to November 2025.
+```
+**3/6** _(fact)_ · 134 chars
+```
+12 fatal crashes caused by drunk road users in 2024, 0.19% of all fatal crashes. Testing is discretionary. The real number is unknown.
+```
+**4/6** _(fact)_ · 134 chars
+```
+4,340 motorcyclists killed in 2025. 13.7% of accidents, 66.4% of deaths. The gig economy's youngest workers on the deadliest vehicles.
+```
+**5/6** _(reframe)_ · 164 chars
+```
+Penalties already exist. The real question is whether Malaysia detects drunk drivers before they kill, and whether alcohol is even the main killer of motorcyclists.
+```
+**6/6** _(view — ONLY post with the link)_ · 224 chars
+```
+Deterrence requires detection. Compensation requires architecture. 4,340 motorcyclists died in 2025: most sober, on roads not built for them, riding because they had no other way.
+
+https://thefourthangle.pages.dev/issue/1958
+```
+
+### Issue 1956 — Expat Salary Floor Doubles to RM20K from 1 June 2026; The Pipeline Question Remains
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1956-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1956`
+
+**1/6** _(hook — attach image, NO link)_ · 268 chars
+```
+Malaysia doubles the Category I Employment Pass minimum salary to RM20,000 from 1 June 2026. Official framing: focus expatriate hiring on high-impact expertise. Replacement plans (training, mentoring, documentation) now start 1 January 2027, after a May 2026 deferral.
+```
+**2/6** _(fact)_ · 252 chars
+```
+Semiconductor target: 60,000 highly skilled engineers by 2030, under the National Semiconductor Strategy. World Bank documents Malaysian brain drain, with Singapore as the main destination. The price-of-replacements lever is separate from the pipeline.
+```
+**3/6** _(fact)_ · 247 chars
+```
+The new floor scales differently across firm sizes. DOSM: MSMEs are 39.5% of GDP and 48.7% of employment in 2024. Category I foreign hires now face double the threshold. The official FAQ says monitoring will use documentation and periodic reports.
+```
+**4/6** _(fact)_ · 149 chars
+```
+Singapore's EP floor starts at SGD5,600 (about RM17,400) for most sectors and SGD6,200 (about RM19,300) in finance, for applicants aged 23 and under.
+```
+**5/6** _(reframe)_ · 160 chars
+```
+The salary floor adjusts the price of foreign replacement. The pipeline question (graduates, retention, brain-drain destinations) is a separate set of policies.
+```
+**6/6** _(view — ONLY post with the link)_ · 217 chars
+```
+Protecting Malaysian jobs is a legitimate aim. The risk is that protection without parallel pipeline investment becomes paper compliance rather than specialist development.
+
+https://thefourthangle.pages.dev/issue/1956
+```
+
 ### Issue 1944 — RM2.27 Billion, 25 Charges, One Verdict, and the Reform Bill Still Unpassed
 
 > ⚡ **Reactive: topic is live in the radar** (ag-pp separation bill pushed to 2027, says azalina. law and institutional reform minister ). Post now, don't wait for a slot.
@@ -1052,6 +1382,44 @@ If the discount is a national priority, the fairer debate is whether to fund it 
 https://thefourthangle.pages.dev/issue/1625
 ```
 
+### Issue 1618 — Islamic-State Debate Returns as PAS Anchors PN State Governments in Northern Malaysia
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1618-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1618`
+
+**1/7** _(hook — attach image, NO link)_ · 123 chars
+```
+PAS heads three northern state governments: Kelantan, Terengganu and Kedah. The Islamic-state debate is back on the agenda.
+```
+**2/7** _(fact)_ · 266 chars
+```
+The Federal Constitution limits Shariah courts to State List matters, including family law and offences against the precepts of Islam. Nik Elin (2024) voided Kelantan provisions touching federal criminal jurisdiction. The State List boundary is the controlling test.
+```
+**3/7** _(fact)_ · 142 chars
+```
+The Federal Court said Nik Elin had nothing to do with the position of Islam or the Shariah courts. It asked which legislature held the power.
+```
+**4/7** _(fact)_ · 150 chars
+```
+Polls on Islamic law in Malaysia turn on the question asked. Pew (2013) reported 86% of Malaysian Muslims it surveyed favoured sharia as official law.
+```
+**5/7** _(reframe)_ · 132 chars
+```
+The secular-versus-Islamic binary asks the wrong question. Polls that separate sharia in principle from hudud get different answers.
+```
+**6/7** _(analogy)_ · 144 chars
+```
+Like asking a country to choose between two rooms in a house that has 15. The binary framing erases the space where most positions actually sit.
+```
+**7/7** _(view — ONLY post with the link)_ · 198 chars
+```
+The constitution already accommodates Islamic law within limits. The real debate is the scope of dual jurisdiction, and who decides where the line falls.
+
+https://thefourthangle.pages.dev/issue/1618
+```
+
 ### Issue 1325 — Maternal Citizenship Amendment Passed 2024; March 2025 Court Settlement Covered Pre-Amendment Cases
 
 > ⚡ **Reactive: topic is live in the radar** (court rejects bid to compel banks to return rm400mil assets to chinese national. judge cit). Post now, don't wait for a slot.
@@ -1084,6 +1452,44 @@ The story is no longer 'will the government recognise mothers'. It is which resi
 Parliament voted to end the central injustice in 2024 and the 2025 settlement gave earlier children a route. At October 2026 the amendment still had no start date.
 
 https://thefourthangle.pages.dev/issue/1325
+```
+
+### Issue 1298 — SOSMA Renewal Cycles: Section 4(11) Requires 5-Year Parliamentary Review of Section 4(5) Detention
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1298-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1298`
+
+**1/7** _(hook — attach image, NO link)_ · 122 chars
+```
+SOSMA Section 4(11) requires Parliament to extend or let lapse the 28-day pre-charge detention authority every five years.
+```
+**2/7** _(fact)_ · 260 chars
+```
+SOSMA Section 4(11) sets the five-year review trigger for the Section 4(5) Superintendent-or-above detention power. The 2022 renewal was a motion put to a vote. Separately, in December 2025, a parliamentary select committee urged a review of the 28-day period.
+```
+**3/7** _(fact)_ · 260 chars
+```
+The Home Minister counted 6,892 SOSMA detentions from 2012 to 2025. Suaram reports 20-28% of SOSMA detainees are released without charge. The count did not exist at the 2022 renewal vote: it came in a March 2026 written reply, which Suaram cited in April 2026.
+```
+**4/7** _(fact)_ · 133 chars
+```
+Civil-society organisations (Bar Council, Suaram, Lawyers for Liberty) have publicly urged MPs to reject the renewal or repeal SOSMA.
+```
+**5/7** _(reframe)_ · 139 chars
+```
+The renewal mechanism extends an investigative-detention authority. It is not designed to revisit whether the authority should still exist.
+```
+**6/7** _(analogy)_ · 172 chars
+```
+Like renewing a licence with a tick-box form: the paperwork advances, the underlying decision is never re-examined. Renewal procedure is not the same as substantive review.
+```
+**7/7** _(view — ONLY post with the link)_ · 215 chars
+```
+A law permitting 28-day pre-charge detention warrants substantive review at every renewal, anchored on official detention counts and Suaram's release-without-charge data.
+
+https://thefourthangle.pages.dev/issue/1298
 ```
 
 ### Issue 1294 — Six States and Federal Territories Named in Legal Challenge Over Post-Indira Conversion Laws
@@ -1156,6 +1562,44 @@ Like a registered-person watchlist decided by an appointed committee, with deten
 Judges, not legislators, reopened POCA detention to court review. Two-year renewable detention without trial remains the law.
 
 https://thefourthangle.pages.dev/issue/1292
+```
+
+### Issue 1267 — Malaysia Hosts 2.13 Million Registered Migrant Workers, Three Years at Tier 2 on Trafficking
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1267-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1267`
+
+**1/7** _(hook — attach image, NO link)_ · 270 chars
+```
+Malaysia hosts 2.13 million registered migrant workers. The US TIP Report keeps flagging the same forced-labour patterns. The 2026 TIP Report kept Malaysia at Tier 2. The 2025 report found no labour-trafficking prosecutions in palm oil or disposable-glove manufacturing.
+```
+**2/7** _(fact)_ · 140 chars
+```
+Since 1 September 2022 the Employment Act 1955 has covered anyone on a contract of service in Peninsular Malaysia, foreign workers included.
+```
+**3/7** _(fact)_ · 266 chars
+```
+The US TIP Report's Tier 2 status reflects increasing efforts but unmet minimum standards in several key areas. Convictions fell to 26 from 54 in the 2025 report, then rose to 36 in the 2026 report, which found no employment agency prosecuted for recruitment abuses.
+```
+**4/7** _(fact)_ · 211 chars
+```
+Foreign workers are officially allowed in manufacturing, construction, agriculture, plantations and services. MOF end-August 2024: Bangladesh 37.8%, Indonesia 23.7% and Nepal 16.7% were the top source countries.
+```
+**5/7** _(reframe)_ · 138 chars
+```
+Tier 2 is not a passing grade. Malaysia sat at Tier 3 in 2014 and again in 2021 and 2022, and still falls short of TVPA minimum standards.
+```
+**6/7** _(analogy)_ · 200 chars
+```
+Like a factory that treats its workers' welfare as a compliance line item: essential to hire, not to protect. Documentation buys access to labour but not enforcement of the protections already in law.
+```
+**7/7** _(view — ONLY post with the link)_ · 213 chars
+```
+Wider Employment Act coverage is necessary but not sufficient. The 2025 TIP asks Malaysia to identify victims in palm oil and gloves and to prosecute trafficking cases.
+
+https://thefourthangle.pages.dev/issue/1267
 ```
 
 ### Issue 1265 — Article 15A Citizenship Applications: No Published Success Criteria, Documented Multi-Year Waits
@@ -1268,6 +1712,44 @@ Akaun Fleksibel helps short-term liquidity; EPF data show most use was for essen
 https://thefourthangle.pages.dev/issue/1190
 ```
 
+### Issue 1128 — Gig Workers Act 872: SOCSO Coverage Extended, EPF Retirement Still Missing
+
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1128-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1128`
+
+**1/7** _(hook — attach image, NO link)_ · 132 chars
+```
+Act 872 creates Malaysia's first dedicated gig-worker legal framework, extending SOCSO self-employment coverage to platform workers.
+```
+**2/7** _(fact)_ · 124 chars
+```
+Mandatory SOCSO accident and disability protection: platforms must register workers and remit contributions on their behalf.
+```
+**3/7** _(fact)_ · 112 chars
+```
+EPF retirement contributions are NOT included in this first phase. The long-tail income gap remains unaddressed.
+```
+**4/7** _(fact)_ · 148 chars
+```
+DOSM's 2025 survey counts 3.28 million people in informal employment, down from 3.45 million in 2023. Gig workers fall inside the informal universe.
+```
+**5/7** _(reframe)_ · 137 chars
+```
+The 'no social-security protection' framing is now narrower. The remaining gap is retirement adequacy, which platforms still do not fund.
+```
+**6/7** _(analogy)_ · 269 chars
+```
+Like adding seatbelts but skipping the crumple zone. The cheapest accident protection is in place; long-term retirement protection is not. Accident insurance is the easiest gig-economy reform. Retirement adequacy is the hardest, and the new framework does not touch it.
+```
+**7/7** _(view — ONLY post with the link)_ · 217 chars
+```
+Phase 1 made platforms collect SOCSO deductions. Budget 2027 answered retirement only with voluntary EPF matching for drivers; mandatory coverage remains the open question.
+
+https://thefourthangle.pages.dev/issue/1128
+```
+
 ### Issue 1102 — Subsidy Rationalisation Savings Cited at ~RM15.5B by Budget 2026; Delivery Audit Still Limited
 
 > ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
@@ -1304,43 +1786,6 @@ Like fixing a leaky pipe and announcing the savings before anyone independent ha
 A reform proposal: stand up an independent audit publishing per-cohort delivery accuracy, separate from the implementing ministries' self-reporting.
 
 https://thefourthangle.pages.dev/issue/1102
-```
-
-### Issue 2023 — Japan plans CO2 storage off Malaysia; 10 years or more after closure, the Government takes over
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2023-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2023`
-
-**1/7** _(hook — attach image, NO link)_ · 162 chars
-```
-Japan picked three projects in 2024 to store about 10 million tonnes of CO2 a year off Malaysia. The deal to ship it there was still being finalised in September.
-```
-**2/7** _(fact)_ · 161 chars
-```
-On 23 Oct 2026 Petronas, TotalEnergies and Mitsui signed a joint venture agreement for a CO2 storage hub off Peninsular Malaysia's east coast, up to 5 Mt a year.
-```
-**3/7** _(fact)_ · 146 chars
-```
-Federal rules hand a closed site's monitoring and repair to the Government at least 10 years after closure, once its CO2 is shown to be contained.
-```
-**4/7** _(fact)_ · 167 chars
-```
-Sarawak's 2022 rules set at least 20 years before handover, shorter only if containment is proven, and charge a contribution sized to cover the state's costs after it.
-```
-**5/7** _(reframe)_ · 153 chars
-```
-The asymmetry is built in. The capturing country reports the climate gain; after handover, the country that buries the CO2 inherits the duty to watch it.
-```
-**6/7** _(analogy)_ · 171 chars
-```
-Think of a landlord who takes back a sealed storeroom only after the tenant has kept it ten years, proved it tight and paid in. From then on, the upkeep is the landlord's.
-```
-**7/7** _(view — ONLY post with the link)_ · 209 chars
-```
-Malaysia has written who watches a closed reservoir, and when. Before the first import permit, publish the levy rate and the Japan terms so Malaysians see who pays.
-
-https://thefourthangle.pages.dev/issue/2023
 ```
 
 ### Issue 2016 — Peninsular data centres got their own water tariff in 2025. Still no EIA category
@@ -1627,43 +2072,6 @@ The Sultan-in-Council route is constitutional. The Akta would borrow from a law 
 https://thefourthangle.pages.dev/issue/1999
 ```
 
-### Issue 1998 — Malaysia's flood bill fell 32% in 2025. The bill was 10 times larger four years ago.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1998-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1998`
-
-**1/7** _(hook — attach image, NO link)_ · 140 chars
-```
-Malaysia's flood damage bill fell 32% in 2025 to RM636.9 million. The same DOSM series put 2021 at RM6.1 billion, ten times the 2025 number.
-```
-**2/7** _(fact)_ · 117 chars
-```
-DOSM put total flood losses at RM636.9M for 2025, down 31.8% from RM933.4M in 2024 and equal to 0.03% of nominal GDP.
-```
-**3/7** _(fact)_ · 154 chars
-```
-Public-asset damage rose 25.3% to RM380.2M in 2025 while household losses fell 50.6% to RM183.8M. Public infrastructure now carries about 60% of the bill.
-```
-**4/7** _(fact)_ · 261 chars
-```
-Parliament's Public Accounts Committee found the RM129 million first phase of the national flood warning programme unjustified, citing inaccurate forecasts. The PAC reported in March 2024. The ministry in charge replied that Phase 1 had achieved its objectives.
-```
-**5/7** _(reframe)_ · 112 chars
-```
-Same states top the damage table every year. Same projects miss every deadline. A number narrower than the cost.
-```
-**6/7** _(analogy)_ · 203 chars
-```
-Think of a household whose repair bill drops because the dam meant to protect it now leaks straight into the public works budget. Less household pain. A larger public claim. A dam nobody finished fixing.
-```
-**7/7** _(view — ONLY post with the link)_ · 225 chars
-```
-The bill fell. The bill was ten times larger four years ago. The flood warning programme's first phase cost RM129 million, and Parliament's spending watchdog called it unjustified.
-
-https://thefourthangle.pages.dev/issue/1998
-```
-
 ### Issue 1995 — Singapore's chip case: four people and four firms charged. No Malaysian operator publicly charged.
 
 - **Status:** PENDING
@@ -1736,43 +2144,6 @@ Like checking permits at the front door while every window is open. The permit l
 The dollar is now software. Six licensed exchanges do not list it. US sanctions can freeze it. Bank Negara has not published the count.
 
 https://thefourthangle.pages.dev/issue/1994
-```
-
-### Issue 1993 — Rafizi and Nik Nazmi resigned. The Constitution lets both seats stay empty.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1993-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1993`
-
-**1/7** _(hook — attach image, NO link)_ · 139 chars
-```
-Two ex-ministers quit PKR and took over an existing party with no MPs. The buried line: their two seats can lawfully stay empty until GE16.
-```
-**2/7** _(fact)_ · 248 chars
-```
-Pandan and Setiawangsa are set to vacate on 18 May. Article 54(1) lets seats sit empty with fewer than two years left. GE15 was 19 November 2022. The 15th Parliament first sat 19 December 2022; the two-year carve-out window opened 19 December 2025.
-```
-**3/7** _(fact)_ · 125 chars
-```
-Resign the seat first, leave the party second. The MPs say the sequence avoids Article 49A and may sidestep PKR's RM10M bond.
-```
-**4/7** _(fact)_ · 139 chars
-```
-The carve-out used to be six months. A constitutional amendment expanded it to two years. Shad Saleem Faruqi called the change regrettable.
-```
-**5/7** _(reframe)_ · 148 chars
-```
-Anti-hopping was sold as protecting the voter's mandate. Resign the seat before the party, and the sequence circumvents the law without breaking it.
-```
-**6/7** _(analogy)_ · 158 chars
-```
-Like a residents' association chairman resigning 18 months before the AGM, with by-laws blocking any election before then. The chair, by default, stays empty.
-```
-**7/7** _(view — ONLY post with the link)_ · 221 chars
-```
-Two Klang Valley seats may sit empty until the next general election because the Constitution permits it by default. Parliament wrote that rule; only Parliament can revisit it.
-
-https://thefourthangle.pages.dev/issue/1993
 ```
 
 ### Issue 1987 — Median MP is 52; Malaysia's median age is 31. A PM term limit fell two votes short.
@@ -1960,43 +2331,6 @@ RM31.3B recovered is real. Reading 74.5% as a scandal nearly settled outruns wha
 https://thefourthangle.pages.dev/issue/1979
 ```
 
-### Issue 1978 — Court Filings Rose 63% in Four Years. The Chief Justice Has Named the Crisis.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1978-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1978`
-
-**1/7** _(hook — attach image, NO link)_ · 135 chars
-```
-Criminal case filings across Malaysia's courts rose from 1.5 million in 2021 to 2.5 million by November 2025, a 63% jump in four years.
-```
-**2/7** _(fact)_ · 140 chars
-```
-Heidy Quah won her free-speech case in 2025. In February 2026 the Federal Court restored the law's words, but narrowed how they can be used.
-```
-**3/7** _(fact)_ · 135 chars
-```
-Federal Court April 2026: seven prisoners convicted as minors lost their bid to challenge indefinite detention. The youngest is now 27.
-```
-**4/7** _(fact)_ · 158 chars
-```
-The Chief Justice has named the crisis. He told judges to deliver judgments on time or take 'a dignified exit.' Through the June recess, registries stay open.
-```
-**5/7** _(reframe)_ · 97 chars
-```
-Justice delayed is justice denied. But delay is not random, and someone decides whose case waits.
-```
-**6/7** _(analogy)_ · 265 chars
-```
-Imagine a hospital that has nearly doubled its admissions but not its doctors. Some patients are seen quickly. Others wait through their illness. The ones seen first are not always the ones whose case is most urgent. Triage is itself a choice, and someone makes it.
-```
-**7/7** _(view — ONLY post with the link)_ · 205 chars
-```
-The Chief Justice has named the crisis and unveiled a 10-year reform plan. The harder test is whether the cases that get heard match the ones that most need to.
-
-https://thefourthangle.pages.dev/issue/1978
-```
-
 ### Issue 1977 — Johor Voted 40-16 to Add Five Appointed Assemblymen After Legal Adviser Said No
 
 - **Status:** PENDING
@@ -2069,80 +2403,6 @@ Before anyone can say whether a Ruler was lawfully removed, someone must settle 
 The DKU and the AGC call the 19 April move invalid; its backers say it stands. No court has ruled on the merits, and in October the four dropped their own suit.
 
 https://thefourthangle.pages.dev/issue/1976
-```
-
-### Issue 1974 — DOE chief charged with taking RM100K over an EIA exemption, on a road that killed nine
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1974-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1974`
-
-**1/7** _(hook — attach image, NO link)_ · 115 chars
-```
-Malaysia's top two environmental regulators are charged. The DG allegedly took RM100,000 to consider an EIA bypass.
-```
-**2/7** _(fact)_ · 252 chars
-```
-The DG asked for 3,000 more pollution-control staff. Fourteen months later he allegedly took RM100,000 cash at his office. DOE runs 1,100 officers for 60,000 facilities, a 1:55 ratio. Until the ban, e-waste import exemptions sat at the DG's discretion.
-```
-**3/7** _(fact)_ · 244 chars
-```
-MACC says e-waste smuggling ran for about five years. Six days after the DG's arrest, Malaysia banned all e-waste imports. MACC froze RM10.2M in 16 accounts. Ban announced Feb 4, gazetted effective Apr 1. 800+ containers stranded at Port Klang.
-```
-**4/7** _(fact)_ · 213 chars
-```
-The DG faces up to 20 years under the MACC Act; the deputy, up to 2 years per count under the Penal Code. The alleged payments to the deputy ran over two years. MACC detained six e-waste company owners in January.
-```
-**5/7** _(reframe)_ · 127 chars
-```
-Bribery charges put two officials in the dock. The road's 2018 dead, most of them foreign workers, had no say in its approvals.
-```
-**6/7** _(analogy)_ · 245 chars
-```
-Like learning the building inspector is accused of taking bribes to skip the fire exits, after the building already burned down. The charges don't answer how many other approvals were compromised, or whether Sabah and Sarawak face the same risk.
-```
-**7/7** _(view — ONLY post with the link)_ · 176 chars
-```
-The fix is independent environmental courts and community standing to challenge approvals, not more staff for a captured regulator.
-
-https://thefourthangle.pages.dev/issue/1974
-```
-
-### Issue 1973 — Bestinet ran Malaysia's visa system: RM400M to founder's firms, no contract, Interpol arrest request
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1973-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1973`
-
-**1/7** _(hook — attach image, NO link)_ · 137 chars
-```
-One firm runs Malaysia's migrant visa system. Its founder faced an Interpol arrest request. The government extended its contract to 2031.
-```
-**2/7** _(fact)_ · 125 chars
-```
-Six years with no signed contract. Then the per-worker fee was set at RM215, more than double the government's own RM86 rate.
-```
-**3/7** _(fact)_ · 234 chars
-```
-Bangladesh sought the founder's arrest via Interpol. Malaysia asked Bangladesh to drop its trafficking probes to protect its TIP ranking. A 2023 ILO survey found 29% of migrant domestic workers in Malaysia in forced-labour conditions.
-```
-**4/7** _(fact)_ · 160 chars
-```
-Zahid was Home Minister in 2015, when Bangladeshi recruitment was cut to 10 agencies. Six sources told Bloomberg he handled the politics. He denies involvement.
-```
-**5/7** _(reframe)_ · 90 chars
-```
-Why did Malaysia's migrant visa system run for nearly six years without a signed contract?
-```
-**6/7** _(analogy)_ · 267 chars
-```
-Like outsourcing passport control to a toll-booth operator who cut wait times, then learning it charges more than double the approved rate and ran six years without a contract. Speed built on worker debt bondage is not efficiency. It is exploitation with a dashboard.
-```
-**7/7** _(view — ONLY post with the link)_ · 173 chars
-```
-The fix exists: open tendering, employer-pays enforcement, cooperation with Bangladesh. No coalition will accept the disruption.
-
-https://thefourthangle.pages.dev/issue/1973
 ```
 
 ### Issue 1970 — Penang's 520% tourism surge: who counts the arrivals and who pays the rent
@@ -2347,72 +2607,6 @@ The fix is a permanent independent oversight body for MACC. But that requires a 
 https://thefourthangle.pages.dev/issue/1961
 ```
 
-### Issue 1959 — The Sabah claim that won't die: what Malaysia won, and what no court has settled
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1959-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1959`
-
-**1/6** _(hook — attach image, NO link)_ · 122 chars
-```
-The Philippines still claims Sabah. Malaysia has won every court case. None has ruled on the core question: sale or lease?
-```
-**2/6** _(fact)_ · 125 chars
-```
-One word, 'ceded' or 'leased', in an 1878 document has generated 148 years of dispute. No court has been asked to rule on it.
-```
-**3/6** _(fact)_ · 264 chars
-```
-In 2013, armed followers of a Sulu claimant invaded eastern Sabah: 78 casualties, by Malaysia's count. The claim has produced armed incursion within living memory. Malaysia's official Sulu case portal says the attack prompted it to end the annual cession payments.
-```
-**4/6** _(fact)_ · 131 chars
-```
-Sabah's leaders across parties reject the claim. Early 2020 census figures counted 810,443 foreigners, 23.7% of the state's people.
-```
-**5/6** _(reframe)_ · 151 chars
-```
-The real question is not who owns Sabah. Self-determination and 63 years of statehood answer that. It is why two nations keep a 148-year dispute alive.
-```
-**6/6** _(view — ONLY post with the link)_ · 186 chars
-```
-Malaysia wins on law. The Philippines loses on law. The people who pay (stateless families, border communities) have no seat at either table.
-
-https://thefourthangle.pages.dev/issue/1959
-```
-
-### Issue 1958 — One Death, Six Proposals, Thin Data: Malaysia's Drunk Driving Blind Spot
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1958-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1958`
-
-**1/6** _(hook — attach image, NO link)_ · 125 chars
-```
-A drunk, drugged driver killed a father of three. Politicians demanded the death penalty. The penalty is already 10-15 years.
-```
-**2/6** _(fact)_ · 253 chars
-```
-149 DUI crash cases charged from 2021 to September 2024. 1,261 DUI convictions in 11 months of 2025. Neither figure counts breath tests. The 149 covers Section 44 only (death or injury). The 1,261 spans Sections 44, 45 and 45A, January to November 2025.
-```
-**3/6** _(fact)_ · 134 chars
-```
-12 fatal crashes caused by drunk road users in 2024, 0.19% of all fatal crashes. Testing is discretionary. The real number is unknown.
-```
-**4/6** _(fact)_ · 134 chars
-```
-4,340 motorcyclists killed in 2025. 13.7% of accidents, 66.4% of deaths. The gig economy's youngest workers on the deadliest vehicles.
-```
-**5/6** _(reframe)_ · 164 chars
-```
-Penalties already exist. The real question is whether Malaysia detects drunk drivers before they kill, and whether alcohol is even the main killer of motorcyclists.
-```
-**6/6** _(view — ONLY post with the link)_ · 224 chars
-```
-Deterrence requires detection. Compensation requires architecture. 4,340 motorcyclists died in 2025: most sober, on roads not built for them, riding because they had no other way.
-
-https://thefourthangle.pages.dev/issue/1958
-```
-
 ### Issue 1957 — BYD Stalled, Proton Shielded, Affordable Local EVs Fenced Off: Who Wins?
 
 - **Status:** PENDING
@@ -2448,39 +2642,6 @@ Like building a wall around a garden. The wall keeps competitors out, but it als
 700,000 jobs deserve an honest transition, not a price floor that cordons off the affordable segment.
 
 https://thefourthangle.pages.dev/issue/1957
-```
-
-### Issue 1956 — Expat Salary Floor Doubles to RM20K from 1 June 2026; The Pipeline Question Remains
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1956-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1956`
-
-**1/6** _(hook — attach image, NO link)_ · 268 chars
-```
-Malaysia doubles the Category I Employment Pass minimum salary to RM20,000 from 1 June 2026. Official framing: focus expatriate hiring on high-impact expertise. Replacement plans (training, mentoring, documentation) now start 1 January 2027, after a May 2026 deferral.
-```
-**2/6** _(fact)_ · 252 chars
-```
-Semiconductor target: 60,000 highly skilled engineers by 2030, under the National Semiconductor Strategy. World Bank documents Malaysian brain drain, with Singapore as the main destination. The price-of-replacements lever is separate from the pipeline.
-```
-**3/6** _(fact)_ · 247 chars
-```
-The new floor scales differently across firm sizes. DOSM: MSMEs are 39.5% of GDP and 48.7% of employment in 2024. Category I foreign hires now face double the threshold. The official FAQ says monitoring will use documentation and periodic reports.
-```
-**4/6** _(fact)_ · 149 chars
-```
-Singapore's EP floor starts at SGD5,600 (about RM17,400) for most sectors and SGD6,200 (about RM19,300) in finance, for applicants aged 23 and under.
-```
-**5/6** _(reframe)_ · 160 chars
-```
-The salary floor adjusts the price of foreign replacement. The pipeline question (graduates, retention, brain-drain destinations) is a separate set of policies.
-```
-**6/6** _(view — ONLY post with the link)_ · 217 chars
-```
-Protecting Malaysian jobs is a legitimate aim. The risk is that protection without parallel pipeline investment becomes paper compliance rather than specialist development.
-
-https://thefourthangle.pages.dev/issue/1956
 ```
 
 ### Issue 1955 — Government Raya Open Houses Cancelled: Modest Savings, Real Trade-offs
@@ -2813,43 +2974,6 @@ Malaysia has had this conversation in fragments. A more honest framing is which 
 https://thefourthangle.pages.dev/issue/1626
 ```
 
-### Issue 1618 — Islamic-State Debate Returns as PAS Anchors PN State Governments in Northern Malaysia
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1618-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1618`
-
-**1/7** _(hook — attach image, NO link)_ · 123 chars
-```
-PAS heads three northern state governments: Kelantan, Terengganu and Kedah. The Islamic-state debate is back on the agenda.
-```
-**2/7** _(fact)_ · 266 chars
-```
-The Federal Constitution limits Shariah courts to State List matters, including family law and offences against the precepts of Islam. Nik Elin (2024) voided Kelantan provisions touching federal criminal jurisdiction. The State List boundary is the controlling test.
-```
-**3/7** _(fact)_ · 142 chars
-```
-The Federal Court said Nik Elin had nothing to do with the position of Islam or the Shariah courts. It asked which legislature held the power.
-```
-**4/7** _(fact)_ · 150 chars
-```
-Polls on Islamic law in Malaysia turn on the question asked. Pew (2013) reported 86% of Malaysian Muslims it surveyed favoured sharia as official law.
-```
-**5/7** _(reframe)_ · 132 chars
-```
-The secular-versus-Islamic binary asks the wrong question. Polls that separate sharia in principle from hudud get different answers.
-```
-**6/7** _(analogy)_ · 144 chars
-```
-Like asking a country to choose between two rooms in a house that has 15. The binary framing erases the space where most positions actually sit.
-```
-**7/7** _(view — ONLY post with the link)_ · 198 chars
-```
-The constitution already accommodates Islamic law within limits. The real debate is the scope of dual jurisdiction, and who decides where the line falls.
-
-https://thefourthangle.pages.dev/issue/1618
-```
-
 ### Issue 1445 — Medical Tourism Hit RM2.72B in 2024; 2030 Target RM12B, Public Specialist Shortages Persist
 
 - **Status:** PENDING
@@ -2885,80 +3009,6 @@ Like a restaurant that serves tourists a five-course meal while the kitchen staf
 Medical tourism is a legitimate export. The reform proposal: expand specialist supply alongside it, and consider local cross-subsidy at high-volume hospitals.
 
 https://thefourthangle.pages.dev/issue/1445
-```
-
-### Issue 1298 — SOSMA Renewal Cycles: Section 4(11) Requires 5-Year Parliamentary Review of Section 4(5) Detention
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1298-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1298`
-
-**1/7** _(hook — attach image, NO link)_ · 122 chars
-```
-SOSMA Section 4(11) requires Parliament to extend or let lapse the 28-day pre-charge detention authority every five years.
-```
-**2/7** _(fact)_ · 260 chars
-```
-SOSMA Section 4(11) sets the five-year review trigger for the Section 4(5) Superintendent-or-above detention power. The 2022 renewal was a motion put to a vote. Separately, in December 2025, a parliamentary select committee urged a review of the 28-day period.
-```
-**3/7** _(fact)_ · 260 chars
-```
-The Home Minister counted 6,892 SOSMA detentions from 2012 to 2025. Suaram reports 20-28% of SOSMA detainees are released without charge. The count did not exist at the 2022 renewal vote: it came in a March 2026 written reply, which Suaram cited in April 2026.
-```
-**4/7** _(fact)_ · 133 chars
-```
-Civil-society organisations (Bar Council, Suaram, Lawyers for Liberty) have publicly urged MPs to reject the renewal or repeal SOSMA.
-```
-**5/7** _(reframe)_ · 139 chars
-```
-The renewal mechanism extends an investigative-detention authority. It is not designed to revisit whether the authority should still exist.
-```
-**6/7** _(analogy)_ · 172 chars
-```
-Like renewing a licence with a tick-box form: the paperwork advances, the underlying decision is never re-examined. Renewal procedure is not the same as substantive review.
-```
-**7/7** _(view — ONLY post with the link)_ · 215 chars
-```
-A law permitting 28-day pre-charge detention warrants substantive review at every renewal, anchored on official detention counts and Suaram's release-without-charge data.
-
-https://thefourthangle.pages.dev/issue/1298
-```
-
-### Issue 1267 — Malaysia Hosts 2.13 Million Registered Migrant Workers, Three Years at Tier 2 on Trafficking
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1267-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1267`
-
-**1/7** _(hook — attach image, NO link)_ · 270 chars
-```
-Malaysia hosts 2.13 million registered migrant workers. The US TIP Report keeps flagging the same forced-labour patterns. The 2026 TIP Report kept Malaysia at Tier 2. The 2025 report found no labour-trafficking prosecutions in palm oil or disposable-glove manufacturing.
-```
-**2/7** _(fact)_ · 140 chars
-```
-Since 1 September 2022 the Employment Act 1955 has covered anyone on a contract of service in Peninsular Malaysia, foreign workers included.
-```
-**3/7** _(fact)_ · 266 chars
-```
-The US TIP Report's Tier 2 status reflects increasing efforts but unmet minimum standards in several key areas. Convictions fell to 26 from 54 in the 2025 report, then rose to 36 in the 2026 report, which found no employment agency prosecuted for recruitment abuses.
-```
-**4/7** _(fact)_ · 211 chars
-```
-Foreign workers are officially allowed in manufacturing, construction, agriculture, plantations and services. MOF end-August 2024: Bangladesh 37.8%, Indonesia 23.7% and Nepal 16.7% were the top source countries.
-```
-**5/7** _(reframe)_ · 138 chars
-```
-Tier 2 is not a passing grade. Malaysia sat at Tier 3 in 2014 and again in 2021 and 2022, and still falls short of TVPA minimum standards.
-```
-**6/7** _(analogy)_ · 200 chars
-```
-Like a factory that treats its workers' welfare as a compliance line item: essential to hire, not to protect. Documentation buys access to labour but not enforcement of the protections already in law.
-```
-**7/7** _(view — ONLY post with the link)_ · 213 chars
-```
-Wider Employment Act coverage is necessary but not sufficient. The 2025 TIP asks Malaysia to identify victims in palm oil and gloves and to prosecute trafficking cases.
-
-https://thefourthangle.pages.dev/issue/1267
 ```
 
 ### Issue 1247 — Sabah Statelessness: 500,000 to 1 Million People by a 2022 Estimate; No Official Count
@@ -3099,43 +3149,6 @@ The interoperability question is already half-answered: DuitNow QR is the nation
 Adoption is not protection. The infrastructure works. The guardrails on merchant fees, BNPL supervision, and meaningful consent are still being assembled.
 
 https://thefourthangle.pages.dev/issue/1146
-```
-
-### Issue 1128 — Gig Workers Act 872: SOCSO Coverage Extended, EPF Retirement Still Missing
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1128-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1128`
-
-**1/7** _(hook — attach image, NO link)_ · 132 chars
-```
-Act 872 creates Malaysia's first dedicated gig-worker legal framework, extending SOCSO self-employment coverage to platform workers.
-```
-**2/7** _(fact)_ · 124 chars
-```
-Mandatory SOCSO accident and disability protection: platforms must register workers and remit contributions on their behalf.
-```
-**3/7** _(fact)_ · 112 chars
-```
-EPF retirement contributions are NOT included in this first phase. The long-tail income gap remains unaddressed.
-```
-**4/7** _(fact)_ · 148 chars
-```
-DOSM's 2025 survey counts 3.28 million people in informal employment, down from 3.45 million in 2023. Gig workers fall inside the informal universe.
-```
-**5/7** _(reframe)_ · 137 chars
-```
-The 'no social-security protection' framing is now narrower. The remaining gap is retirement adequacy, which platforms still do not fund.
-```
-**6/7** _(analogy)_ · 269 chars
-```
-Like adding seatbelts but skipping the crumple zone. The cheapest accident protection is in place; long-term retirement protection is not. Accident insurance is the easiest gig-economy reform. Retirement adequacy is the hardest, and the new framework does not touch it.
-```
-**7/7** _(view — ONLY post with the link)_ · 217 chars
-```
-Phase 1 made platforms collect SOCSO deductions. Budget 2027 answered retirement only with voluntary EPF matching for drivers; mandatory coverage remains the open question.
-
-https://thefourthangle.pages.dev/issue/1128
 ```
 
 ### Issue 1043 — When states override environmental law, the environment has no government
