@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-16T14:12:07.170Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-16T16:11:53.731Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -148,6 +148,44 @@ It is like a bank that promised a know-your-customer rule in 2015, studied it un
 The fine is raised in an account only party members may see, under a law that does not exist. Pakatan Harapan promised it in 2018; its government says 2027. One is a choice.
 
 https://thefourthangle.pages.dev/issue/2013
+```
+
+### Issue 2010 — Tabung Haji's RM3.4b profit in 2017 was a RM1.4b loss, a Royal Commission found
+
+> ⚡ **Reactive: topic is live in the radar** (ltat plans bplant stake sale to cut debt, improve returns. chief executive ashraf radzi sa). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2010-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2010`
+
+**1/7** _(hook — attach image, NO link)_ · 130 chars
+```
+Tabung Haji declared a RM3.4 billion profit for 2017 and paid hibah on it. A Royal Commission found 2017 was a RM1.4 billion loss.
+```
+**2/7** _(fact)_ · 153 chars
+```
+The commission found the chairman and several board members from 2014 to 2018 came from among politicians. The Act sets no competence test for the board.
+```
+**3/7** _(fact)_ · 149 chars
+```
+PwC's table shows the fund short after every payout from 2014. In 2017 it paid RM3.32 billion and ended RM4.09 billion short; hibah fell 72% in 2018.
+```
+**4/7** _(fact)_ · 152 chars
+```
+One section 22 test: assets cover liabilities. Depositors' money sat as equity from 2010; the books appeared to pass. The commission: misrepresentation.
+```
+**5/7** _(reframe)_ · 176 chars
+```
+On page 199 the commission asked the Government to consider publishing what it could. The report stayed classified almost four years. The stated reason: depositors might panic.
+```
+**6/7** _(analogy)_ · 148 chars
+```
+A savings fund loosens its write-down rule twice in a year, pays out on the result, then keeps the inspector's report in a drawer lest savers worry.
+```
+**7/7** _(view — ONLY post with the link)_ · 223 chars
+```
+Tabung Haji says it now pays on audited accounts. The politician ban has yet to reach Parliament. Four years of hibah rested on numbers the commission says the Act never allowed.
+
+https://thefourthangle.pages.dev/issue/2010
 ```
 
 ### Issue 2009 — Malaysia names Mossad suspects, but no court has convicted one of spying
@@ -450,44 +488,6 @@ Eight years to agree on splitting the office. Deciding who confirms the new pros
 https://thefourthangle.pages.dev/issue/1997
 ```
 
-### Issue 1996 — MATRADE briefed +9.3% trade and a 30.4% West Asia drop in one room. Press filed two stories.
-
-> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1996-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1996`
-
-**1/7** _(hook — attach image, NO link)_ · 262 chars
-```
-MATRADE briefed two figures from one room on 21 April: March trade up 9.3% to RM272.95 billion, Q1 West Asia trade down 30.4% to RM21.41 billion. Malay Mail, The Edge and Bernama carried the two figures in separate stories. West Asia is only 2.7% of total trade.
-```
-**2/7** _(fact)_ · 157 chars
-```
-DOSM put Q1 2026 total trade at RM789.85 billion. The RM21.41 billion West Asia total is 2.7% of that: a 30% fall in a sliver the aggregate barely registers.
-```
-**3/7** _(fact)_ · 232 chars
-```
-Inside that number: palm oil to Iran collapsed 86.1% to RM90 million. The UAE-Malaysia CEPA took effect only on 1 October 2025. Palm products were 62.4% of exports to Iran. The UAE deal targets US$13.5 billion non-oil trade by 2032.
-```
-**4/7** _(fact)_ · 158 chars
-```
-Reezal added a caveat: direct West Asia exposure stayed limited, but indirect costs (freight, war-risk premiums, goods prices) could weigh on competitiveness.
-```
-**5/7** _(reframe)_ · 171 chars
-```
-When 2.7% of trade can fall 30% without moving the headline, the question is not how bad the collapse looks. It is who counts as a lost market when the aggregate does not.
-```
-**6/7** _(analogy)_ · 161 chars
-```
-A city reports downtown traffic up 9% in March while one neighbourhood loses a third of its shops. Both figures are true. The city map decides which one is news.
-```
-**7/7** _(view — ONLY post with the link)_ · 127 chars
-```
-Both figures are true. The exporters who lost the channel are not in the headline.
-
-https://thefourthangle.pages.dev/issue/1996
-```
-
 ### Issue 1995 — Singapore's chip case: four people and four firms charged. No Malaysian operator publicly charged.
 
 > ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
@@ -638,7 +638,7 @@ https://thefourthangle.pages.dev/issue/1991
 
 ### Issue 1990 — MACC recommended charges over the RM1.1B ARM chip deal. The deal continues.
 
-> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers dis). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1990-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1990`
@@ -1006,7 +1006,7 @@ https://thefourthangle.pages.dev/issue/1977
 
 ### Issue 1975 — E-money transactions hit 6.4 billion in 2025; PIDM does not directly insure the balances
 
-> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers dis). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1975-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1975`
@@ -1120,7 +1120,7 @@ https://thefourthangle.pages.dev/issue/1973
 
 ### Issue 1972 — RM82 billion in local currency trade sounds like de-dollarization; 76% of it is with one country
 
-> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1972-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1972`
@@ -1498,7 +1498,7 @@ https://thefourthangle.pages.dev/issue/1944
 
 ### Issue 1887 — 18.4 billion e-payments in 2025, yet 63% of non-urban Malaysians used cash daily in a 2021 survey
 
-> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1887-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1887`
@@ -1562,44 +1562,6 @@ A foundational concept that different parties read differently is not a fixed te
 Malaysia has had this conversation in fragments. A more honest framing is which constitutional provisions are being read together, and which are being read apart.
 
 https://thefourthangle.pages.dev/issue/1626
-```
-
-### Issue 1625 — Bumiputera Property Discount: A Cross-Subsidy Industry Calls Out, Not a Budget Line
-
-> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1625-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1625`
-
-**1/7** _(hook — attach image, NO link)_ · 125 chars
-```
-Bumiputera property discounts range from 5% to 15% depending on state. The mechanism is industry-funded, not Treasury-funded.
-```
-**2/7** _(fact)_ · 146 chars
-```
-A June 2020 REHDA survey cited in a CIDB-hosted report listed 6,121 Bumiputera quota units unsold; 46% had been on the market more than 36 months.
-```
-**3/7** _(fact)_ · 267 chars
-```
-Industry reports describe open-market Bumiputera discounts as not means-tested: buyers of homes priced RM1 million and above still get 5% to 15%. The mix of discount, quota and release rules varies by property type and state, making national generalisation difficult.
-```
-**4/7** _(fact)_ · 257 chars
-```
-Singapore's Ethnic Integration Policy applies quotas to buyers and sellers alike. Malaysia's discount applies on the buyer side only. Comparisons across systems require care: Singapore's policy targets neighbourhood mix; Malaysia's targets ownership access.
-```
-**5/7** _(reframe)_ · 169 chars
-```
-The question is not whether Bumiputera housing access is a national priority. It is whether a developer-administered cross-subsidy is the right instrument to deliver it.
-```
-**6/7** _(analogy)_ · 250 chars
-```
-Like a discount run by a retailer instead of a government voucher: the same household receives it, but the cost is collected from other shoppers, not from tax revenue. The instrument changes who pays, what is measured, and what can be debated openly.
-```
-**7/7** _(view — ONLY post with the link)_ · 201 chars
-```
-If the discount is a national priority, the fairer debate is whether to fund it from revenue. Industry-run cross-subsidies hide costs and complicate reform.
-
-https://thefourthangle.pages.dev/issue/1625
 ```
 
 ### Issue 1618 — Islamic-State Debate Returns as PAS Anchors PN State Governments in Northern Malaysia
@@ -1930,7 +1892,7 @@ https://thefourthangle.pages.dev/issue/1247
 
 ### Issue 1241 — SOSMA: 6,892 Detained 2012–2025 by Official Count; Suaram Says 20–28% Freed Without Charge
 
-> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1241-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1241`
@@ -1968,7 +1930,7 @@ https://thefourthangle.pages.dev/issue/1241
 
 ### Issue 1190 — EPF Flexible Account Withdrawals Reach RM14.79B by 30 June 2025
 
-> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1190-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1190`
@@ -2044,7 +2006,7 @@ https://thefourthangle.pages.dev/issue/1128
 
 ### Issue 1102 — Subsidy Rationalisation Savings Cited at ~RM15.5B by Budget 2026; Delivery Audit Still Limited
 
-> ⚡ **Reactive: topic is live in the radar** (semiconductor investments reach rm98.9bil as of june. the investment, trade and industry m). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (‘no more waiting’: anwar pledges rm18.7b to fast-track pan borneo highway and sabah amenit). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1102-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1102`
@@ -2324,43 +2286,6 @@ A haze law would not put out the fires; Putrajaya said so in 2023. Its point was
 https://thefourthangle.pages.dev/issue/2011
 ```
 
-### Issue 2010 — Tabung Haji's RM3.4b profit in 2017 was a RM1.4b loss, a Royal Commission found
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2010-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2010`
-
-**1/7** _(hook — attach image, NO link)_ · 130 chars
-```
-Tabung Haji declared a RM3.4 billion profit for 2017 and paid hibah on it. A Royal Commission found 2017 was a RM1.4 billion loss.
-```
-**2/7** _(fact)_ · 153 chars
-```
-The commission found the chairman and several board members from 2014 to 2018 came from among politicians. The Act sets no competence test for the board.
-```
-**3/7** _(fact)_ · 149 chars
-```
-PwC's table shows the fund short after every payout from 2014. In 2017 it paid RM3.32 billion and ended RM4.09 billion short; hibah fell 72% in 2018.
-```
-**4/7** _(fact)_ · 152 chars
-```
-One section 22 test: assets cover liabilities. Depositors' money sat as equity from 2010; the books appeared to pass. The commission: misrepresentation.
-```
-**5/7** _(reframe)_ · 176 chars
-```
-On page 199 the commission asked the Government to consider publishing what it could. The report stayed classified almost four years. The stated reason: depositors might panic.
-```
-**6/7** _(analogy)_ · 148 chars
-```
-A savings fund loosens its write-down rule twice in a year, pays out on the result, then keeps the inspector's report in a drawer lest savers worry.
-```
-**7/7** _(view — ONLY post with the link)_ · 223 chars
-```
-Tabung Haji says it now pays on audited accounts. The politician ban has yet to reach Parliament. Four years of hibah rested on numbers the commission says the Act never allowed.
-
-https://thefourthangle.pages.dev/issue/2010
-```
-
 ### Issue 2003 — Malaysia Targets 80% Rice Self-Sufficiency by 2030; the Rate Fell to 53% in 2024
 
 - **Status:** PENDING
@@ -2466,6 +2391,43 @@ Parliament repealed the ISA in 2012. The Akta would aim ISA-like detention witho
 The Sultan-in-Council route is constitutional. The Akta would borrow from a law Parliament repealed in 2012.
 
 https://thefourthangle.pages.dev/issue/1999
+```
+
+### Issue 1996 — MATRADE briefed +9.3% trade and a 30.4% West Asia drop in one room. Press filed two stories.
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1996-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1996`
+
+**1/7** _(hook — attach image, NO link)_ · 262 chars
+```
+MATRADE briefed two figures from one room on 21 April: March trade up 9.3% to RM272.95 billion, Q1 West Asia trade down 30.4% to RM21.41 billion. Malay Mail, The Edge and Bernama carried the two figures in separate stories. West Asia is only 2.7% of total trade.
+```
+**2/7** _(fact)_ · 157 chars
+```
+DOSM put Q1 2026 total trade at RM789.85 billion. The RM21.41 billion West Asia total is 2.7% of that: a 30% fall in a sliver the aggregate barely registers.
+```
+**3/7** _(fact)_ · 232 chars
+```
+Inside that number: palm oil to Iran collapsed 86.1% to RM90 million. The UAE-Malaysia CEPA took effect only on 1 October 2025. Palm products were 62.4% of exports to Iran. The UAE deal targets US$13.5 billion non-oil trade by 2032.
+```
+**4/7** _(fact)_ · 158 chars
+```
+Reezal added a caveat: direct West Asia exposure stayed limited, but indirect costs (freight, war-risk premiums, goods prices) could weigh on competitiveness.
+```
+**5/7** _(reframe)_ · 171 chars
+```
+When 2.7% of trade can fall 30% without moving the headline, the question is not how bad the collapse looks. It is who counts as a lost market when the aggregate does not.
+```
+**6/7** _(analogy)_ · 161 chars
+```
+A city reports downtown traffic up 9% in March while one neighbourhood loses a third of its shops. Both figures are true. The city map decides which one is news.
+```
+**7/7** _(view — ONLY post with the link)_ · 127 chars
+```
+Both figures are true. The exporters who lost the channel are not in the headline.
+
+https://thefourthangle.pages.dev/issue/1996
 ```
 
 ### Issue 1994 — Malaysia's six licensed exchanges list no dollar stablecoin. Malaysians hold them anyway.
@@ -3088,6 +3050,43 @@ The story is not 'budget ballooning'. The open question is whether the Budget 20
 Reducing the headline target does not eliminate cost-overrun risk. The test is whether construction from 2027 onwards stays close to the RM45 billion target.
 
 https://thefourthangle.pages.dev/issue/1751
+```
+
+### Issue 1625 — Bumiputera Property Discount: A Cross-Subsidy Industry Calls Out, Not a Budget Line
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1625-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1625`
+
+**1/7** _(hook — attach image, NO link)_ · 125 chars
+```
+Bumiputera property discounts range from 5% to 15% depending on state. The mechanism is industry-funded, not Treasury-funded.
+```
+**2/7** _(fact)_ · 146 chars
+```
+A June 2020 REHDA survey cited in a CIDB-hosted report listed 6,121 Bumiputera quota units unsold; 46% had been on the market more than 36 months.
+```
+**3/7** _(fact)_ · 267 chars
+```
+Industry reports describe open-market Bumiputera discounts as not means-tested: buyers of homes priced RM1 million and above still get 5% to 15%. The mix of discount, quota and release rules varies by property type and state, making national generalisation difficult.
+```
+**4/7** _(fact)_ · 257 chars
+```
+Singapore's Ethnic Integration Policy applies quotas to buyers and sellers alike. Malaysia's discount applies on the buyer side only. Comparisons across systems require care: Singapore's policy targets neighbourhood mix; Malaysia's targets ownership access.
+```
+**5/7** _(reframe)_ · 169 chars
+```
+The question is not whether Bumiputera housing access is a national priority. It is whether a developer-administered cross-subsidy is the right instrument to deliver it.
+```
+**6/7** _(analogy)_ · 250 chars
+```
+Like a discount run by a retailer instead of a government voucher: the same household receives it, but the cost is collected from other shoppers, not from tax revenue. The instrument changes who pays, what is measured, and what can be debated openly.
+```
+**7/7** _(view — ONLY post with the link)_ · 201 chars
+```
+If the discount is a national priority, the fairer debate is whether to fund it from revenue. Industry-run cross-subsidies hide costs and complicate reform.
+
+https://thefourthangle.pages.dev/issue/1625
 ```
 
 ### Issue 1229 — Kampung Baru Master Redevelopment Remains Unrealised; PKB Has Delivered Smaller Projects
