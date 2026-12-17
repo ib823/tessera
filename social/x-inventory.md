@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-17T02:15:20.005Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-17T04:13:09.020Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -1492,6 +1492,108 @@ Malaysia has the rails. The next decade is about whether consumer protection cat
 https://thefourthangle.pages.dev/issue/1887
 ```
 
+### Issue 1867 — MACC: 1MDB Recovery Reaches RM31.3 Billion, 74.5% of RM42B Losses
+
+> ⚡ **Reactive: topic is live in the radar** (construction firms face data centre jobs slowdown in 2027. data centre contracts projected). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1867-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1867`
+
+**1/6** _(hook — attach image, NO link)_ · 252 chars
+```
+1MDB total recovery has reached RM31.3 billion, 74.5% of the RM42 billion MACC estimates was misappropriated. MOF October 2025: RM20.71 billion of that came from settlements with Goldman Sachs, AmBank and JPMorgan; the rest from other asset recoveries.
+```
+**2/6** _(fact)_ · 244 chars
+```
+Goldman Sachs agreed to a USD3.9 billion settlement in 2020: USD2.5 billion cash plus a USD1.4 billion asset-recovery guarantee. It is the largest of Malaysia's three 1MDB bank settlements; AmBank paid RM2.83 billion and JPMorgan RM1.4 billion.
+```
+**3/6** _(fact)_ · 232 chars
+```
+Recovery flows from settlements with financial institutions and asset seizures across multiple jurisdictions. The US Department of Justice has separately recovered and returned about USD1.4 billion in 1MDB-linked assets to Malaysia.
+```
+**4/6** _(fact)_ · 123 chars
+```
+DOJ says more than USD4.5 billion was misappropriated. MACC's Malaysian estimate is RM42 billion misappropriated from 1MDB.
+```
+**5/6** _(reframe)_ · 145 chars
+```
+The recovery story is no longer 'how little came back'. It is whether the recovered funds reach public accounts and institutional reform follows.
+```
+**6/6** _(view — ONLY post with the link)_ · 201 chars
+```
+RM31.3 billion recovered, 74.5% of estimated losses. The remaining test is whether the institutions that enabled the scandal have been structurally changed.
+
+https://thefourthangle.pages.dev/issue/1867
+```
+
+### Issue 1805 — LCS Cost RM11.22 Billion; Maharaja Lela First Sea-Going Jan 2026, Programme Cut 6 to 5
+
+> ⚡ **Reactive: topic is live in the radar** (construction firms face data centre jobs slowdown in 2027. data centre contracts projected). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1805-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1805`
+
+**1/6** _(hook — attach image, NO link)_ · 142 chars
+```
+LCS contract value reached RM11.22 billion. Maharaja Lela had its first sea-going on 28 January 2026; first delivery is now due in April 2027.
+```
+**2/6** _(fact)_ · 148 chars
+```
+Contract value escalated from the RM9.128 billion 2014 signing to RM11.22 billion. Earlier 2011 figures circulated near RM6 billion before contract.
+```
+**3/6** _(fact)_ · 129 chars
+```
+MACC sent LCS papers on several individuals to the AGC in August 2022. Days later, former navy chief Ahmad Ramli Nor was charged.
+```
+**4/6** _(fact)_ · 210 chars
+```
+The Royal Malaysian Navy has waited ~7 years past the April 2019 contractual delivery date. Singapore commissioned its first Littoral Mission Vessel in May 2017. The delay created a capability gap for the navy.
+```
+**5/6** _(reframe)_ · 170 chars
+```
+The programme is no longer 'first ship years away'. It is 'first sea-going 7+ years past contractual delivery, contract value up ~23%'. Accountability tracks remain open.
+```
+**6/6** _(view — ONLY post with the link)_ · 212 chars
+```
+RM11.22 billion, first sea-going 7+ years past the April 2019 contractual delivery: not total failure, but a procurement system delivering at substantial cost overrun.
+
+https://thefourthangle.pages.dev/issue/1805
+```
+
+### Issue 1751 — MRT3 Circle Line: Budget 2023 Targets ~RM45B Total, Down from RM68B in 2018
+
+> ⚡ **Reactive: topic is live in the radar** (construction firms face data centre jobs slowdown in 2027. data centre contracts projected). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1751-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1751`
+
+**1/6** _(hook — attach image, NO link)_ · 153 chars
+```
+Budget 2023 targeted bringing MRT3 total cost under RM45 billion, from the 2018 RM68 billion estimate. Final railway scheme approval landed 17 July 2025.
+```
+**2/6** _(fact)_ · 229 chars
+```
+The project was scrapped in May 2018 and approved again on 4 March 2022. MRT Corp says it was named developer and asset owner in April 2021. Land acquisition is targeted for completion in 2026; construction is expected from 2027.
+```
+**3/6** _(fact)_ · 216 chars
+```
+About 51 km orbital alignment with 10 interchange stations integrated with existing MRT, LRT, KTM and Monorail lines. Designed to close the Klang Valley rail loop. Secondary reporting cites a 2032 operational target.
+```
+**4/6** _(fact)_ · 263 chars
+```
+ECRL remains the larger ringgit-cost single rail project at RM74.96 billion total per MOT/MRL figures, against MRT3's target of under RM45 billion. TI-Malaysia called for an Independent Expert Monitor and integrity pact before MRT3 tender documents are finalised.
+```
+**5/6** _(reframe)_ · 142 chars
+```
+The story is not 'budget ballooning'. The open question is whether the Budget 2023 target translates into actual construction cost discipline.
+```
+**6/6** _(view — ONLY post with the link)_ · 202 chars
+```
+Reducing the headline target does not eliminate cost-overrun risk. The test is whether construction from 2027 onwards stays close to the RM45 billion target.
+
+https://thefourthangle.pages.dev/issue/1751
+```
+
 ### Issue 1626 — The Phrase 'Social Contract' Is Not in the Federal Constitution; Parties Read It Differently
 
 > ⚡ **Reactive: topic is live in the radar** (islamic ngo gets nod to challenge court rulings over right to sue. the federal court grant). Post now, don't wait for a slot.
@@ -1926,6 +2028,40 @@ Like eating your seed corn in a drought. It solves today's hunger but cuts into 
 Akaun Fleksibel helps short-term liquidity; EPF data show most use was for essentials. Its scale also signals household-finance pressure that policy should address upstream.
 
 https://thefourthangle.pages.dev/issue/1190
+```
+
+### Issue 1146 — 18.4 billion e-payment transactions in 2025, but 48 e-money issuers face very different economics
+
+> ⚡ **Reactive: topic is live in the radar** (construction firms face data centre jobs slowdown in 2027. data centre contracts projected). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1146-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1146`
+
+**1/6** _(hook — attach image, NO link)_ · 131 chars
+```
+Malaysia made 18.4 billion e-payment transactions in 2025 (538 per Malaysian), but 48 e-money issuers face very different economics
+```
+**2/6** _(fact)_ · 267 chars
+```
+FATF/APG: Malaysia has 48 licensed e-money issuers. Touch 'n Go reports 24M verified users and profitability since Q3 2024. Sarawak's S Pay Global runs as a state alternative with about 1.6M registered users, proof local ecosystems can coexist where politics demands.
+```
+**3/6** _(fact)_ · 135 chars
+```
+ReDI signed up 22,368 traders for e-wallets by May 2025; Sabah and Sarawak supplied 2,919 of 3,229 who joined from January to May 2025.
+```
+**4/6** _(fact)_ · 268 chars
+```
+PDPA covers banking with no carve-out, but the consent you sign at signup is the door through which your transaction data flows. Grab's notice names group companies, marketing partners and credit bureaus as recipients; TNG's names group entities and business partners.
+```
+**5/6** _(reframe)_ · 165 chars
+```
+The interoperability question is already half-answered: DuitNow QR is the national standard. The harder questions are about fees, BNPL exposure, and who is left out.
+```
+**6/6** _(view — ONLY post with the link)_ · 199 chars
+```
+Adoption is not protection. The infrastructure works. The guardrails on merchant fees, BNPL supervision, and meaningful consent are still being assembled.
+
+https://thefourthangle.pages.dev/issue/1146
 ```
 
 ### Issue 1128 — Gig Workers Act 872: SOCSO Coverage Extended, EPF Retirement Still Missing
@@ -2952,105 +3088,6 @@ ESSCOM is a genuine security success on fragile foundations. Renewing a curfew 2
 https://thefourthangle.pages.dev/issue/1871
 ```
 
-### Issue 1867 — MACC: 1MDB Recovery Reaches RM31.3 Billion, 74.5% of RM42B Losses
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1867-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1867`
-
-**1/6** _(hook — attach image, NO link)_ · 252 chars
-```
-1MDB total recovery has reached RM31.3 billion, 74.5% of the RM42 billion MACC estimates was misappropriated. MOF October 2025: RM20.71 billion of that came from settlements with Goldman Sachs, AmBank and JPMorgan; the rest from other asset recoveries.
-```
-**2/6** _(fact)_ · 244 chars
-```
-Goldman Sachs agreed to a USD3.9 billion settlement in 2020: USD2.5 billion cash plus a USD1.4 billion asset-recovery guarantee. It is the largest of Malaysia's three 1MDB bank settlements; AmBank paid RM2.83 billion and JPMorgan RM1.4 billion.
-```
-**3/6** _(fact)_ · 232 chars
-```
-Recovery flows from settlements with financial institutions and asset seizures across multiple jurisdictions. The US Department of Justice has separately recovered and returned about USD1.4 billion in 1MDB-linked assets to Malaysia.
-```
-**4/6** _(fact)_ · 123 chars
-```
-DOJ says more than USD4.5 billion was misappropriated. MACC's Malaysian estimate is RM42 billion misappropriated from 1MDB.
-```
-**5/6** _(reframe)_ · 145 chars
-```
-The recovery story is no longer 'how little came back'. It is whether the recovered funds reach public accounts and institutional reform follows.
-```
-**6/6** _(view — ONLY post with the link)_ · 201 chars
-```
-RM31.3 billion recovered, 74.5% of estimated losses. The remaining test is whether the institutions that enabled the scandal have been structurally changed.
-
-https://thefourthangle.pages.dev/issue/1867
-```
-
-### Issue 1805 — LCS Cost RM11.22 Billion; Maharaja Lela First Sea-Going Jan 2026, Programme Cut 6 to 5
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1805-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1805`
-
-**1/6** _(hook — attach image, NO link)_ · 142 chars
-```
-LCS contract value reached RM11.22 billion. Maharaja Lela had its first sea-going on 28 January 2026; first delivery is now due in April 2027.
-```
-**2/6** _(fact)_ · 148 chars
-```
-Contract value escalated from the RM9.128 billion 2014 signing to RM11.22 billion. Earlier 2011 figures circulated near RM6 billion before contract.
-```
-**3/6** _(fact)_ · 129 chars
-```
-MACC sent LCS papers on several individuals to the AGC in August 2022. Days later, former navy chief Ahmad Ramli Nor was charged.
-```
-**4/6** _(fact)_ · 210 chars
-```
-The Royal Malaysian Navy has waited ~7 years past the April 2019 contractual delivery date. Singapore commissioned its first Littoral Mission Vessel in May 2017. The delay created a capability gap for the navy.
-```
-**5/6** _(reframe)_ · 170 chars
-```
-The programme is no longer 'first ship years away'. It is 'first sea-going 7+ years past contractual delivery, contract value up ~23%'. Accountability tracks remain open.
-```
-**6/6** _(view — ONLY post with the link)_ · 212 chars
-```
-RM11.22 billion, first sea-going 7+ years past the April 2019 contractual delivery: not total failure, but a procurement system delivering at substantial cost overrun.
-
-https://thefourthangle.pages.dev/issue/1805
-```
-
-### Issue 1751 — MRT3 Circle Line: Budget 2023 Targets ~RM45B Total, Down from RM68B in 2018
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1751-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1751`
-
-**1/6** _(hook — attach image, NO link)_ · 153 chars
-```
-Budget 2023 targeted bringing MRT3 total cost under RM45 billion, from the 2018 RM68 billion estimate. Final railway scheme approval landed 17 July 2025.
-```
-**2/6** _(fact)_ · 229 chars
-```
-The project was scrapped in May 2018 and approved again on 4 March 2022. MRT Corp says it was named developer and asset owner in April 2021. Land acquisition is targeted for completion in 2026; construction is expected from 2027.
-```
-**3/6** _(fact)_ · 216 chars
-```
-About 51 km orbital alignment with 10 interchange stations integrated with existing MRT, LRT, KTM and Monorail lines. Designed to close the Klang Valley rail loop. Secondary reporting cites a 2032 operational target.
-```
-**4/6** _(fact)_ · 263 chars
-```
-ECRL remains the larger ringgit-cost single rail project at RM74.96 billion total per MOT/MRL figures, against MRT3's target of under RM45 billion. TI-Malaysia called for an Independent Expert Monitor and integrity pact before MRT3 tender documents are finalised.
-```
-**5/6** _(reframe)_ · 142 chars
-```
-The story is not 'budget ballooning'. The open question is whether the Budget 2023 target translates into actual construction cost discipline.
-```
-**6/6** _(view — ONLY post with the link)_ · 202 chars
-```
-Reducing the headline target does not eliminate cost-overrun risk. The test is whether construction from 2027 onwards stays close to the RM45 billion target.
-
-https://thefourthangle.pages.dev/issue/1751
-```
-
 ### Issue 1625 — Bumiputera Property Discount: A Cross-Subsidy Industry Calls Out, Not a Budget Line
 
 - **Status:** PENDING
@@ -3160,39 +3197,6 @@ Like a household that hit its annual savings target. The trend is right; the que
 PFFRA provides the statutory frame. The test is enforcement: whether its fiscal-adjustment mechanism is triggered if the glide path slips.
 
 https://thefourthangle.pages.dev/issue/1201
-```
-
-### Issue 1146 — 18.4 billion e-payment transactions in 2025, but 48 e-money issuers face very different economics
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1146-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1146`
-
-**1/6** _(hook — attach image, NO link)_ · 131 chars
-```
-Malaysia made 18.4 billion e-payment transactions in 2025 (538 per Malaysian), but 48 e-money issuers face very different economics
-```
-**2/6** _(fact)_ · 267 chars
-```
-FATF/APG: Malaysia has 48 licensed e-money issuers. Touch 'n Go reports 24M verified users and profitability since Q3 2024. Sarawak's S Pay Global runs as a state alternative with about 1.6M registered users, proof local ecosystems can coexist where politics demands.
-```
-**3/6** _(fact)_ · 135 chars
-```
-ReDI signed up 22,368 traders for e-wallets by May 2025; Sabah and Sarawak supplied 2,919 of 3,229 who joined from January to May 2025.
-```
-**4/6** _(fact)_ · 268 chars
-```
-PDPA covers banking with no carve-out, but the consent you sign at signup is the door through which your transaction data flows. Grab's notice names group companies, marketing partners and credit bureaus as recipients; TNG's names group entities and business partners.
-```
-**5/6** _(reframe)_ · 165 chars
-```
-The interoperability question is already half-answered: DuitNow QR is the national standard. The harder questions are about fees, BNPL exposure, and who is left out.
-```
-**6/6** _(view — ONLY post with the link)_ · 199 chars
-```
-Adoption is not protection. The infrastructure works. The guardrails on merchant fees, BNPL supervision, and meaningful consent are still being assembled.
-
-https://thefourthangle.pages.dev/issue/1146
 ```
 
 ### Issue 0154 — LCS Programme: RM8.3B Spent by Jan 2026, First Ship in Sea Trials, Schedule 7 Years Late
