@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-17T04:13:09.020Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-17T06:16:56.599Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -46,7 +46,7 @@ https://thefourthangle.pages.dev/issue/2023
 
 ### Issue 2019 — Malaysia backs the Rohingya genocide case. Its Immigration Act has no word for refugee.
 
-> ⚡ **Reactive: topic is live in the radar** (lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers dis). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2019-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2019`
@@ -80,7 +80,7 @@ https://thefourthangle.pages.dev/issue/2019
 
 ### Issue 2018 — Scam compensation: the law says courts 'shall' order it, if prosecutors ask
 
-> ⚡ **Reactive: topic is live in the radar** (lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers dis). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2018-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2018`
@@ -114,7 +114,7 @@ https://thefourthangle.pages.dev/issue/2018
 
 ### Issue 2013 — Umno is collecting Najib's RM50m fine into a party account. No law limits or names the donors.
 
-> ⚡ **Reactive: topic is live in the radar** (lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers dis). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2013-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2013`
@@ -600,7 +600,7 @@ https://thefourthangle.pages.dev/issue/1991
 
 ### Issue 1990 — MACC recommended charges over the RM1.1B ARM chip deal. The deal continues.
 
-> ⚡ **Reactive: topic is live in the radar** (lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers dis). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1990-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1990`
@@ -856,40 +856,6 @@ Two pauses, two clocks. Putrajaya extends a 48-year delay the court called uncon
 https://thefourthangle.pages.dev/issue/1981
 ```
 
-### Issue 1980 — Zahid wants firmer law on insults; sedition cases nearly doubled in 2025
-
-> ⚡ **Reactive: topic is live in the radar** (lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers dis). Post now, don't wait for a slot.
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1980-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1980`
-
-**1/6** _(hook — attach image, NO link)_ · 121 chars
-```
-DPM Zahid says insults to Islam and the Malay Rulers need firm, fair and wise action, and a strengthened legal framework.
-```
-**2/6** _(fact)_ · 152 chars
-```
-At least three statutes already apply: Sedition Act, Penal Code 298A, and CMA s.233, strengthened to RM500,000 and 'grossly offensive' in February 2025.
-```
-**3/6** _(fact)_ · 136 chars
-```
-CIJ said Sedition Act cases rose to 36 in 2025 from 19. SUARAM found half of all sedition cases targeted criticism of political leaders.
-```
-**4/6** _(fact)_ · 133 chars
-```
-On 6 February 2026 the apex court restored 'offensive' and 'annoy' in CMA s.233, but read them down to require clear intent and harm.
-```
-**5/6** _(reframe)_ · 140 chars
-```
-Amnesty says PM Anwar pledged to abolish and reform laws like the Sedition Act. The Act remains. The promised replacement is still in draft.
-```
-**6/6** _(view — ONLY post with the link)_ · 204 chars
-```
-Parliament raised CMA s.233 fines 10x in Feb 2025. The apex court tightened the law in Feb 2026. The PM once pledged to abolish such laws. Zahid asks for more.
-
-https://thefourthangle.pages.dev/issue/1980
-```
-
 ### Issue 1978 — Court Filings Rose 63% in Four Years. The Chief Justice Has Named the Crisis.
 
 > ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
@@ -968,7 +934,7 @@ https://thefourthangle.pages.dev/issue/1977
 
 ### Issue 1975 — E-money transactions hit 6.4 billion in 2025; PIDM does not directly insure the balances
 
-> ⚡ **Reactive: topic is live in the radar** (lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers dis). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1975-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1975`
@@ -1216,6 +1182,44 @@ The vulnerability is real but leverage is underestimated. Malaysia lacks not opt
 https://thefourthangle.pages.dev/issue/1965
 ```
 
+### Issue 1963 — Data centres vs Johor's water: the curbs cite water, then spare AI centres
+
+> ⚡ **Reactive: topic is live in the radar** (anwar orders review of rm5bil northern perak water scheme. the finance ministry and the en). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1963-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1963`
+
+**1/7** _(hook — attach image, NO link)_ · 259 chars
+```
+Malaysia is betting its future on data centres. Johor residents are asking who'll be left with water. Gelang Patah residents protested a China-based site. Power applications from data centres passed 11,000MW by December 2024, about 40% of Peninsular capacity.
+```
+**2/7** _(fact)_ · 143 chars
+```
+AI applications are 'easily approved', the PM said. AMRO calls the AI boom a key driver of the build-out, and AI work highly compute-intensive.
+```
+**3/7** _(fact)_ · 145 chars
+```
+The PM cited water too. In June 2026 the energy and water minister gave national totals only: centres drew 28.68 million litres a day in January.
+```
+**4/7** _(fact)_ · 253 chars
+```
+Johor went from almost no data centre capacity in 2020 to about 80% of Malaysia's operating capacity in 2024, AMRO says. More than half its centres exceed 100MW, driven by demand from international operators that provide cloud and AI-intensive services.
+```
+**5/7** _(reframe)_ · 84 chars
+```
+The federal line asks what a centre computes, not how much water and power it draws.
+```
+**6/7** _(analogy)_ · 81 chars
+```
+Like a water ration that checks what each house is for, not what its meter reads.
+```
+**7/7** _(view — ONLY post with the link)_ · 175 chars
+```
+The ambition is not wrong. The filter is. Judge each centre by the water and power it draws, and publish the figures site by site.
+
+https://thefourthangle.pages.dev/issue/1963
+```
+
 ### Issue 1961 — Ex-MACC Chief Probed by a System That Answers to Those Who Appointed Him
 
 > ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
@@ -1252,7 +1256,7 @@ https://thefourthangle.pages.dev/issue/1961
 
 ### Issue 1960 — Temple Demolished on Private Land: Property Right or Religious Hate Crime?
 
-> ⚡ **Reactive: topic is live in the radar** (lhdn gets rm45.9mil summary judgment against firm, director. high court says taxpayers dis). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1960-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 1960`
@@ -1992,6 +1996,44 @@ Genuine SOSMA reform requires disaggregated public reporting on arrests, duratio
 https://thefourthangle.pages.dev/issue/1241
 ```
 
+### Issue 1229 — Kampung Baru Master Redevelopment Remains Unrealised; PKB Has Delivered Smaller Projects
+
+> ⚡ **Reactive: topic is live in the radar** (sarawak’s big projects and the gap between plans and delivery. petaling jaya, dec 15 — sar). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1229-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1229`
+
+**1/7** _(hook — attach image, NO link)_ · 136 chars
+```
+Forty years of proposals, no master redevelopment delivered. PKB lists completed smaller projects; the comprehensive plan has not begun.
+```
+**2/7** _(fact)_ · 265 chars
+```
+Kampung Baru sits beside the KLCC core. Its land holds Malay Agricultural Settlement status, gazetted in 1900. In October 2025 the minister called overlapping ownership 'one of the biggest hurdles' for such land. A 2016 study adds small lots and inheritance claims.
+```
+**3/7** _(fact)_ · 136 chars
+```
+About 18,000 people lived in Kampung Baru in 2010, a 2016 study found. Many trace household ties to the 1899 founding of the settlement.
+```
+**4/7** _(fact)_ · 139 chars
+```
+PKB (Perbadanan Pembangunan Kampong Bharu), set up in 2012, has delivered specific projects but not the comprehensive master redevelopment.
+```
+**5/7** _(reframe)_ · 160 chars
+```
+Kampung Baru is not a real estate problem. It is the unresolved question of whether Malay heritage and KLCC-grade land economics can coexist on the same blocks.
+```
+**6/7** _(analogy)_ · 135 chars
+```
+Like a historic neighbourhood where the heirs and the city disagree on renovation: four decades of blueprints, only patchwork delivery.
+```
+**7/7** _(view — ONLY post with the link)_ · 197 chars
+```
+The path forward is not a bigger plan. It is structured smaller-block consolidation with heritage and Malay-ownership protections built into each phase.
+
+https://thefourthangle.pages.dev/issue/1229
+```
+
 ### Issue 1190 — EPF Flexible Account Withdrawals Reach RM14.79B by 30 June 2025
 
 > ⚡ **Reactive: topic is live in the radar** (ph committed to delivering on ma63, says anwar. the prime minister cites the increase in s). Post now, don't wait for a slot.
@@ -2676,6 +2718,39 @@ PRC platforms carry a legal duty US and EU platforms do not. Malaysia regulates 
 https://thefourthangle.pages.dev/issue/1982
 ```
 
+### Issue 1980 — Zahid wants firmer law on insults; sedition cases nearly doubled in 2025
+
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1980-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1980`
+
+**1/6** _(hook — attach image, NO link)_ · 121 chars
+```
+DPM Zahid says insults to Islam and the Malay Rulers need firm, fair and wise action, and a strengthened legal framework.
+```
+**2/6** _(fact)_ · 152 chars
+```
+At least three statutes already apply: Sedition Act, Penal Code 298A, and CMA s.233, strengthened to RM500,000 and 'grossly offensive' in February 2025.
+```
+**3/6** _(fact)_ · 136 chars
+```
+CIJ said Sedition Act cases rose to 36 in 2025 from 19. SUARAM found half of all sedition cases targeted criticism of political leaders.
+```
+**4/6** _(fact)_ · 133 chars
+```
+On 6 February 2026 the apex court restored 'offensive' and 'annoy' in CMA s.233, but read them down to require clear intent and harm.
+```
+**5/6** _(reframe)_ · 140 chars
+```
+Amnesty says PM Anwar pledged to abolish and reform laws like the Sedition Act. The Act remains. The promised replacement is still in draft.
+```
+**6/6** _(view — ONLY post with the link)_ · 204 chars
+```
+Parliament raised CMA s.233 fines 10x in Feb 2025. The apex court tightened the law in Feb 2026. The PM once pledged to abolish such laws. Zahid asks for more.
+
+https://thefourthangle.pages.dev/issue/1980
+```
+
 ### Issue 1979 — 1MDB: RM31.3B Recovered, RM20.1B Left To Pay, RM6B Still In Arbitration
 
 - **Status:** PENDING
@@ -2814,43 +2889,6 @@ The real question: what specifically is driving parents away, governance rigidit
 Stop debating whether vernacular schools should exist. Start asking why more families now choose other schools over national ones.
 
 https://thefourthangle.pages.dev/issue/1967
-```
-
-### Issue 1963 — Data centres vs Johor's water: the curbs cite water, then spare AI centres
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1963-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1963`
-
-**1/7** _(hook — attach image, NO link)_ · 259 chars
-```
-Malaysia is betting its future on data centres. Johor residents are asking who'll be left with water. Gelang Patah residents protested a China-based site. Power applications from data centres passed 11,000MW by December 2024, about 40% of Peninsular capacity.
-```
-**2/7** _(fact)_ · 143 chars
-```
-AI applications are 'easily approved', the PM said. AMRO calls the AI boom a key driver of the build-out, and AI work highly compute-intensive.
-```
-**3/7** _(fact)_ · 145 chars
-```
-The PM cited water too. In June 2026 the energy and water minister gave national totals only: centres drew 28.68 million litres a day in January.
-```
-**4/7** _(fact)_ · 253 chars
-```
-Johor went from almost no data centre capacity in 2020 to about 80% of Malaysia's operating capacity in 2024, AMRO says. More than half its centres exceed 100MW, driven by demand from international operators that provide cloud and AI-intensive services.
-```
-**5/7** _(reframe)_ · 84 chars
-```
-The federal line asks what a centre computes, not how much water and power it draws.
-```
-**6/7** _(analogy)_ · 81 chars
-```
-Like a water ration that checks what each house is for, not what its meter reads.
-```
-**7/7** _(view — ONLY post with the link)_ · 175 chars
-```
-The ambition is not wrong. The filter is. Judge each centre by the water and power it draws, and publish the figures site by site.
-
-https://thefourthangle.pages.dev/issue/1963
 ```
 
 ### Issue 1962 — Generals charged at last; MACC's procurement probe spans 4,600-plus projects
@@ -3123,43 +3161,6 @@ Like a discount run by a retailer instead of a government voucher: the same hous
 If the discount is a national priority, the fairer debate is whether to fund it from revenue. Industry-run cross-subsidies hide costs and complicate reform.
 
 https://thefourthangle.pages.dev/issue/1625
-```
-
-### Issue 1229 — Kampung Baru Master Redevelopment Remains Unrealised; PKB Has Delivered Smaller Projects
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1229-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1229`
-
-**1/7** _(hook — attach image, NO link)_ · 136 chars
-```
-Forty years of proposals, no master redevelopment delivered. PKB lists completed smaller projects; the comprehensive plan has not begun.
-```
-**2/7** _(fact)_ · 265 chars
-```
-Kampung Baru sits beside the KLCC core. Its land holds Malay Agricultural Settlement status, gazetted in 1900. In October 2025 the minister called overlapping ownership 'one of the biggest hurdles' for such land. A 2016 study adds small lots and inheritance claims.
-```
-**3/7** _(fact)_ · 136 chars
-```
-About 18,000 people lived in Kampung Baru in 2010, a 2016 study found. Many trace household ties to the 1899 founding of the settlement.
-```
-**4/7** _(fact)_ · 139 chars
-```
-PKB (Perbadanan Pembangunan Kampong Bharu), set up in 2012, has delivered specific projects but not the comprehensive master redevelopment.
-```
-**5/7** _(reframe)_ · 160 chars
-```
-Kampung Baru is not a real estate problem. It is the unresolved question of whether Malay heritage and KLCC-grade land economics can coexist on the same blocks.
-```
-**6/7** _(analogy)_ · 135 chars
-```
-Like a historic neighbourhood where the heirs and the city disagree on renovation: four decades of blueprints, only patchwork delivery.
-```
-**7/7** _(view — ONLY post with the link)_ · 197 chars
-```
-The path forward is not a bigger plan. It is structured smaller-block consolidation with heritage and Malay-ownership protections built into each phase.
-
-https://thefourthangle.pages.dev/issue/1229
 ```
 
 ### Issue 1201 — Malaysia's 2024 Deficit 4.1%, 2025 Came In at 3.7%; PFFRA Targets Frame the Glide Path
