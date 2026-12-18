@@ -1,6 +1,6 @@
 # X Posting Inventory (manual)
 
-_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-18T18:13:08.955Z._
+_Auto-maintained by `scripts/build-x-inventory.mjs` (radar scan + deploy). Last refresh: 2026-12-18T22:09:46.357Z._
 
 Post by hand from a clean T4A-only browser (VPN on). Post 1 carries the image and **no** link; the final post carries the **only** link. Best windows MYT: 07:00-10:00, 12:30-14:00, 20:30-22:30. Reactive items override the schedule.
 
@@ -150,9 +150,43 @@ The fine is raised in an account only party members may see, under a law that do
 https://thefourthangle.pages.dev/issue/2013
 ```
 
+### Issue 2012 — Eight Felda deals were audited in 2019. In 2026 MACC has files open on seven of them.
+
+> ⚡ **Reactive: topic is live in the radar** (macc must investigate jungle railway contracts. government contracts are not political fav). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2012-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 2012`
+
+**1/6** _(hook — attach image, NO link)_ · 248 chars
+```
+Putrajaya is weighing whether to order a forensic audit of Felda. Ernst & Young finished one in 2019. Parliament has had the summary since. Its 26-page summary report on the eight deals was annexed to the FELDA White Paper, tabled on 10 April 2019.
+```
+**2/6** _(fact)_ · 111 chars
+```
+Mohd Isa Abdul Samad's conviction concerns a Kuching hotel purchase that is not one of the eight audited deals.
+```
+**3/6** _(fact)_ · 247 chars
+```
+Ernst & Young put the original value of the deals it could quantify at RM4.4 billion, and loss and impairment at about RM2.2 billion. It also found governance failure, approvals without due diligence, and elements of non-compliance and misconduct.
+```
+**4/6** _(fact)_ · 150 chars
+```
+MACC opened six new files on Felda deals on 2 September 2026. With one file open since 2017, seven of the eight audited deals are under investigation.
+```
+**5/6** _(reframe)_ · 151 chars
+```
+After the audit the state funded Felda's recovery and sued over one of the eight deals. Criminal enforcement on the eight is still open seven years on.
+```
+**6/6** _(view — ONLY post with the link)_ · 162 chars
+```
+Felda has had a forensic audit, a recovery plan and a civil suit. Scrutiny was never what failed. Follow-through was.
+
+https://thefourthangle.pages.dev/issue/2012
+```
+
 ### Issue 2010 — Tabung Haji's RM3.4b profit in 2017 was a RM1.4b loss, a Royal Commission found
 
-> ⚡ **Reactive: topic is live in the radar** (5.23mil students to receive rm200 early schooling aid from jan 10. the one-off cash aid ha). Post now, don't wait for a slot.
+> ⚡ **Reactive: topic is live in the radar** (asb declares highest income distribution in 7 years at 6 sen per unit. this is an increase). Post now, don't wait for a slot.
 - **Status:** PENDING
 - **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2010-bg.png
 - **Mark posted:** `node scripts/mark-x-posted.mjs 2010`
@@ -894,6 +928,44 @@ Two pauses, two clocks. Putrajaya extends a 48-year delay the court called uncon
 https://thefourthangle.pages.dev/issue/1981
 ```
 
+### Issue 1979 — 1MDB: RM31.3B Recovered, RM20.1B Left To Pay, RM6B Still In Arbitration
+
+> ⚡ **Reactive: topic is live in the radar** (macc must investigate jungle railway contracts. government contracts are not political fav). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1979-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1979`
+
+**1/7** _(hook — attach image, NO link)_ · 121 chars
+```
+MACC says RM31.3B was recovered from 1MDB. In October 2026 the Finance Ministry said RM20.1B in 1MDB obligations remains.
+```
+**2/7** _(fact)_ · 266 chars
+```
+Of Goldman's USD3.9B 2020 settlement, only USD2.5B was paid in cash Goldman filed at the LCIA on 11 October 2023, arguing Malaysia had already recovered enough to satisfy the USD1.4B guarantee. MOF told Parliament in October 2025 the dispute is still in arbitration.
+```
+**3/7** _(fact)_ · 120 chars
+```
+MOF told Parliament RM31.2B was recovered for 1MDB and SRC from December 2018 to September 2025. RM5.29B of it remained.
+```
+**4/7** _(fact)_ · 132 chars
+```
+MACC measures its '74.5% recovered' against the RM42B it says was misappropriated from 1MDB. The US DOJ's figure: more than US$4.5B.
+```
+**5/7** _(reframe)_ · 93 chars
+```
+The question is not how much was recovered. It is which number the next press release counts.
+```
+**6/7** _(analogy)_ · 239 chars
+```
+Think of a household that wins back stolen savings and sends most of them straight to old loans The recovery is real. Of RM31.2B recovered for 1MDB and SRC by September 2025, RM5.29B was left, and 1MDB's debt obligations stood at RM24.46B.
+```
+**7/7** _(view — ONLY post with the link)_ · 144 chars
+```
+RM31.3B recovered is real. Reading 74.5% as a scandal nearly settled outruns what the ledger shows.
+
+https://thefourthangle.pages.dev/issue/1979
+```
+
 ### Issue 1978 — Court Filings Rose 63% in Four Years. The Chief Justice Has Named the Crisis.
 
 > ⚡ **Reactive: topic is live in the radar** (volkswagen loses legal battle over us$1.2bil tax bill in india. the bombay high court allo). Post now, don't wait for a slot.
@@ -1468,6 +1540,74 @@ The salary floor adjusts the price of foreign replacement. The pipeline question
 Protecting Malaysian jobs is a legitimate aim. The risk is that protection without parallel pipeline investment becomes paper compliance rather than specialist development.
 
 https://thefourthangle.pages.dev/issue/1956
+```
+
+### Issue 1955 — Government Raya Open Houses Cancelled: Modest Savings, Real Trade-offs
+
+> ⚡ **Reactive: topic is live in the radar** (macc must investigate jungle railway contracts. government contracts are not political fav). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1955-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1955`
+
+**1/6** _(hook — attach image, NO link)_ · 256 chars
+```
+Government open houses are off this Raya. The savings sit beside a fuel-subsidy bill MOF put at about RM7 billion a month. The order covers government agencies, GLCs and GLICs, not all open houses in Malaysia. Private and household events are not in scope.
+```
+**2/6** _(fact)_ · 250 chars
+```
+A Dewan Rakyat reply said the 2013 PM and Cabinet open house at Seri Perdana drew over 80,000 guests. Official open houses are taxpayer-funded: that event's food and drink cost RM2.88M, about RM36 a guest. Scale and procurement vary by year and host.
+```
+**3/6** _(fact)_ · 238 chars
+```
+World Trade Centre Kuala Lumpur's group CEO told Bernama the cancellation 'does have an impact on industry players like us'. He gave no figure. He urged events firms to diversify beyond big seasonal events and 'be ready to pivot quickly'.
+```
+**4/6** _(fact)_ · 140 chars
+```
+Indonesia's president still held a palace open house for Eid al-Fitr 2026. Malaysia chose a full ban for the agencies, GLCs and GLICs named.
+```
+**5/6** _(reframe)_ · 157 chars
+```
+The question is not whether to host this year. It is whether procurement for official open houses is transparent enough to scale them without scrapping them.
+```
+**6/6** _(view — ONLY post with the link)_ · 221 chars
+```
+Symbolic austerity is real signalling, but small in fiscal terms. A durable answer is published procurement and audited costs for official festive events, not an on-off switch.
+
+https://thefourthangle.pages.dev/issue/1955
+```
+
+### Issue 1954 — Civil servant WFH: fuel saver, workplace reform, or both?
+
+> ⚡ **Reactive: topic is live in the radar** (macc must investigate jungle railway contracts. government contracts are not political fav). Post now, don't wait for a slot.
+- **Status:** PENDING
+- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1954-bg.png
+- **Mark posted:** `node scripts/mark-x-posted.mjs 1954`
+
+**1/6** _(hook — attach image, NO link)_ · 229 chars
+```
+WFH for federal public servants was fine-tuned on 26 March, the day fuel quotas were also cut. The stated trigger is fuel conservation amid the Hormuz crisis. A PSD circular was issued by 2 April; implementation started 15 April.
+```
+**2/6** _(fact)_ · 248 chars
+```
+The circular excluded frontline workers by design: nurses, teachers, police. It covered officers in specified locations with a one-way commute of more than 8 km. The specified locations were Kuala Lumpur, Putrajaya, Selangor and the state capitals.
+```
+**3/6** _(fact)_ · 151 chars
+```
+Budget 2026 estimates federal emoluments at RM109.4B and retirement charges at RM42.8B. Malaysia had over 1.3 million civil servants in September 2025.
+```
+**4/6** _(fact)_ · 174 chars
+```
+The UK runs hybrid with attendance targets. Singapore's guidelines set a process for flexible-work requests. Malaysia's 2 April PSD circular set KPIs and SPOT-Me geolocation.
+```
+**5/6** _(reframe)_ · 178 chars
+```
+The question is no longer whether WFH was 'announced with no details'. It is whether the published rules will be enforced and whether output, not attendance, becomes the measure.
+```
+**6/6** _(view — ONLY post with the link)_ · 212 chars
+```
+Crisis-born reforms can stick if the rules outlast the crisis. The PSD circular is a real document; the test is whether departments measure output and publish results.
+
+https://thefourthangle.pages.dev/issue/1954
 ```
 
 ### Issue 1953 — April Vegetable Prices: Farmers Warn 30-50% Hikes as Fertiliser Costs Climb
@@ -2470,39 +2610,6 @@ Every case we checked puts Israel in Bangkok, Pattaya, Phuket or Kuala Lumpur. T
 https://thefourthangle.pages.dev/issue/2014
 ```
 
-### Issue 2012 — Eight Felda deals were audited in 2019. In 2026 MACC has files open on seven of them.
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-2012-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 2012`
-
-**1/6** _(hook — attach image, NO link)_ · 248 chars
-```
-Putrajaya is weighing whether to order a forensic audit of Felda. Ernst & Young finished one in 2019. Parliament has had the summary since. Its 26-page summary report on the eight deals was annexed to the FELDA White Paper, tabled on 10 April 2019.
-```
-**2/6** _(fact)_ · 111 chars
-```
-Mohd Isa Abdul Samad's conviction concerns a Kuching hotel purchase that is not one of the eight audited deals.
-```
-**3/6** _(fact)_ · 247 chars
-```
-Ernst & Young put the original value of the deals it could quantify at RM4.4 billion, and loss and impairment at about RM2.2 billion. It also found governance failure, approvals without due diligence, and elements of non-compliance and misconduct.
-```
-**4/6** _(fact)_ · 150 chars
-```
-MACC opened six new files on Felda deals on 2 September 2026. With one file open since 2017, seven of the eight audited deals are under investigation.
-```
-**5/6** _(reframe)_ · 151 chars
-```
-After the audit the state funded Felda's recovery and sued over one of the eight deals. Criminal enforcement on the eight is still open seven years on.
-```
-**6/6** _(view — ONLY post with the link)_ · 162 chars
-```
-Felda has had a forensic audit, a recovery plan and a civil suit. Scrutiny was never what failed. Follow-through was.
-
-https://thefourthangle.pages.dev/issue/2012
-```
-
 ### Issue 2011 — Sarawak haze hit API 475. The haze law Cabinet backed in 2020 was dropped in 2023.
 
 - **Status:** PENDING
@@ -2828,43 +2935,6 @@ Parliament raised CMA s.233 fines 10x in Feb 2025. The apex court tightened the 
 https://thefourthangle.pages.dev/issue/1980
 ```
 
-### Issue 1979 — 1MDB: RM31.3B Recovered, RM20.1B Left To Pay, RM6B Still In Arbitration
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1979-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1979`
-
-**1/7** _(hook — attach image, NO link)_ · 121 chars
-```
-MACC says RM31.3B was recovered from 1MDB. In October 2026 the Finance Ministry said RM20.1B in 1MDB obligations remains.
-```
-**2/7** _(fact)_ · 266 chars
-```
-Of Goldman's USD3.9B 2020 settlement, only USD2.5B was paid in cash Goldman filed at the LCIA on 11 October 2023, arguing Malaysia had already recovered enough to satisfy the USD1.4B guarantee. MOF told Parliament in October 2025 the dispute is still in arbitration.
-```
-**3/7** _(fact)_ · 120 chars
-```
-MOF told Parliament RM31.2B was recovered for 1MDB and SRC from December 2018 to September 2025. RM5.29B of it remained.
-```
-**4/7** _(fact)_ · 132 chars
-```
-MACC measures its '74.5% recovered' against the RM42B it says was misappropriated from 1MDB. The US DOJ's figure: more than US$4.5B.
-```
-**5/7** _(reframe)_ · 93 chars
-```
-The question is not how much was recovered. It is which number the next press release counts.
-```
-**6/7** _(analogy)_ · 239 chars
-```
-Think of a household that wins back stolen savings and sends most of them straight to old loans The recovery is real. Of RM31.2B recovered for 1MDB and SRC by September 2025, RM5.29B was left, and 1MDB's debt obligations stood at RM24.46B.
-```
-**7/7** _(view — ONLY post with the link)_ · 144 chars
-```
-RM31.3B recovered is real. Reading 74.5% as a scandal nearly settled outruns what the ledger shows.
-
-https://thefourthangle.pages.dev/issue/1979
-```
-
 ### Issue 1970 — Penang's 520% tourism surge: who counts the arrivals and who pays the rent
 
 - **Status:** PENDING
@@ -2999,72 +3069,6 @@ Like building a wall around a garden. The wall keeps competitors out, but it als
 700,000 jobs deserve an honest transition, not a price floor that cordons off the affordable segment.
 
 https://thefourthangle.pages.dev/issue/1957
-```
-
-### Issue 1955 — Government Raya Open Houses Cancelled: Modest Savings, Real Trade-offs
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1955-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1955`
-
-**1/6** _(hook — attach image, NO link)_ · 256 chars
-```
-Government open houses are off this Raya. The savings sit beside a fuel-subsidy bill MOF put at about RM7 billion a month. The order covers government agencies, GLCs and GLICs, not all open houses in Malaysia. Private and household events are not in scope.
-```
-**2/6** _(fact)_ · 250 chars
-```
-A Dewan Rakyat reply said the 2013 PM and Cabinet open house at Seri Perdana drew over 80,000 guests. Official open houses are taxpayer-funded: that event's food and drink cost RM2.88M, about RM36 a guest. Scale and procurement vary by year and host.
-```
-**3/6** _(fact)_ · 238 chars
-```
-World Trade Centre Kuala Lumpur's group CEO told Bernama the cancellation 'does have an impact on industry players like us'. He gave no figure. He urged events firms to diversify beyond big seasonal events and 'be ready to pivot quickly'.
-```
-**4/6** _(fact)_ · 140 chars
-```
-Indonesia's president still held a palace open house for Eid al-Fitr 2026. Malaysia chose a full ban for the agencies, GLCs and GLICs named.
-```
-**5/6** _(reframe)_ · 157 chars
-```
-The question is not whether to host this year. It is whether procurement for official open houses is transparent enough to scale them without scrapping them.
-```
-**6/6** _(view — ONLY post with the link)_ · 221 chars
-```
-Symbolic austerity is real signalling, but small in fiscal terms. A durable answer is published procurement and audited costs for official festive events, not an on-off switch.
-
-https://thefourthangle.pages.dev/issue/1955
-```
-
-### Issue 1954 — Civil servant WFH: fuel saver, workplace reform, or both?
-
-- **Status:** PENDING
-- **Attach image:** https://thefourthangle.pages.dev/og/backgrounds/issue-1954-bg.png
-- **Mark posted:** `node scripts/mark-x-posted.mjs 1954`
-
-**1/6** _(hook — attach image, NO link)_ · 229 chars
-```
-WFH for federal public servants was fine-tuned on 26 March, the day fuel quotas were also cut. The stated trigger is fuel conservation amid the Hormuz crisis. A PSD circular was issued by 2 April; implementation started 15 April.
-```
-**2/6** _(fact)_ · 248 chars
-```
-The circular excluded frontline workers by design: nurses, teachers, police. It covered officers in specified locations with a one-way commute of more than 8 km. The specified locations were Kuala Lumpur, Putrajaya, Selangor and the state capitals.
-```
-**3/6** _(fact)_ · 151 chars
-```
-Budget 2026 estimates federal emoluments at RM109.4B and retirement charges at RM42.8B. Malaysia had over 1.3 million civil servants in September 2025.
-```
-**4/6** _(fact)_ · 174 chars
-```
-The UK runs hybrid with attendance targets. Singapore's guidelines set a process for flexible-work requests. Malaysia's 2 April PSD circular set KPIs and SPOT-Me geolocation.
-```
-**5/6** _(reframe)_ · 178 chars
-```
-The question is no longer whether WFH was 'announced with no details'. It is whether the published rules will be enforced and whether output, not attendance, becomes the measure.
-```
-**6/6** _(view — ONLY post with the link)_ · 212 chars
-```
-Crisis-born reforms can stick if the rules outlast the crisis. The PSD circular is a real document; the test is whether departments measure output and publish results.
-
-https://thefourthangle.pages.dev/issue/1954
 ```
 
 ### Issue 1952 — RON95 Quota Cut, April to August 2026: The 90% 'Unaffected' Figure Had No Published Basis
